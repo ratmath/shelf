@@ -1,0 +1,222 @@
+01
+list | Collections of 0–20 objects, number lines to 100 and skip counts in steps of 2, 5 or 10.
+whole | One- to three-digit whole numbers, groups of ten, and two or three addends.
+whole | Two quantities within 100 for mental work, extending to 1,000 for written addition and subtraction.
+fraction | Two to ten equal groups, small arrays and halves, thirds or fourths of one whole.
+unit | One clock face, 5-minute increments, coin totals under a few dollars and pictographs with two to five categories.
+02
+whole | Whole numbers through a million for reading; typically two- or three-digit factors and one- or two-digit divisors in written arithmetic.
+fraction | Two or three fractions at a time with positive denominators usually 2–12 and occasionally 100.
+fraction | Products of two fractions or mixed numbers; unit-fraction divisors and quantities usually under 100.
+decimal | Money to two decimal places, measurements to tenths or thousandths and metric scale factors of 10, 100 or 1,000.
+whole | Rectangles and boxes with two or three whole-number dimensions; factors of integers usually below 100.
+03
+fraction | Two related quantities, ratio tables of three to six rows, quantities usually 1–100 and simple percentages.
+fraction | Two signed or unsigned fractions with denominators about 2–20; one division or a short sequence of operations.
+linear | Signed values usually −20 to 20, one unknown and expressions of two to five terms.
+unit | Two- and three-dimensional figures composed of a few rectangles, triangles or boxes; small integer or half-unit lengths.
+median | Data lists of roughly 5–30 observations, or a frequency table with fewer than ten classes.
+04
+fraction | One proportional relationship at a time; rates, scale factors and amounts typically given to one or two decimal places.
+fraction | Percent change, tax and interest on two- to four-digit amounts; rates as fractions of 100 and signed arithmetic.
+linear | One variable, rational coefficients usually between −20 and 20 and two to five operations.
+triangle | One polygon, circle or solid at a time with lengths about 1–100 in a common unit.
+dice | One to three draws or events, two to six possible categories and samples of tens to hundreds.
+05
+bits | Integer exponents usually of magnitude at most 10, small radicals and scientific notation with a few significant digits.
+linear | Lines from two points, typically with coordinates between −20 and 20, or a table with fewer than ten rows.
+solve | Two equations in two unknowns, or a scatterplot with about 5–30 pairs.
+radical | Right triangles and solids with a few positive lengths; squares and roots of two- or three-digit numbers.
+point | One to three plane transformations of a triangle or quadrilateral, with simple angle fractions or integer coordinates.
+06
+linear | One unknown, two sides and about two to six terms, with integer or simple rational coefficients.
+solve | One line or a pair of lines. Two variables, small integer slopes or fractions with single-digit denominators.
+poly | One or two variables, degrees usually 1–4 and a handful of terms per factor.
+poly | Real quadratics, coefficients usually under 50 in magnitude, including double roots and no real root.
+linear | Arithmetic or geometric sequences of about 5–20 terms; growth rates per period must share the time unit.
+07
+point | Plane coordinates usually of magnitude under 20; two endpoints, three triangle vertices or four quadrilateral vertices.
+triangle | One triangle with positive lengths; interior angles between 0° and 180°. Similarity may also require a second triangle.
+triangle | Three to twelve polygon sides or one circle, with a few chords, arcs or angles in the diagram.
+unit | Positive lengths commonly 1–50, one solid or a small composite, and exact π where an answer calls for it.
+triangle | A diagram with three to eight named points and a short deduction. Noncollinearity or nonzero lengths are often essential.
+08
+poly | One-variable polynomials of degree 2–5 and complex coefficients of small integer or rational size.
+poly | Numerator and denominator degrees commonly 1–3, square roots and a few domain exclusions.
+linear | One exponential or log equation with positive base other than one; growth over about 1–30 periods.
+solve | Two or three unknowns and simple affine or quadratic changes of variable.
+choose | Binomial exponents around 2–12, sums of tens of terms and infinite geometric series with |r|<1.
+09
+radical | Familiar angles in one or two turns, denominators 2, 3, 4 or 6 of π and a specified branch for inverse functions.
+point | Two- or three-component vectors and a handful of points, with radii and scale factors usually under 50.
+poly | Polynomials of degree 2–5, simple rational functions and one exponential or logarithm at a time.
+curve | One conic or one two-component parametrization with a bounded parameter interval.
+limit | A short recurrence, a finite sum of tens of terms or a single limit of elementary functions.
+10
+mean | About 5–100 observations by hand or a few hundred in a data exercise. Units and sampling design accompany the values.
+normal | Standardized scores ordinarily between −3 and 3, and simple regressions with about 5–50 paired observations.
+binomial | Two to twenty outcomes or draws in small experiments, binomial n often 5–100 and probabilities between 0 and 1.
+infer | Samples from roughly 10 to 1,000, confidence levels commonly 90%, 95% or 99%; the approximation depends on counts and design.
+infer | One or two groups, or a small contingency table; check expected cell counts and independence before using an asymptotic test.
+11
+limit | One variable, one approach point or infinity, simple rational forms, trig ratios and removable singularities.
+derivative | Polynomials of degree 1–6 and short products, quotients or compositions of elementary functions.
+derivative | One real variable, a small number of critical points and a specified open or closed interval.
+quad | Typically 2–20 panels by hand or tens to hundreds on a calculator; physical units distinguish rate from accumulation.
+integral | A bounded interval and one integrand or two intersections bounding an area; split at sign changes or crossings.
+12
+integral | One-variable elementary integrands, usually one substitution, one to three integrations by parts or low-degree partial fractions.
+quad | One solid or plane curve; a few panels by hand and up to tens or hundreds for numerical quadrature.
+sequence | A series specified by its general term. Partial sums of roughly 5–100 terms illustrate behavior; convergence quantifies over the whole tail.
+derivative | Taylor orders commonly 2–10, small integer powers and an explicit expansion point and error interval.
+curve | One polar or parametric curve over one turn or a subinterval; identify repeated tracing before integrating.
+13
+point | Two or three coordinates, a small collection of vectors, curves with one parameter and surfaces in three-space.
+derivative | Two or three variables, first or second partial derivatives, one or two constraints and isolated critical points.
+integral | Two or three integration variables with elementary bounds; one change of variables and its Jacobian.
+integral | Two- or three-component fields and one piecewise smooth curve, often a closed loop.
+surface | A two-parameter patch in three-space or a small collection forming a boundary; orientation and boundary terms matter.
+14
+solve | About two to six equations or unknowns by hand, and up to about ten in small exact computational examples.
+det | Linear maps on dimensions 2–6, usually integer or small rational entries; include singular as well as invertible maps.
+eigen | Eigenvalues and Jordan forms mainly for 2×2 to 4×4 matrices. Repeated roots can matter more than the matrix side.
+ls | Two to six basis vectors, simple exact inner products, or tens of observations with two to four fitted coefficients.
+smith | Small square or rectangular matrices, usually 2×2 to 6×6; track rank, coefficient bit length and conditioning separately.
+15
+ode | Scalar first-order equations with one initial value, a small number of parameters and a real interval where the formula is defined.
+ode | Second-order constant-coefficient equations, two initial conditions and forcing from a short polynomial, exponential or sinusoid.
+fourier | Short transform pairs and power-series orders around 3–10; respect the convergence region and shift conventions.
+eigen | Two- or three-dimensional autonomous systems with a few equilibria and a 2×2 or 3×3 linearization.
+ode | Scalar or two-state problems; roughly 4–100 steps for a teaching calculation and a bounded time interval.
+16
+proof | Two to six proposition letters, short proofs and one or two nested quantifiers or induction indices.
+choose | Finite sets usually under 100 elements when only a count is wanted; listing examples is normally restricted to much smaller sets.
+modular | One- or two-term recurrences, moduli from single digits to hundreds and modest exponents for hand checks.
+graph | Graphs with roughly 3–20 vertices and tens of edges; counting paths differs greatly from listing every path.
+logic | Small finite sets, relations and functions, or asymptotic families described symbolically by one size parameter.
+17
+dice | Finite probability tables often have 2–20 atoms, two to four conditional events and rational probabilities.
+binomial | Binomial or hypergeometric samples often span 1–100 trials. Dice sums and full outcome tuples have different support growth.
+density | Scalar continuous laws on intervals or the line, usually one or two parameters; distinguish exact mass from a numerical enclosure.
+mean | Finite distributions with a few to tens of atoms or one-dimensional integrals for first and second moments.
+chain | Markov chains usually have 2–10 states; limit theorems concern a sequence of distributions and need their stated hypotheses.
+18
+mean | One or two parameters and about 5–200 observations for sample likelihoods; include boundary parameter values.
+infer | One- and two-sample tests, paired observations or small contingency tables; n often 5–100 per group.
+regress | Typically 1–5 predictors and tens to hundreds of rows, or 2–5 groups. Rank and residual degrees of freedom constrain the fit.
+infer | Small ordinal or categorical samples, commonly at most a few dozen per group for exact enumeration; ties change the null law.
+sample | Powers and confidence levels commonly 0.8–0.99, nonzero effects and positive target margins; sample size can explode as precision tightens.
+19
+gcd | Integer operands from units to thousands in hand examples, with several congruences and small moduli.
+factor | Integers often up to 10⁴ for hand factorization and larger known-factor examples in computational work.
+modular | Small primes or odd moduli, usually below a few hundred in hand examples; specify whether inverses and square roots exist.
+factor | Small primes, pseudoprimes or deliberately chosen products; difficulty depends strongly on the least factor.
+gcd | Two to four integer coefficients in a linear equation, continued fractions of modest period or small quadratic discriminants.
+20
+symmetric | Cyclic groups of order 2–24 and permutations typically of degree 3–5; represent elements differently from a full group listing.
+symmetric | Orbits, cosets and subgroups of groups of order a few to a few dozen; a list of all subsets is far larger.
+symmetric | Quotients, centers and commutators in explicitly given small groups; normality must hold for group quotients.
+symmetric | Permutation groups such as S₃, S₄ or A₅, and small p-groups; distinguish permutation degree from group order.
+ring | Residue rings with moduli roughly 2–30, and small polynomial or Gaussian-integer examples.
+21
+poly | One or two indeterminates, degrees about 1–6, small coefficients and a specified coefficient field.
+smith | One to three generators or variables, low polynomial degrees and 2×2 to 5×5 integer presentation matrices.
+ring | Small characteristic, extension degree usually 2–4, and explicit irreducible defining polynomials.
+galois | Textbook rational polynomials commonly have degrees 2–5 and modest coefficients. Separability and irreducibility affect the interpretation.
+galois | Small cyclotomic indices and low-degree tower or construction problems; a power-of-two degree alone is insufficient in general.
+22
+complex | One or two complex numbers or a short polygonal loop; coordinates commonly small integers or rationals.
+complex | Short expressions and a specified logarithm or argument branch; distances to branch cuts and zeros are significant.
+residue | One contour and a few poles usually of order 1–3; place singularities relative to the entire oriented contour.
+residue | Power or Laurent orders around 1–10 and a stated disk or annulus; nearby singularities bound convergence.
+winding | Möbius maps with four scalar coefficients, a few test points, and special functions at simple arguments away from poles.
+23
+sequence | A single explicit sequence and tolerances commonly 10⁻¹–10⁻⁴ in worked estimates; the proof must cover every later index.
+sequence | One series and a short list of partial sums; arbitrary rearrangements require the appropriate convergence hypotheses.
+limit | One function on a stated interval with one ε, δ or derivative bound; endpoint and uniform conditions matter.
+quad | Scalar integrands with simple discontinuity sets, and introductory Darboux partitions of roughly 2–32 subintervals.
+sequence | A family indexed by n and one real variable, with a specified open or closed domain; pointwise samples cannot verify a supremum over the whole domain.
+24
+bits | Binary64 examples at ordinary and extreme scales; 2×2 to 10×10 matrices illustrate condition numbers.
+bisection | One bracket or one or two starting points, tolerances about 10⁻²–10⁻¹⁰ and a finite iteration budget.
+interpolation | About 2–20 nodes for explicit polynomial interpolation or low-degree least-squares fits; clustered nodes change conditioning.
+quad | A few to a few hundred panels, a low-degree polynomial or smooth test function, and a specified error criterion.
+ode | Typically tens to hundreds of time steps or small exact linear systems; stability depends on step size times spectral scale.
+25
+graph | Simple graphs with roughly 3–30 vertices, including trees and sparse graphs. Input size includes edges.
+graphcount | Walk length about 2–10 or Euler/Hamilton examples with a few to tens of vertices; walks may repeat vertices.
+graph | Small planar embeddings, named graphs and subdivisions with roughly 4–20 vertices; genus is a different search from planarity.
+colour | About 3–15 vertices for hand coloring and exhaustive classroom searches; density and symmetry affect search cost.
+matching | Matching, flow and invariants on graphs usually with a few to tens of vertices and small integer capacities.
+26
+choose | Choose from sets of roughly 2–100 elements, often with small k or k near half the set size.
+partitions | Permutations or set partitions mainly of 2–12 elements for listings; much larger n may be practical when only counting.
+partitions | Compositions, integer partitions and truncated generating functions typically through degrees 5–30.
+choose | A few integer parameters, small trees or designs and binomial sums of tens of terms.
+symmetric | Cyclic or dihedral actions on roughly 3–12 positions and a few colors. Counting orbits can avoid materializing all colorings.
+27
+game | Two-player normal forms usually have 2–4 strategies each and integer or modest rational payoffs.
+game | Payoff matrices commonly 2×2 to 5×5; support enumeration and linear-program formulations have different costs.
+machine | Short game trees of depth about 2–6 or a few small heaps; both branching and depth control tree size.
+choose | Coalitions or voters often number 3–10 for explicit enumeration; there are 2ⁿ coalitions before computing their values.
+assign | Two to ten people, jobs or alternatives per side; stable matchings and minimum-cost assignments answer different questions.
+28
+triangle | A handful of plane points, lines and circles, with small exact coordinates and nondegenerate intersections.
+point | Three-component homogeneous coordinates and low-degree conics; account for points at infinity and equivalent representatives.
+graph | Small polygons, lattice coordinates and symmetry groups, commonly 3–12 sides and a few generators.
+triangle | Spherical triangles on a specified radius or points strictly inside the hyperbolic disk. Near-boundary coordinates amplify numeric errors.
+topology | Small incidence structures or metric examples: typically a few points or projective planes of small prime-power order.
+29
+orbit | One- or two-dimensional maps, a parameter such as 0≤r≤4, and roughly 1–10 exact iterates before inspecting growth.
+orbit | Short-period cycles, periods 1, 2, 4 or 8 and a compact parameter interval; distinguish period from number of bifurcation levels.
+ode | Two or three states, a few equilibria and bounded initial data. A local stability test says little about distant trajectories.
+orbit | Short itineraries or bounded orbit segments; an almost-everywhere exponent can differ from an exceptional orbit.
+fractal | Fractal construction depths around 0–6, small cellular seeds and a finite observation window or escape budget.
+30
+fourier | Periodic elementary functions, often 1–10 harmonics and one specified period and normalization.
+fourier | Inner products of low-frequency modes and partial sums typically through order 10; mean-square and pointwise errors differ.
+dft | About 2–16 samples in worked transforms, often powers of two for FFT examples. Sampling rate and aliasing are part of the data.
+integral | One-dimensional transform pairs or convolutions with one or two parameters and a specified convergence convention.
+heat | Separation on a simple interval or disk, typically 1–16 eigenmodes and a few evaluation points.
+31
+logic | Two to six named propositions and short formulas; truth tables have 2ⁿ valuations.
+logic | Typically 2–6 atoms for truth tables, CNF, DNF or model counting; explicit normal forms can expand exponentially.
+proof | Natural-deduction and resolution exercises commonly use 3–20 lines and a few premises or assumptions.
+proof | One or two quantifier alternations and finite structures with about 1–5 elements for examples; arbitrary first-order validity has no decision procedure.
+proof | Short modal formulas and frames with a few worlds; distinguish frame assumptions, quantified validity and bounded countermodel search.
+32
+automaton | Two to ten states and one to three alphabet symbols; a determinized NFA can require exponentially more states.
+automaton | A small grammar or PDA and words usually of length 0–20; ambiguity, branching and ε-productions affect parsing.
+machine | Turing machines with a handful of states, short inputs and an explicit simulation budget. A finite trace cannot establish nontermination.
+logic | Circuits with a few to tens of gates, or symbolic recurrences over an unbounded size n; proof is required for general complexity claims.
+machine | Small automata and short words for explicit checking; the number of words grows exponentially with word length.
+33
+topology | Finite spaces usually on 1–4 points when listing all topologies; general metric spaces and open-cover definitions are often infinite.
+sequence | Intervals, finite examples and explicit maps. Compactness and continuity statements quantify over points, neighborhoods or covers.
+winding | Low-degree circle maps, simple polygonal loops and familiar spaces such as the circle, sphere and torus.
+topology | Small cell decompositions or surface polygons and low genera; require valid incidences before classifying a surface.
+smith | Boundary matrices commonly have a few to tens of rows or columns; the coefficient ring and orientability affect homology.
+34
+curve | Two- or three-coordinate smooth curves, first through third derivatives and one bounded parameter interval.
+surface | Smooth patches in two parameters, usually with three ambient coordinates and simple bounds.
+surface | One patch and a few evaluation points; metrics must be nonsingular there, and orientation fixes signed mean curvature.
+surface | A two-dimensional metric, one path and a finite interval; a coordinate chart may break down along a geodesic.
+surface | Simple closed surfaces or piecewise smooth patches with few corners; topology and orientation enter global identities.
+35
+wave | Linear equations in one time and one space dimension or two space dimensions, with simple coefficients and characteristic data.
+heat | A finite rod, positive diffusivity, compatible boundary data and approximately 1–16 modes in a classroom partial sum.
+wave | One-dimensional strings or lines, positive wave speed and a few modes or a simple explicit displacement/velocity.
+heat | Rectangles or disks with simple boundary data; low modes or 4–32 terms and a few interior evaluation points.
+fourier | Small Sturm–Liouville spectra or Fourier coefficients, typically the first 1–16 modes. Tail bounds depend on data regularity.
+36
+compound | Ordinary principal amounts, annual rates roughly 0–20%, and about 1–40 annual or up to 360 monthly periods.
+annuity | Cash flows over a few years or up to about 360 loan payments, with positive principal and a stated compounding convention.
+annuity | Bonds with tens of coupon dates and yields usually quoted to basis points; align compounding and coupon frequency.
+tree | One- and two-step hand trees, about 5–25 steps for classroom computation, or a few option legs. State the model, rate and volatility units.
+compound | Lifetimes or depreciation horizons of a few to about 100 years, modest cash-flow tables and explicit scenario assumptions.
+37
+lp | About 2–5 variables and 2–10 constraints for teaching linear programs, with small rational or integer coefficients.
+ip | Roughly 2–10 binary decisions or a 2×2 to 8×8 assignment; feasibility, integrality and optimality are separate questions.
+gradient | One or two real variables, simple polynomials and a few starting points; local stationary conditions need global checks.
+lp | One or two active constraints and up to three continuous unknowns in hand calculations; check constraint qualifications.
+gradient | Small least-squares matrices or about 1–50 numerical iterations; inspect scaling, gradient norm and feasibility as well as objective change.

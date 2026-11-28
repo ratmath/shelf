@@ -502,3 +502,11 @@ pre {
   max-width: 100%;
   overflow-x: auto;
 }
+
+.input-range { margin-block: 1.6rem; }
+.range-table { overflow-x: auto; max-width: 100%; }
+.range-table table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.range-table caption { text-align: left; font-weight: 600; padding-block: .5rem; }
+.range-table th, .range-table td { border-bottom: 1px solid #cbd1d0; text-align: left; padding: .45rem; }
+.input-range code, #range-method code { overflow-wrap: anywhere; }
+.risk { border-inline-start: 3px solid #98612c; padding-inline-start: .8rem; }

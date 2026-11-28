@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { courseRanges, lessonRange, rangeCatalog } from "./ranges/presentation.js";
 import { howTo } from "./how-to.js";
 import katex from "katex";
 import { escapeHtml as esc, unescapeHtml } from "../scripts/docs-kit.js";
@@ -72,6 +73,7 @@ function summary(c) {
     .map(([n, count]) => `<a href="https://ratmath.com/${n}/">@ratmath/${n}</a> (${count} days)`)
     .join(" · ")}</p>
 <details><summary>How to read the percentages</summary><p>Each of the 40 focal problems has equal weight. Direct means the displayed package calculation answers the computational question after the inputs are set up. Assisted means it contributes a step and the worked solution supplies essential reasoning, interpretation or selection. Worked by hand means the guide relies on a construction, argument or judgment for that task. The helpful share combines direct and assisted days. Courses and instructors assign different mixes of problems. The percentages describe this syllabus.</p></details>
+${courseRanges(c)}
 <h3>Lecture and problem-set sequence</h3>${list}<p><a class="primary" href="#day-01">Start day 1 →</a></p></section>`;
 }
 
@@ -97,6 +99,7 @@ function lesson(c, d) {
 <div class="statusline">${rating(d)}${d.module?.packages.length ? `<span>${d.module.packages.map((n) => "@ratmath/" + n).join(" · ")}</span>` : ""}</div>
 <h3>Problem</h3><div class="question">${prose(d, "q")}</div>
 <h3>Worked solution</h3><div class="working">${prose(d, "a")}</div>${usage(d)}
+${lessonRange(c,d)}
 <aside class="practice"><h3>Problem-set practice</h3><p>${esc(d.unit.practice)}</p><p><strong>Companion problem.</strong> ${prose(related, "q")}</p><p>${dayLink(related)} · worked example</p></aside></article>`;
 }
 
@@ -135,8 +138,8 @@ export function catalog(courses, versions) {
   return frame(
     "Course directory",
     `<div class="catalogintro"><p class="kicker">Mathematics · teaching and practice</p><h1>Course guide</h1><p class="lead">Explore 40 lectures and problem sets per course, from counting collections to undergraduate proofs. Each day pairs a worked example with a RatMath calculation or a hand solution.</p></div>
-<nav class="levels" aria-label="Course levels">${levels.map((l, i) => `<a href="#level-${i}">${esc(l)}</a>`).join("")}</nav>
-${levels.map(section).join("")}<details><summary>Examples, software and verification</summary><p>The guide adapts the Shelf Course Test and adds classroom problems on reasoning, modeling and boundary cases. Related courses share selected examples. Course ratings count one focal problem per day. Each displayed calculation ran against the integrated checkout. Expected values, stored predicates or numerical tolerances check the displayed examples. A passing numerical check establishes agreement on that input. Proofs and modeling choices are explained in the worked solutions.</p>
+<nav class="levels" aria-label="Course levels">${levels.map((l, i) => `<a href="#level-${i}">${esc(l)}</a>`).join("")}<a href="#range-method">Input ranges and limits</a></nav>
+${levels.map(section).join("")}${rangeCatalog()}<details><summary>Examples, software and verification</summary><p>The guide adapts the Shelf Course Test and adds classroom problems on reasoning, modeling and boundary cases. Related courses share selected examples. Course ratings count one focal problem per day. Each displayed calculation ran against the integrated checkout. Expected values, stored predicates or numerical tolerances check the displayed examples. A passing numerical check establishes agreement on that input. Proofs and modeling choices are explained in the worked solutions.</p>
 <p>Package versions: ${Object.entries(versions)
       .map(([n, v]) => esc(n + " " + v))
       .join(

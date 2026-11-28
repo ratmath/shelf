@@ -46,6 +46,7 @@ try {
         src: d.querySelector(".source")?.textContent,
         output: d.querySelector(".output")?.textContent,
         rating: d.querySelector(".tag").classList[1],
+        range: d.querySelector(".input-range")?.textContent,
         q: d.querySelector(".question").textContent,
         a: d.querySelector(".working").textContent,
       })),
@@ -55,6 +56,8 @@ try {
     assert.equal(await page.locator(".measure strong").textContent(), helpful * 2.5 + "%");
     for (const [i, e] of examples.entries()) {
       assert(e.q.trim() && e.a.trim());
+      assert(e.range?.includes("Typical inputs for this unit."), file + " missing range on " + e.id);
+      assert(e.range.includes(e.src ? "Practical limit." : "Scope of verification."), file + " missing evidence on " + e.id);
       assert.equal(e.id, "day-" + String(i + 1).padStart(2, "0"));
       await page.keyboard.press("ArrowRight");
       await page.waitForFunction((id) => document.querySelector(".panel:not([hidden])")?.id === id, e.id);

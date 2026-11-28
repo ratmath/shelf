@@ -1,0 +1,104 @@
+whole | Exact integer arithmetic grows with operand bit length. Enter large integers as decimal strings or BigInts before any JavaScript Number conversion.
+fraction | Exact work depends on the bit lengths of both numerator and denominator. A long sum of relatively prime fractions can build a large common denominator.
+bits | Intermediate products can have twice the bit length of their factors. Repeated squaring can exhaust the engine’s BigInt allocation limit in a small number of steps.
+list | Keeping the entire result requires storage proportional to its length. Shortening the displayed list after construction still pays that cost.
+decimal | Extra decimal places require longer integers and more output. Choose rounding mode and decimal places explicitly for money or signed values.
+unit | These tests convert lengths. Check units and dimensional compatibility, especially for areas, volumes, affine temperature scales and compound units.
+linear | One linear unknown has a simple root here. A vanishing coefficient may produce no solution or infinitely many. Multiple parameters require case analysis.
+poly | A univariate binomial has n+1 terms. With several variables the number of monomials can grow combinatorially even at modest degree.
+derivative | A monomial differentiates to one term. Products, repeated derivatives and expression expansion can make intermediate expressions much larger.
+integral | Polynomial primitives are a favorable case. Singular endpoints, non-elementary primitives and unevaluated integrals need separate treatment.
+limit | Cancellation is valid on a punctured neighborhood. Left and right limits and branch choices still require checking in general.
+radical | This sweep uses perfect squares. Nonsquares involve algebraic representations and higher-degree combinations can cost substantially more.
+det | Even with small dimensions, large integer minors increase the cost of exact elimination. The dense structured fixture has small entries.
+solve | Solving a nonsingular system checks one solution. Singular or inconsistent systems require rank and consistency checks. Large denominators increase exact cost.
+eigen | The triangular example has rational eigenvalues. General characteristic polynomials, repeated roots and algebraic root isolation are harder.
+ls | Cost depends on both observations and independent columns. Collinearity can destroy uniqueness, and near-collinearity makes floating fits sensitive.
+mean | Exact sums take at least one visit per observation. Unrelated denominators can make the running sum much larger than in this integer sample.
+median | Retaining or ordering the observations costs memory. Even-length and repeated values need the stated convention for the statistic.
+binomial | Very large trial counts create long rational probabilities. Near the tails, converting to floating point can erase small positive probabilities.
+normal | For extreme tails, rounding a CDF to 1 before subtracting loses information. Inspect a direct tail enclosure and its width at the required precision.
+infer | Tail probability, degrees of freedom, ties and variance assumptions matter. A larger sample cannot repair an inappropriate test or model.
+regress | Rows, predictors and coefficient bit lengths all affect cost. A perfect line tests arithmetic, while noisy, singular or nearly collinear data require different diagnostics.
+dice | A sum of dice has only 5n+1 totals. Exact convolution still slows as support and rational weights grow. Enumerating ordered tuples grows as 6ⁿ.
+tuples | Constructing complete ordered outcomes takes space proportional to at least 6ⁿ. Use a sum distribution if the assignment only needs the total.
+chain | An explicit transition matrix has n² entries. Check row sums, closed communicating classes and periodicity before interpreting a stationary law as a limit.
+density | Check total mass and nonnegativity on the full support. An interval containing one may leave room for an invalid density.
+sample | Required size grows roughly as the inverse square of the margin. Check the exact ceiling of both returned bound endpoints before trusting a large integer n.
+gcd | Euclidean reduction depends on operand size and their quotient sequence. Consecutive Fibonacci numbers need more steps than many inputs of the same bit length.
+modular | Modular reduction keeps residues bounded. Cost depends on modulus size and exponent bit length. Negative exponents require an inverse.
+factor | Equal-length integers can have very different factoring times. These planted semiprimes give sample timings, with no general bound for the next integer.
+primepi | Sieving trades storage for time as the endpoint grows. Counting primes and listing or factoring large integers are different workloads.
+choose | Coefficient bit length grows with n and k. Counting is far cheaper than actually listing all k-subsets.
+partitions | The check holds the number of blocks at two. Keeping all possible block counts or listing partitions can be substantially more expensive.
+symmetric | An explicit order histogram visits group elements. Sₙ has n! elements. A formula for the order of Sₙ avoids this enumeration.
+ring | Enumerating units or ideals scales with the size of the residue ring. A large modulus encoded in a few digits can still imply a large list.
+galois | Coefficient size is varied at fixed cubic degree. Resolvents, factoring and composita at larger degree can change the difficulty sharply.
+smith | Diagonal input is favorable. Dense integer matrices can create large intermediate coefficients even when their final invariant factors are small.
+complex | Exact rational complex arithmetic retains both coordinates. Branches, singularities and transcendental functions introduce a separate precision question.
+winding | Cost grows with path segments. A contour meeting the target point has undefined winding. Verify clearance and orientation before interpreting a count.
+residue | This fixture has one isolated simple pole. Nearby singularities, high order and cancellation can drastically increase the enclosure cost.
+graph | Graph traversal depends on vertices and edges. A long sparse cycle has far fewer edges than a dense graph of the same order.
+graphcount | Each complete graph has n(n−1)/2 edges and a rapidly growing exact tree count. Listing the trees would be much more expensive.
+colour | Cycles are easy to color. Exact coloring, clique and isomorphism searches can take much longer on less structured graphs of the same size.
+matching | Complete bipartite input has n² edges. Verifying a matching uses its vertices and edges. More general optimization objectives need their own check.
+lp | A bounded box gives an easy linear program. Constraint count, degeneracy and intermediate rational bit lengths affect pivot cost.
+ip | This fixture has an easy relaxation. Branch-and-bound can take exponentially many nodes on indivisible or tightly coupled choices.
+assign | Materializing the cost table takes n² entries. Exact optimization can take much longer than evaluating the cost of a proposed assignment.
+game | The identity game has an obvious symmetric solution. Enumerating supports or equilibria in general games can grow exponentially.
+point | Coordinate size and dimension affect exact distance and dot products. Floating geometry near coincidence can lose significant digits.
+triangle | Rescaling preserves this triangle’s shape. Collinear and nearly collinear coordinates need separate checks for undefined angles and small signed area.
+topology | The number of labeled topologies grows rapidly. An explicit census on a finite set is much harder than checking a given topology.
+logic | An n-atom truth table has 2ⁿ rows. This implementation guards tables above 22 atoms. SAT search has different resource costs.
+proof | A chain of implications is a favorable entailment instance. Search depth, branching and quantifiers can be decisive even for short formulas.
+automaton | Determinization may require up to 2ⁿ subsets of n NFA states. Literal words are a favorable family without that branching.
+machine | Simulation cost depends on executed transitions and tape use. Reaching a step budget establishes an incomplete trace only.
+orbit | For r=4 from 1/3 the reduced denominator squares each iterate. Exact integer growth can end a computation long before the orbit leaves [0,1].
+fractal | The middle-thirds set has 2ⁿ surviving intervals at stage n. Drawing or retaining every interval therefore consumes exponential space.
+bisection | The displayed iteration trace uses doubles; precision eventually stops improving. A valid bracket with several roots can give different roots for the trace and certified result.
+sequence | A tiny ε may force a very large witness index. Check the whole tail when certifying an N for a nonmonotone sequence.
+quad | A cubic integrates exactly under Simpson’s rule. Other integrands need an error estimate, smoothness conditions and checks near singular endpoints.
+ode | Smaller steps reduce Euler truncation error for a suitably stable problem. The teaching trace uses doubles. Stiff equations can require vastly smaller steps.
+interpolation | Interpolation needs distinct nodes. More equispaced nodes can worsen oscillation between them even when the nodal values match exactly.
+curve | Smooth straight-line speed is constant here. Near a cusp or a zero of speed, curvature can be undefined and length integration harder.
+surface | The patch must be regular at the evaluation point. Small metric determinants or high expression complexity make geometry more sensitive or costly.
+heat | Tail enclosure and precision can dominate the mode count. Compare both endpoints at the evaluation point, particularly near initial time.
+wave | A single smooth eigenmode has known periodicity. Nonsmooth initial data may require many terms and can exhibit oscillations near a jump.
+fourier | Check enclosure widths as well as inclusion of the target. High harmonics require increasingly oscillatory integrals.
+dft | The result keeps one complex value per frequency. For signals with general phases, precision and transform length can dominate cost.
+compound | Fixed-period exact compounding raises rational factors to a power, increasing numerator and denominator lengths. Match rate units to periods.
+annuity | Exact sums can contain very large fractions even when the monetary answer needs only cents. Distinguish payment timing and the zero-rate case.
+tree | Backward induction works through a triangular collection of nodes. Exact fractions grow with depth. The fast floating mode changes the precision contract.
+gradient | Starting point and step size affect convergence. A converged local iterate does not establish global optimality.
+trig | Angle units and distance to poles matter more than multiplier size. Use enclosures when cancellation or a near-zero denominator affects the answer.
+alginterp | Node count and spacing matter. Duplicate nodes can make interpolation undefined. Exact rational coefficients often grow with degree.
+legendrepoly | Storing coefficients in the power basis can create large alternating terms. Evaluating near cancellation in floating point may lose digits.
+classify | The sign of B²−4AC assumes the coefficient of the mixed derivative is B. A different convention uses a different discriminant.
+transport | This sweep uses exact polynomial data and a constant speed. Characteristics must stay inside the problem domain and satisfy the supplied boundary data.
+fixcount | Repeated exact matrix powers grow in bit length with the iterate. The determinant formula counts fixed points of the iterate, including shorter periods.
+shark | The period-forcing order concerns continuous interval maps. A period forced by a theorem need not be found by a short numerical orbit.
+cyclic | Element orders are cheap compared with constructing every subgroup. Check the representation and group operation before transferring a timing.
+order | The least positive exponent requires a unit modulo the modulus. Modular factoring and order structure affect running time.
+primitive | Primitive roots exist for prime moduli here. Composite moduli need existence checks. Generating and retaining every power is linear in the group order.
+finitegroup | At fixed extension degree two the field already has p² elements. Exhaustive field checks scale with pᵈ at degree d.
+rref | Exact elimination preserves pivots. Input dimensions, rank and the size of intermediate fractions affect memory and time.
+spline | A natural cubic spline prescribes endpoint second derivatives. Check the knot ordering and boundary conditions before extrapolating.
+simple | The time and rate must use the same unit. Large decimal inputs first parsed as JavaScript Numbers can already have lost information.
+actuary | An age in this finite-lifetime model must lie in the model’s support. An expectation describes a population and depends on its survival law.
+loan | A schedule may retain one row per payment and exact balances can grow rapidly. Loan rounding conventions and the compounding frequency affect the result.
+recursion | A definition by primitive recursion can be much slower than direct integer multiplication. Track recursion depth or the evaluator’s budget.
+minDFA | The determinized automaton may already be large before minimization starts. Count reachable states and verify acceptance at boundary words.
+metric | The metric determines the distance. Coordinate singularities or unsupported metrics need a different argument.
+bimatrix | Pure equilibria can be checked cell by cell. Mixed equilibria require solving on supports and can be much more expensive at the same matrix size.
+linearfit | The number of predictors and matrix rank matter independently of row count. A perfect fit can make standard-error or inference formulas degenerate.
+
+complexparse | The exact components are rational. A zero complex denominator makes division undefined and large denominators increase intermediate bit lengths.
+together | Combining fractions can conceal holes at canceled factors. Keep the original exclusions even when the printed numerator and denominator simplify.
+fo | These cases use universal instantiation over a nonempty domain. Alternating quantifiers and function symbols can lead to unbounded proof search. A bounded search result needs its status and assumptions.
+pda | The sample PDA is nearly deterministic. Epsilon moves and a branching stack can generate many more configurations for words of the same length.
+compose | Doubling has a simple answer, though recursive evaluation depends on depth and on the chosen building blocks.
+mu | This test has a witness within the square root of the input. For an arbitrary partial recursive predicate there may be no witness at all.
+simdim | The formula assumes the specified contraction ratios and separation hypotheses. Requested bits control the computational accuracy, not validity of those hypotheses.
+parallelogram | The theorem entry has no numeric argument. These times include an additional coordinate check. The symbolic certificate, with its hypotheses, supplies the general argument.
+ninepoint | The built-in theorem has fixed symbolic inputs. The independent right-triangle specialization tests coordinates at several scales; degenerate triangles fall outside the theorem.
+solids | These inputs select named solids from a finite catalog. Mesh processing for an arbitrary number of faces would be a different operation.
