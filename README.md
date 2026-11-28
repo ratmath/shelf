@@ -1,6 +1,8 @@
 # ratmath
 
-This release exports [RatMath Core](https://ratmath.com/core/) for exact integers, fractions and rational intervals. The course guides import subject libraries such as `@ratmath/stats` directly from the linked umbrella workspace. The [Shelf catalogue](https://ratmath.com/shelf/) lists the available libraries.
+All of RatMath in one import: [RatMath Core](https://ratmath.com/core/) (exact
+integers, fractions and rational intervals) and the subject libraries of the
+[RatMath Shelf](https://ratmath.com/shelf/), each under its own name.
 
 ```sh
 npm install ratmath
