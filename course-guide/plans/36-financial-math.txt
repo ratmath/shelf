@@ -1,0 +1,18 @@
+Finance methods make cash-flow and valuation conventions explicit in code. The financial meaning still depends on payment timing, risk assumptions and whether rates are nominal, effective or continuous.
+Display an editable timeline with dates, signed flows and a rate selector. Show price sensitivity under parallel yield shifts and distinguish a model value from a tradable quote.
+Time value of money :: Convert rates, value streams and choose an accumulation convention. :: 1 2 3 4 5 6 a 04.04
+Loans and investment decisions :: Compare amortization, extra payments, discounted projects and multiple IRRs. :: 7 8 9 10 08.15 08.19 b c
+Fixed income :: Price bonds, infer forward rates and quantify sensitivity to yield. :: 11 12 13 14 11.14 d e f
+Risk-neutral pricing :: Model state-contingent payoffs, replicate positions and value options. :: 15 16 17 18 17.12 17.13 g h
+Planning and model risk :: Value uncertain cash flows, report real returns and test assumptions. :: 19 20 10.10 17.11 18.10 k i j
+Real return :: An asset earns 8% while prices rise 5%. Find the exact real one-period return. :: Divide the nominal accumulation factor by the inflation factor and subtract one. :: =108/105-1 :: 1/35
+Multiple IRRs :: For cash flows −100, +230, −132, can two positive annual IRRs exist? :: Multiplying the NPV equation by (1+r)² yields 100(1+r)²−230(1+r)+132=0. Its roots in 1+r are 1.1 and 1.2, giving 10% and 20%. :: symbolic.solve("100*(1+r)^2-230*(1+r)+132=0","r") :: r = 1/10,  1/5
+Sinking fund :: At zero interest what equal end-of-year deposit builds 12,000 in five years? :: Divide the target by five. This is also the zero-rate limit of the annuity formula. :: =12000/5 :: 2400
+Zero-coupon price :: A bond pays 121 in two years. Price it at annual effective yield 10%. :: Discount the only payment by two annual accumulation factors. :: =121/(11/10)^2 :: 100
+Dollar duration :: A position has market value 500 and modified duration 4. Estimate its change for a 0.01 rise in yield. :: The first-order approximation is −D times value times the yield change, giving a decrease of 20 in currency units. :: =-4*500/100 :: -20
+Reinvestment risk :: Why can a coupon bond’s realized compounded return differ from its initial yield to maturity? :: Coupons may have to be reinvested at changing rates. Selling early can also change the terminal value.
+Risk-neutral weight :: A stock can grow by 1.2 or 0.9 in one step. The risk-free growth factor is 1.05. Find the risk-neutral up weight. :: Match expected growth to 1.05, giving (1.05−0.9)/(1.2−0.9)=1/2. :: =(105-90)/(120-90) :: 1/2
+No-arbitrage condition :: Why require d<R<u in a two-state binomial model with both states possible? :: The strict inequalities give positive state prices. Outside them the bond or stock weakly dominates the other, strictly in at least one state, after matching initial cost.
+Survival benefit :: Find the present value of 1,000 payable in one year conditional on survival probability 0.98 at a 5% annual effective rate. :: Discount the expected payment. The actuarial present value is 2800/3, or about 933.33 currency units. :: =1000*(98/100)/(105/100) :: 2800/3
+Stress testing :: Why can a single historical volatility be inadequate for a long-dated option? :: Volatility can vary across maturities, strikes and regimes. A scenario table exposes sensitivity to this modeling input.
+Immunization :: A liability and an asset portfolio have equal present value and equal modified duration. What interest-rate move is hedged to first order? :: Their first derivatives agree for a small parallel yield shift under the same yield convention. Convexity, nonparallel shifts and cash-flow changes can leave residual exposure.

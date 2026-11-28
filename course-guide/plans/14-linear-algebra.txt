@@ -1,0 +1,17 @@
+Exact matrices make pivots, null spaces and repeated eigenvalues dependable worked examples. Students still need to specify the field, distinguish vectors from coordinates and interpret inconsistent systems.
+Use a row-operation ledger with undo and fraction display. Provide tabs for exact solution, residual, null space and the numerical preview, with labels for basis and coefficient field.
+Equations and pivots :: Row-reduce, compare ranks and classify affine solution sets. :: 1 2 5 6 7 05.11 a b
+Linear maps :: Compute determinants, invert maps, change bases and describe images. :: 3 4 15 16 08.14 09.18 c d
+Eigenstructure :: Find invariant directions, characteristic polynomials and powers. :: 8 9 10 11 20 15.15 e f
+Inner products :: Construct orthogonal bases, project, fit data and classify quadratic forms. :: 12 13 14 17 18 37.17 g h
+Decompositions and applications :: Read singular values, condition estimates and matrix dynamics. :: 19 24.18 24.19 24.20 17.14 21.20 i j
+Contradictory rows :: What does an augmented row [0,0 | 3] tell you? :: It asserts 0 = 3 and makes the entire system inconsistent.
+Free variables :: A consistent system has five unknowns and two pivot columns. How many parameters describe its solutions? :: Every nonpivot variable is free. :: =5-2 :: 3
+Determinant under row operations :: A matrix with determinant −7 has two rows swapped. Find the new determinant. :: A single swap reverses the oriented volume. :: =-(-7) :: 7
+Testing linearity :: Is T(x)=x+1 a linear map of real vector spaces? :: T(0)=1 violates a necessary condition for linearity. Translation is affine. :: ~ =0+1 :: 1
+A defective matrix :: Why does [[2,1],[0,2]] have no real eigenbasis? :: Its sole eigenvalue is 2 and the kernel of A−2I is the one-dimensional x-axis. Two independent eigenvectors are required.
+Cayley–Hamilton :: If A²−3A+2I=0, express A³ as a combination of A and I. :: Multiply by A and substitute A²=3A−2I to obtain 7A−6I.
+Orthogonality in a subspace :: Find a vector orthogonal to both (1,1,0) and (0,1,1). :: Dot products require x+y=0 and y+z=0. Taking y=−1 gives (1,−1,1).
+Least-squares residual :: For a constant fit to 2,5,8, what is the sum of the residuals? :: The fitted constant is their mean 5. Residuals −3,0,3 sum to zero. :: =(2-5)+(5-5)+(8-5) :: 0
+Rank under composition :: Can a map through a two-dimensional intermediate space have rank three? :: No. The final image is the image of a subspace of dimension at most two.
+Singular values and scaling :: What is the largest stretch of the diagonal matrix diag(−4,1)? :: A unit vector on the first axis acquires length 4. All unit vectors have squared output length at most 16. :: algebraic.format(linalg.singularValues([[-4,0],[0,1]]).exact()[0].value) :: 4

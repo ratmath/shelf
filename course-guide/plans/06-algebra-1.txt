@@ -1,0 +1,17 @@
+The symbolic solver is useful once the unknown and the equation have been named. Building an equation from a story and checking which solutions satisfy a context remain important student tasks.
+Let learners enter an operation on both sides and see the equality preserved. Display excluded values on a number line and offer substitution into the original equation beside each root.
+Equations and inequalities :: Isolate variables, preserve equivalence and read solution sets. :: 1 2 3 4 04.12 05.06 a b
+Lines and systems :: Connect graphs, tables and equations and interpret intersections. :: 5 6 7 05.08 05.09 05.10 c d
+Powers and polynomials :: Expand products, recognize factors and compare equivalent forms. :: 8 9 10 11 12 05.02 e 03.08
+Quadratic models :: Find zeros and vertices and choose a solution that fits its context. :: 13 14 15 20 08.09 f g h
+Functions and sequences :: Evaluate rules, distinguish additive from multiplicative change and simplify radicals. :: 16 17 18 19 08.17 05.12 i j
+A contradiction :: Solve 2(x+1) = 2x+3. :: Subtract 2x and get 2 = 3. The solution set is empty. :: symbolic.solve("2*(x+1)=2*x+3","x").solutions.length :: 0
+Inequality reversal :: Why must the inequality sign flip when dividing −2x < 6 by −2? :: Multiplying a number line by a negative reverses its order. The solution is x > −3. A single substituted value cannot justify the order rule.
+Intercepts :: Where does 3x + 2y = 12 cross the axes? :: Set y to zero for the x-intercept (4,0), then set x to zero for (0,6). :: [new Rational(12,3),new Rational(12,2)] :: [4, 6]
+Break-even quantities :: Revenue is 7q and cost is 20 + 3q. At what quantity do they agree? :: The contribution per unit is 4. Five contributions cover the fixed cost. :: =20/(7-3) :: 5
+Using identities mentally :: Use difference of squares to find 49 × 51. :: The factors are 50 − 1 and 50 + 1. :: =50^2-1 :: 2499
+A double root :: How many distinct real roots does (x−3)² = 0 have? :: Only x = 3 gives a zero square. The same linear factor appears twice. :: symbolic.solve("(x-3)^2=0","x") :: x = 3
+Symmetry of a parabola :: The roots of a quadratic are −2 and 8. Where is its axis of symmetry? :: Its roots are equidistant from the axis. Take their midpoint. :: =(-2+8)/2 :: 3
+Physical domains :: A rectangle has width x and length x+1 with area 12. Can x = −4 be the width? :: The algebraic roots are 3 and −4. Only the positive width 3 describes this rectangle. :: ~ =3*(3+1) :: 12
+Rate comparison :: One account grows by 5 dollars per year and another by 5% per year. Which produces a constant difference? :: The fixed-dollar rule is arithmetic. The percentage rule has a constant ratio and its dollar increments depend on the balance.
+Recursive to explicit :: A sequence begins with 7 and adds 4 each time. Find its tenth term. :: Nine steps separate the first and tenth terms. :: =7+9*4 :: 43

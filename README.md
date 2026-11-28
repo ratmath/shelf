@@ -98,6 +98,47 @@ bun run course-tests --only calculus-1 --report --no-write   # print one course'
 When a library changes, rebuild and commit the pages; a new disagreement or
 error shows up in the build's last line and on the findings page.
 
+### Forty-day course guides
+
+Open [the course directory](docs/course-guide/index.html) and choose a course.
+Each HTML file contains its summary and all 40 lessons. Previous and Next, the
+lecture selector and the arrow keys change days. A fragment such as
+`real-analysis.html#day-28` links directly to a lesson. Each course file embeds its
+navigation, styling and typeset equations and can be shared on its own. Keep
+the course files beside the directory page to browse the full collection offline.
+Copyable examples run as ES modules in the linked umbrella workspace.
+
+The summaries count each focal problem once. Direct and assisted problems both
+count toward the helpful percentage. The summary also shows the direct share,
+the number worked by hand, and course-specific calculator suggestions. Some
+courses revisit problems from neighboring courses. These percentages describe
+the selected syllabi.
+
+From this Shelf checkout in the prepared umbrella workspace:
+
+```sh
+bun run course-guide
+CHROMIUM_BIN=/usr/bin/chromium bun run course-guide:test
+```
+
+Set `RATMATH_ROOT` to use a different prepared umbrella checkout. The original
+guide was checked at umbrella revision
+`46ee49b3051bc66b70bb6704b5ff453c1d606712`. The build checks every distinct
+executable problem before writing the pages. The browser check exercises all
+day views, local links used for navigation, phone layouts and the copyable
+programs with their actual package imports.
+
+Edit the matching file under `course-guide/plans/` to change a syllabus.
+The first two lines discuss package usability and calculator design. The next
+five lines each give a unit title, typical problem families and eight lesson
+references, separated by ` :: `. An integer selects a question in the course's
+own bank. A reference such as `12.04` selects question 4 from course 12.
+Letters select the additional lesson rows in order. Each row gives a title,
+problem and solution, with optional JavaScript and expected output. Prefix
+arithmetic with `=` to use Core's R tag or prefix a calculation with `~ ` for
+partial assistance. `course-guide/review.js` keeps classroom variants and
+mathematical qualifications together. Regenerate the checked-in HTML after edits.
+
 ### PDFs of the docs
 
 `bun run pdf` prints every library's docs site to PDF, and joins them into one

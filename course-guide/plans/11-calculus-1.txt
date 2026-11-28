@@ -1,0 +1,19 @@
+Symbolic differentiation and exact rational evaluation handle many routine exercises. Root and extremum routines need explicit intervals, and success at a sample point cannot establish a theorem's hypotheses.
+Keep the domain beside the function. Link secants to the derivative graph, show competing endpoint values in optimization, and give each isolated root its own bracket.
+Limits and continuity :: Compare one-sided limits, identify holes and test continuity. :: 1 2 09.20 09.11 a b c 23.11
+Derivative rules :: Differentiate products, quotients, compositions and implicitly defined curves. :: 3 4 5 6 7 8 d e
+Using derivatives :: Classify critical points, optimize and connect rates in a model. :: 9 10 11 12 13 37.10 f 23.10
+Approximation and accumulation :: Estimate with tangent lines and intervals and connect sums to area. :: 14 15 16 17 18 24.03 g h
+Integration and applications :: Change variables, compare signed and unsigned areas and interpret units. :: 19 20 12.09 23.13 l i j k
+One-sided limits :: Does |x|/x have a limit at zero? :: It is −1 on negative inputs and 1 on positive inputs. The unequal one-sided limits rule out a two-sided limit. :: ["left","right"].map(side=>symbolic.limit("abs(x)/x","x",0,{side}).value) :: [-1, 1]
+Removable discontinuity :: How should (x²−9)/(x−3) be extended at 3? :: Away from 3 the function equals x+3. Assign the value 6 at the missing point. :: =3+3 :: 6
+Derivative from first principles :: Derive the derivative of x² using a difference quotient. :: Expand (x+h)²−x², divide by h with h ≠ 0, and take h to zero in 2x+h. The derivative is 2x.
+Derivatives and units :: If position is 3t² metres for t in seconds, what is velocity at t=4? :: Differentiate to obtain 6t metres per second. :: =6*4 :: 24
+Nondifferentiable points :: Why does |x| lack a derivative at zero even though it is continuous there? :: The left derivative is −1 and the right derivative is 1. Plot zoom alone cannot resolve the definition.
+Testing a stationary point :: Does f′(0)=0 force an extremum of x³? :: Its derivative 3x² stays positive away from zero on both sides. The function increases through its stationary point.
+Error of a linearization :: Approximate (1.02)² by the tangent to x² at 1 and find the exact error. :: The tangent predicts 1.04. The omitted quadratic term is 0.0004. :: =1.02^2-1.04 :: 1/2500
+Mean value of a function :: Find the average value of x² on [0,3]. :: Its integral is 9. Divide by the interval length 3. :: =(3^3/3)/3 :: 3
+Signed area :: What is the total geometric area between y=x and the x-axis on [−1,1]? :: Split at zero. Each triangle has area 1/2, even though the signed integral cancels. :: =1/2+1/2 :: 1
+Accumulated change :: A tank initially holds 5 L and receives 2t L/min for 3 min. What is the final volume? :: Integrating the inflow adds 9 L to the initial amount. :: =5+3^2 :: 14
+Average value :: Find the average temperature T(t)=t² over 0≤t≤3. :: Accumulated temperature is the integral of t², equal to 9. Divide by the interval length 3, giving an average of 3 temperature units. :: new Rational(String(symbolic.integrate("x^2","x",{from:0,to:3}).value)).divide(new Rational(3)) :: 3
+Net change :: A tank fills at 5 L/min and leaks at 2 L/min. It starts with 7 L. How much is in it after four minutes? :: Integrate the net rate 3 L/min to add 12 L to the initial 7 L. :: =7+(5-2)*4 :: 19

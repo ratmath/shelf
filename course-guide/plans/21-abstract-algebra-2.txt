@@ -1,0 +1,18 @@
+Exact polynomial and finite-field objects make it possible to test computations in their intended coefficient field. An algorithm finding factors or a Galois group still leaves a proof assignment's theoretical explanation to the student.
+Put the coefficient domain and defining relations above every polynomial. Show field embeddings and extension degrees in a tower and distinguish an irreducibility witness from a list of failed factor trials.
+Polynomial rings :: Divide, factor and prove irreducibility over a specified field. :: 1 2 3 08.04 08.05 a b c
+Ideals and quotients :: Check relations, compare rings and interpret elimination. :: 4 5 6 20 20.17 20.19 d e
+Finite and algebraic extensions :: Build a field, find generators and determine degrees. :: 7 8 9 10 11 20.18 f g
+Galois correspondence :: Analyze automorphisms, splitting fields and the subgroup lattice. :: 12 13 14 15 16 20.12 20.08 h
+Constructibility and applications :: Apply cyclotomic structure, degree obstructions and integral module invariants. :: 17 18 19 k 19.12 20.09 i j
+Division algorithm over a field :: Why can polynomial long division always cancel a leading term over Q? :: A nonzero leading coefficient has a multiplicative inverse. This hypothesis can fail over Z.
+Changing coefficients :: Does x²+1 have the same factorization over R and C? :: It is irreducible over R and splits as (x−i)(x+i) over C. The coefficient field belongs in the answer.
+Eisenstein criterion :: Prove x⁵+10x+5 irreducible over Q. :: Use p=5. Every nonleading coefficient is divisible by 5 and the constant term is not divisible by 25.
+Nilpotents :: In Q[x]/(x²), what can be said about the class of x? :: It is nonzero and its square vanishes. This quotient has a nilpotent and cannot be a field.
+Evaluation kernels :: Identify the kernel of Q[x] → Q by evaluation at 2. :: Polynomial division by x−2 leaves remainder f(2). Exactly the multiples of x−2 have zero remainder.
+Finite-field size :: How many elements does a degree-three extension of F₅ have? :: Three coordinates each have five choices. :: =5^3 :: 125
+Inseparability :: In characteristic p, what is the formal derivative of xᵖ−a? :: It is zero since the coefficient p vanishes. Over a splitting field the polynomial has a repeated root.
+Fixed fields :: Under complex conjugation on Q(i), determine the fixed subfield. :: An element a+bi is fixed exactly when b=0. The fixed elements are Q.
+Dimension obstruction :: Can an element of degree 3 over Q lie in a field of degree 8 over Q? :: The tower law would force 3 to divide 8. Such an inclusion is impossible.
+Module invariant :: A finite abelian group has invariant factors 2 and 12. Find its order and exponent. :: Multiply the factors for order 24. Their least common multiple is the exponent 12. :: [new Integer(2*12),numtheory.lcm(2,12)] :: [24, 12]
+Constructible lengths :: Can compass and straightedge construct a segment of length ∛2 starting from a unit segment? :: The minimal polynomial x³−2 is Eisenstein at 2, so its degree is 3. An element of a tower of quadratic extensions must have degree dividing a power of 2.

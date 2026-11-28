@@ -1,0 +1,19 @@
+Classifying the equation and carrying initial data are distinct steps. Symbolic formulas help with standard families, while analytic routines expose intervals for numerical solutions.
+Ask for dependent variable, independent variable and initial data explicitly. Pair a slope field with a symbolic solution and show a residual and interval of existence.
+First-order models :: Separate variables, test exactness, identify special solutions and fit data. :: 1 2 3 4 5 20 a b
+Second-order equations :: Distinguish root multiplicities, resonance and forcing. :: 6 7 8 9 10 11 c d
+Transforms and series :: Translate delays, invert transforms and compute local series. :: 12 13 14 18 k l e f
+Systems and geometry :: Build phase portraits, classify equilibria and use matrix eigenvectors. :: 15 16 17 14.08 14.11 29.12 g h
+Numerical and boundary problems :: Approximate an initial value, discuss stability and separate boundary modes. :: 19 24.15 24.16 24.17 35.14 35.03 i j
+Lost equilibrium :: Which solution of y′=y² is lost on dividing by y²? :: The constant solution y=0 satisfies the original equation. Check equilibria before dividing.
+Finite-time blow-up :: For y′=y² and y(0)=2, when does the positive solution cease to exist forward in time? :: Integration gives y=2/(1−2t). Its first forward pole is at t=1/2. :: =1/2 :: 1/2
+Wronskian :: Are eˣ and 2eˣ independent solutions? :: One is twice the other, so their Wronskian is identically zero and they span one dimension.
+Damped oscillation :: What type of motion does y″+2y′+5y=0 describe? :: The roots are −1±2i, yielding decaying oscillation with angular frequency 2.
+Transforming initial data :: Write the Laplace transform of y′ when y(0)=3. :: Integration by parts gives sY(s)−3. The initial-value term matters when solving for Y.
+Series recurrence :: For y′=y and y(0)=1, find the coefficient of x⁴. :: Comparing coefficients yields (k+1)aₖ₊₁=aₖ. Thus a₄=1/24. :: =1/(4*3*2*1) :: 1/24
+Nullclines :: For x′=y and y′=−x, where is the velocity horizontal? :: A horizontal nonzero arrow requires y′=0 and x′≠0. Thus x=0 and y≠0.
+Linearization at zero eigenvalues :: Does the linearization of y′=−y³ at zero determine stability? :: Its linearization vanishes. The sign of the nonlinear field points toward zero from both sides.
+Euler error :: For y′=y, y(0)=1, compare one step of size 1 with two half steps at t=1. :: The approximations are 2 and 9/4. Refinement gives a different answer but this comparison alone is no rigorous error bound. :: =(1+1/2)^2 :: 9/4
+Boundary data :: Can y″=0 with y(0)=0 and y(1)=1 have more than one solution? :: Solutions are ax+b. The two independent boundary conditions give b=0 and a=1.
+Impulse forcing :: A unit impulse acts at t=a in y″+y=δ(t−a) on an initially resting oscillator. What jumps across a? :: The displacement stays continuous. Integrating the equation across a vanishing interval shows that velocity jumps up by one. Subsequently y=sin(t−a) until any further forcing.
+Convolution response :: Find y(t) when y′+y=1 and y(0)=0 using the impulse response. :: For t≥0 integrate exp(−(t−s)) from s=0 to t. This gives 1−exp(−t), which begins at zero and tends to one.

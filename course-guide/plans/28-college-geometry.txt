@@ -1,0 +1,18 @@
+Exact constructions and symbolic incidence proofs help students compare Euclidean, projective and non-Euclidean models. The meaning of distance and parallelism depends on the chosen geometry.
+Give the model a persistent label and allow constructions to be replayed from their givens. Display which side conditions a proof needs and separate a sample drawing from its algebraic certificate.
+Euclidean constructions :: Relate triangle centres, transformations, inversions and metric data. :: 1 2 3 4 8 20 07.19 a
+Projective and algebraic geometry :: Use homogeneous points, incidence, cross ratios and conic equations. :: 5 6 7 07.10 09.15 b c d
+Polygons, lattices and symmetry :: Measure lattice polygons and regular shapes and verify hypotheses. :: 9 10 17 19 07.04 33.08 e f
+Curved geometries :: Compare spherical and hyperbolic lines, distances and angle defects. :: 11 12 13 14 15 34.11 34.12 g
+Finite and alternative models :: Analyze incidence, combinatorial invariants and different metrics. :: 16 18 33.02 25.10 k h i j
+Degenerate constructions :: What goes wrong with the circumcircle through three distinct collinear points? :: Perpendicular bisectors of adjacent segments are parallel. No finite circle passes through all three points.
+Points at infinity :: Where do the affine lines y=1 and y=2 meet in homogeneous coordinates? :: Their equations are Y=Z and Y=2Z, giving Y=Z=0 and the common point [1:0:0].
+Homogeneous scale :: Do [2:4:2] and [1:2:1] describe different projective points? :: A common nonzero factor leaves a projective point unchanged. Both have affine representative (1,2).
+Projective invariance :: Does a projective transformation generally preserve Euclidean length? :: Incidence and cross ratios are preserved. An affine scaling already supplies a projectivity changing length.
+Reflection products :: What is the composition of two reflections in parallel Euclidean lines at distance d? :: A translation perpendicular to the lines through distance 2d. Its direction depends on the order.
+Pick's hypotheses :: Can Pick's theorem be applied directly to a smooth unit circle? :: It requires a simple lattice polygon. A circular boundary has no polygonal list of lattice edges.
+Spherical excess :: On the unit sphere, what multiple of π gives the area of a triangle with three right angles? :: The angle sum is 3π/2, so the excess and area are π/2. :: =3/2-1 :: 1/2
+Incidence counting :: In a finite projective plane of order 3 how many points lie on each line and how many points exist? :: Each line has q+1=4 points and the plane has q²+q+1=13. :: [new Integer(3+1),new Integer(3**2+3+1)] :: [4, 13]
+A metric geodesic :: In taxicab distance, must a shortest path from (0,0) to (1,1) be unique? :: Both coordinate orders give paths of length two. The triangle inequality proves two is minimal.
+Model comparison :: Can two distinct great circles on the sphere be parallel in the sense of having no intersection? :: Their planes through the origin intersect in a line, giving two antipodal intersection points.
+Parallel postulates :: In the hyperbolic plane how many geodesics through a point outside a given complete geodesic fail to meet it? :: Infinitely many. The two limiting parallels share an ideal endpoint with the line; the intervening family on the disjoint side includes ultraparallels.

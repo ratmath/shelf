@@ -1,0 +1,17 @@
+Factoring, complex arithmetic and solving standard equations have concise APIs. Domain restrictions are easy to lose when a quotient cancels or an equation is squared.
+Let a student toggle original and simplified expressions while keeping holes visible on both graphs. Show candidate roots with their substitutions and rejected roots with a reason.
+Complex numbers and polynomial structure :: Multiply, divide, factor and test roots. :: 1 2 3 4 5 6 a 06.12
+Rational and radical functions :: Simplify quotients, find holes, solve rational equations and reject extraneous values. :: 7 8 9 10 06.19 09.11 b c
+Exponentials and logarithms :: Apply inverse functions, solve growth equations and model interest. :: 11 12 13 15 06.18 09.14 d e
+Systems and transformations :: Solve multivariable systems and compose or invert rules. :: 14 16 17 06.20 05.11 f g h
+Sequences and the binomial theorem :: Use recurrence rules, finite sums, convergence and coefficient counts. :: 18 19 20 06.17 09.19 26.19 i j
+Conjugate roots :: A real polynomial has a root 2+i. Which other root follows and what quadratic factor results? :: Complex conjugation preserves a polynomial with real coefficients. Multiply (x−2−i)(x−2+i) to get x²−4x+5. :: ~ symbolic.expand("(x-2)^2+1") :: x^2 - 4*x + 5
+A removable hole :: Is (x²−4)/(x−2) defined at 2 after cancellation? :: The simplified rule is x+2 on the original domain x ≠ 2. The original quotient has a hole at (2,4). :: ~ symbolic.limit("(x^2-4)/(x-2)","x",2).value :: 4
+End behaviour :: What horizontal asymptote does (5x²+1)/(2x²−1) approach? :: Divide by x² in numerator and denominator and let 1/x² tend to zero. :: =5/2 :: 5/2
+Log domains :: Solve log(x−1) = log(3) over the reals. :: Injectivity on positive inputs gives x−1 = 3. Check x = 4 satisfies the domain. :: =3+1 :: 4
+Doubling intervals :: A culture doubles every 3 hours. What multiple of its initial size remains after 12 hours? :: Twelve hours contain four doubling periods. :: =2^(12/3) :: 16
+Vertex transformations :: Find the vertex and opening direction of y = −2(x+3)² + 5. :: The square vanishes at −3. Its negative coefficient makes (−3,5) the maximum.
+Inverse restrictions :: Why restrict x² to x ≥ 0 before naming √x as its inverse? :: On the full real line both 2 and −2 map to 4. The restriction makes squaring one-to-one and selects the nonnegative root.
+Elimination by addition :: Solve x+y = 7 and x−y = 1. :: Add the equations for 2x = 8 and substitute back to obtain (4,3). :: linalg.solve([[1,1],[1,-1]],[7,1]).exact().x.toStrings().flat().join(", ") :: 4, 3
+Coefficient extraction :: What is the coefficient of x³ in (1+2x)⁵? :: Choose three of five factors to supply 2x and multiply by 2³. :: discrete.binomial(5,3)*8n :: 80
+When a series diverges :: Does 1 − 1 + 1 − 1 + … converge in the ordinary sense? :: Its partial sums alternate between 1 and 0. They have no single limit.

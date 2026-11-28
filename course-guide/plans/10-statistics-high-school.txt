@@ -1,0 +1,17 @@
+The packages can calculate a statistic and its reference distribution. Deciding whether randomization, independence and sample size justify the model takes the data-collection story.
+Ask for the design and variable types before offering a test. Display the null model, shaded tail, units, hypotheses and confidence interpretation beside the numeric output.
+Data and description :: Summarize a distribution and explain the effects of scaling, outliers and sampling. :: 1 2 03.18 03.19 a b c 04.20
+Normal and linear models :: Standardize, fit a line, examine residuals and check extrapolation. :: 3 4 5 6 7 05.20 d e
+Chance and random variables :: Count, condition and combine discrete probabilities. :: 8 9 10 11 12 17.01 17.06 20
+Design and estimation :: Identify sampling distributions, compare intervals and state what repeated coverage means. :: 13 14 15 17.10 18.03 f g h
+Tests and decisions :: Match hypotheses to data and interpret significance, effect size and study design. :: 16 17 18 19 18.05 18.20 i j
+Resistant summaries :: Replace the largest of 1,2,3,4,5 by 100. What happens to the median? :: It stays 3 because the middle rank is unchanged. :: stats.median([1,2,3,4,100]) :: 3
+Random samples :: Is polling the first 50 people to reply to an online invitation a simple random sample? :: No. Participation depends on who sees and answers the invitation. A calculator cannot recover the missing selection probabilities.
+Random assignment :: Two classes choose different teaching methods. Can a difference in scores establish causation? :: Prior preparation and class composition may confound the comparison. Design a randomized comparison to support a causal claim.
+Standardizing units :: A score is 74 in a distribution with mean 62 and SD 8. Find its z-score. :: Subtract the mean and divide by the standard deviation. :: =(74-62)/8 :: 3/2
+Extrapolation :: A regression fitted on children aged 6–10 predicts height at age 60. Why distrust it? :: Sixty is outside the observed range and the growth mechanism changes. A small in-sample residual cannot validate that prediction.
+Standard error scaling :: If sample size increases from 25 to 100, what happens to the SE of an iid sample mean? :: The SE is σ/√n, so its new value is half the old one. :: =5/10 :: 1/2
+A confidence statement :: Does a 95% frequentist interval mean there is a 95% chance the fixed parameter lies inside this realized interval? :: The coverage statement concerns repeated samples and the procedure. The realized interval either covers the fixed parameter or misses it.
+Matching pairs :: Eight runners are timed before and after training. Which observations should be compared? :: Form one change per runner. A paired analysis retains the within-runner relationship.
+Type I errors :: A quality test has α = 0.05. Under its null model what does that number control? :: It sets the long-run probability or upper bound for rejecting a true null according to the test design.
+Practical significance :: A huge sample gives a small p-value for a 0.01-second saving. Is that enough to adopt the change? :: Compare an interval for the saving to a prespecified meaningful effect and the cost. A p-value alone does not price the decision.

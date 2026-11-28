@@ -1,0 +1,19 @@
+Vector and calculus packages give derivatives, integrals and enclosures. Correct coordinates, orientation and integration bounds often determine the answer before any arithmetic begins.
+Let students sketch the region, set bounds by sweeping a slice, and reverse an orientation visibly. Show the Jacobian factor and coordinate ranges beside the integrand.
+Spatial curves and vectors :: Compute projections, normals, velocities and planes. :: 1 2 20 09.10 34.01 a b 14.13
+Multivariable derivatives :: Compare directional change, tangent approximations and constrained extrema. :: 3 4 5 6 7 37.12 c d
+Multiple integrals :: Set up iterated integrals, reverse the order and change variables. :: 8 9 10 11 12 13 e f
+Vector fields :: Test conservativeness, compute circulation and use planar integral theorems. :: 14 15 16 17 22.09 g h 11.18
+Surfaces and flux :: Parametrize surfaces, choose orientations and compare flux with volume integrals. :: 18 19 34.08 34.10 k l i j
+Parametric speed :: For r(t)=(3t,4t,0), find speed. :: The velocity components are perpendicular with constant norm 5. :: algebraic.sqrt(9+16).toRational() :: 5
+A level surface :: Find a normal to x²+y²+z²=9 at (1,2,2). :: The gradient is twice the position vector, so (2,4,4) is a normal.
+Failure of a multivariable limit :: Does xy/(x²+y²) have a limit at the origin? :: It is zero on y=0 and 1/2 on y=x away from the origin. Different path limits disprove existence.
+An inconclusive Hessian :: At (0,0) the Hessian of x⁴+y⁴ vanishes. Is the point a minimum? :: Yes. Both fourth powers are nonnegative and equality requires both coordinates to vanish.
+Area scaling :: Under x=2u and y=3v, what area corresponds to the unit square? :: The determinant of the transformation is 6. Multiply the original area by its absolute value. :: linalg.det([[2,0],[0,3]]).exact() :: 6
+Mass from density :: A unit cube has density 2z. Find its mass. :: The x and y dimensions contribute one each. The integral of 2z from 0 to 1 is 1. :: =2*(1/2) :: 1
+Orientation reversal :: If the line integral of F along C is 7, what happens on the reversed curve? :: Reversing the velocity while retracing the curve negates the work. :: ~ =(-1)*7 :: -7
+Holes in a domain :: Does zero curl on the punctured plane guarantee a global potential? :: No. The field (−y,x)/(x²+y²) has circulation 2π around the unit circle. The usual simply connected domain hypothesis matters.
+Outward flux :: For F=(x,y,z), find outward flux through the boundary of the unit cube. :: Divergence is 3 everywhere. Integrate it over volume one. :: =3*1 :: 3
+Stokes orientation :: On an upward-oriented disk, which way must its positively oriented boundary travel as seen from above? :: The right-hand rule gives counterclockwise traversal. Reversing the surface normal reverses the boundary direction.
+An open surface :: Find the upward flux of (0,0,2) through the unit square in the plane z=0. :: The normal is (0,0,1) so the flux density is 2. Integrate this constant over unit area. :: =2*1*1 :: 2
+Boundary orientation :: Viewed from above, which way must one traverse the boundary of an upward-oriented horizontal disk in Stokes’ theorem? :: Counterclockwise. Curl the fingers of the right hand with the thumb pointing along the upward normal.

@@ -36,6 +36,7 @@ export function near(target, tol = 1e-6) {
       return e ? Math.abs(e[0] - targets[i]) <= lim && Math.abs(e[1] - targets[i]) <= lim : Math.abs(toNum(x) - targets[i]) <= lim;
     });
   };
+  fn.reference = { targets, tol, many: Array.isArray(target), complex: false };
   fn.text = `${targets.join(", ")} (to within ${tol})`;
   return fn;
 }
@@ -68,6 +69,7 @@ export function nearC(target, tol = 1e-8) {
       return far <= tol * Math.max(1, Math.hypot(c, d));
     });
   };
+  fn.reference = { targets, tol, many, complex: true };
   const show = ([a, b]) => (b === 0 ? `${a}` : `${a} ${b < 0 ? "−" : "+"} ${Math.abs(b)}i`);
   fn.text = `${targets.map(show).join(", ")} (to within ${tol})`;
   return fn;

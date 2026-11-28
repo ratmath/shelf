@@ -1,0 +1,19 @@
+Finite distributions make exact event arithmetic accessible. Densities, independence and conditioning require a model, and a mass interval containing one cannot certify normalization by itself.
+Give events names on a sample-space diagram and distinguish conditioning from intersection. For a density show the support, analytic normalization and the enclosure as separate fields.
+Events and conditioning :: Apply addition and product rules, Bayes and independence. :: 1 6 12 13 10.11 10.12 a b
+Discrete distributions :: Count finite outcomes, sample without replacement and model waiting times. :: 2 3 4 5 19 20 16.04 c
+Continuous laws :: Normalize, integrate densities, change variables and analyze order statistics. :: 7 8 9 17 18 12.07 d e
+Expectation and dependence :: Obtain moments, covariances and linear combinations. :: 11 16 10.10 18.03 k f g h
+Limits and processes :: Distinguish exact laws from asymptotic ones and analyze Markov chains. :: 10 14 15 10.13 18.01 l i j
+Conditional denominators :: A class has 8 left-handed students, including 3 musicians. Given left-handedness, what is the probability of musicianship under uniform sampling? :: Restrict the denominator to the eight left-handed students. :: =3/8 :: 3/8
+Disjoint or independent :: Can disjoint events each of positive probability be independent? :: Their intersection has probability zero while the product of the two probabilities is positive.
+Indicators :: Among four fair dice, what is the expected number of sixes? :: Sum the four indicator expectations. Independence is unnecessary for this expectation. :: =4*(1/6) :: 2/3
+CDF to density :: On [0,1] let F(x)=x³, extended by 0 and 1 outside. Find P(1/2<X≤1). :: Subtract the CDF at the lower endpoint. :: =1-(1/2)^3 :: 7/8
+Normalization as an equation :: Find c so cx is a density on [0,2]. :: Nonnegativity requires c≥0 and the exact integral is 2c. Solving 2c=1 gives 1/2. :: ~ symbolic.solve("2*c=1","c") :: c = 1/2
+Total expectation :: Two equally likely groups have conditional means 3 and 9. Find the overall mean. :: Average the conditional means with the group probabilities. :: =(3+9)/2 :: 6
+Dependence with zero covariance :: If X is uniform on {−1,0,1} and Y=X², can Cov(X,Y) vanish? :: E[X]=E[X³]=0 by symmetry. Yet Y is determined by X, so zero covariance does not establish independence.
+Variance of a sum :: Find Var(X+Y) for variances 4 and 9 and covariance −1. :: Include twice the covariance. :: =4+9+2*(-1) :: 11
+Absorbing states :: A process stays in state B once it arrives. Which transition row represents B in the state order A,B? :: The row is [0,1]. Each entry is conditional on starting in B.
+Markov's inequality :: For nonnegative X with E[X]=3, bound P(X≥12). :: The contribution from X≥12 is at least 12 times its probability. :: =3/12 :: 1/4
+Law of total variance :: Within each of two equally likely groups the variance is 1. Their means are 2 and 6. Find the overall variance. :: Add the expected within-group variance 1 to the between-group variance of the means, 4. :: =1+((2-4)^2+(6-4)^2)/2 :: 5
+Weak law of large numbers :: Independent coin flips have heads probability 1/2. Bound the chance that the average of 100 flips differs from 1/2 by at least 1/5. :: The sample mean has variance (1/4)/100. Chebyshev gives an upper bound of (1/400)/(1/25)=1/16. :: =(1/4)/100/(1/5)^2 :: 1/16

@@ -1,0 +1,18 @@
+Symbolic antiderivatives and analytic enclosures serve different assignments. A decimal midpoint cannot answer a request for an exact form, and a series test may leave an endpoint undecided.
+Offer a method selector for integration and a separate convergence panel for each endpoint. Draw a rotation axis beside the region and let students choose the partition direction.
+Integration techniques :: Select parts, substitution, trigonometric identities or partial fractions. :: 1 2 3 4 5 6 11.19 a
+Integrals and geometry :: Establish improper limits, set up solids and bound quadrature error. :: 7 8 9 10 11 11.20 b c
+Sequences and convergence :: Analyze limits and choose tests for positive, alternating or signed terms. :: 12 13 14 15 23.03 23.04 d e
+Power series :: Find convergence intervals, expand about a centre and estimate truncation error. :: 16 17 18 19 23.07 23.12 f g
+Polar and parametric applications :: Set limits, compute area and apply sums or integrals to models. :: 20 09.08 09.17 13.20 k h i j
+Recognizing a derivative :: Find an antiderivative of 2x/(1+x²) and give its real domain. :: Substituting u=1+x² gives log(1+x²)+C. Its logarithm has positive argument for every real x. :: ~ String(symbolic.integrate("2*x/(1+x^2)","x")) :: log(x^2 + 1) + C   (proven: its derivative is the integrand)
+Shells :: Rotate the region 0≤y≤x, 0≤x≤1 about the y-axis. What is the coefficient of π in the volume? :: Shell radius and height both equal x. Integrate 2x² from 0 to 1. :: symbolic.integrate("2*x^2","x",{from:0,to:1}).value :: 2/3
+Principal value :: Does symmetry give an ordinary improper integral of 1/x on [−1,1]? :: Each one-sided integral diverges. Symmetric truncation gives principal value zero, a different question.
+Necessary term test :: Can the infinite series with terms n/(n+1) converge? :: Its terms approach 1. Failure of the necessary zero-term condition forces divergence. :: ~ analytic.sequence("n/(n+1)").limit() :: 1
+Absolute versus conditional :: How does the alternating harmonic series converge? :: Decreasing magnitudes tending to zero give convergence. Absolute values give the divergent harmonic series.
+Endpoint tests :: For the series with terms xⁿ/n starting at n=1, which endpoints of (−1,1) extend the convergence interval? :: At −1 it is alternating harmonic. At 1 it is harmonic. The interval is [−1,1). :: analytic.powerSeries("1/n",{from:1}).interval().text :: [-1, 1)
+Shifting a series :: Find the coefficient of x⁵ in x² exp(x). :: It comes from x³/3! in the exponential. :: =1/(3*2*1) :: 1/6
+Polar symmetry :: Why can integrating over 0≤θ≤2π double-count the circle r=2 cos θ? :: At θ+π the radius changes sign and the direction reverses, giving the same point. Use an interval of length π to trace the circle once.
+Hydrostatic force :: A 1 m² vertical strip is centred at 2 m depth in water of weight density 9800 N/m³. Find its force if pressure varies linearly with depth. :: Multiplying area by pressure at the centroid is exact for this plane surface. :: =9800*2*1 :: 19600
+Error of a geometric tail :: How large is the sum of (1/3)ⁿ from n=5 to infinity? :: Divide the first omitted term by one minus the ratio. :: =(1/3)^5/(1-1/3) :: 1/162
+Parametric arc length :: A point follows (3t,4t) from t=0 to t=2. Find the distance traveled. :: Its velocity has length 5 at all times. Integrating the speed over two time units gives 10. :: =2*5 :: 10

@@ -1,0 +1,17 @@
+Angle units and principal branches determine which answers mean what the course expects. Keep exact unit-circle values until the problem requests a decimal.
+Place a unit circle beside the graph, with turns, radians and degrees sharing a cursor. Let learners specify an interval before solving a periodic equation and inspect a parametric curve's direction.
+Circular functions :: Convert angles, read a reference triangle and solve over stated intervals. :: 1 2 3 4 5 7 a 07.07
+Graphs and vectors :: Identify sinusoidal features, change coordinates and work with complex rotations. :: 6 8 9 10 08.01 07.16 b c
+Algebraic and exponential models :: Locate zeros and asymptotes, solve logarithmic equations and fit growth. :: 11 12 13 14 08.05 08.10 d e
+Conics and parametric curves :: Read axes and centres, eliminate parameters and track orientation. :: 15 16 17 18 07.11 f g 08.17
+Sequences and limits :: Sum progressions, examine rational limits and interpret function domains. :: 19 20 08.18 08.19 11.02 h i j
+Terminal angles :: Find the least nonnegative angle coterminal with −510°. :: Add two full revolutions to enter [0,360). :: =-510+2*360 :: 210
+Arc speed :: A wheel of radius 3 m spins through 2 radians per second. What is its rim speed? :: Linear speed equals radius times angular speed in radians per second. :: =3*2 :: 6
+Vector components :: A displacement is 3 units east and 4 north. What is its length? :: The components are perpendicular. :: algebraic.sqrt(3*3+4*4).toRational() :: 5
+Vertical asymptotes :: Does every denominator zero create a vertical asymptote? :: No. The factor at x=1 in (x²−1)/(x−1) cancels. The graph approaches 2 there.
+Log scales :: On a base-ten logarithmic axis, what factor separates readings 2 and 5? :: Divide 10⁵ by 10². :: =10^(5-2) :: 1000
+Parabola from focus :: Describe the set equidistant from (0,1) and the line y = −1. :: Equate squared distances x²+(y−1)² = (y+1)² to obtain y=x²/4.
+Tracing direction :: The curve (cos t, sin t) starts at (1,0). Which way does it travel as t increases from zero? :: The initial velocity is (0,1), so the path moves counterclockwise.
+Average rate of change :: Find the average change per unit x of x² on [2,5]. :: Use the secant slope, subtracting outputs and dividing by the input change. :: =(5^2-2^2)/(5-2) :: 7
+Piecewise continuity :: For x<1 let f(x)=2x and for x≥1 let f(x)=k. Which k joins the pieces continuously? :: Match the left limit 2 to the right-hand value k. :: =2*1 :: 2
+Inverse composition :: Does arccos(cos(5π/3)) equal 5π/3? :: Its principal value lies in [0,π]. The angle with cosine 1/2 in that interval is π/3.

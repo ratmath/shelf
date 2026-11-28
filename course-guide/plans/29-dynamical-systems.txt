@@ -1,0 +1,17 @@
+Exact orbits are excellent for short experiments. Denominators can grow rapidly, and a finite trajectory does not decide asymptotic behavior. A multiplier of magnitude one calls for nonlinear analysis.
+Offer exact, enclosed and floating orbits side by side with a bit budget and initial uncertainty. Attach a parameter and orbit dependence label to every Lyapunov estimate.
+Maps and stability :: Find fixed points, iterate maps and distinguish linear from nonlinear stability. :: 1 2 3 7 8 20 a b
+Families and bifurcations :: Track cycles, identify parameter conditions and test proposed periods. :: 4 5 9 10 13 14.08 c d
+Flows :: Locate equilibria, linearize a system and interpret planar and spatial motion. :: 11 12 15.15 15.16 15.17 e f 24.17
+Chaos and coding :: Compare trajectories, sensitivity, symbolic itineraries and measure-dependent exponents. :: 6 19 30.09 17.14 j g h 24.01
+Fractals and discrete dynamics :: Compute dimensions, bound escape and read cellular-automaton patterns. :: 14 15 16 17 18 33.16 33.17 i
+Fixed versus periodic :: A map sends a→b→a with a≠b. Is a a fixed point of the map or its square? :: It has least period two, so the second iterate fixes a while the first does not.
+Iteration in exact fractions :: For f(x)=2x(1−x), find f(1/4). :: The first iterate is 3/8. :: chaos.logistic(2).orbit("1/4",1).at(-1) :: 3/8
+Saddle-node signature :: For fᵣ(x)=x+r−x², how many real fixed points appear as r crosses zero? :: Solve x²=r. Negative r has none, zero has one double solution and positive r has two.
+Transcritical exchange :: For the flow x′=rx−x², identify the two equilibrium branches. :: They are x=0 and x=r. The derivative r−2x has opposite signs on the branches and they exchange stability at r=0.
+Trace and determinant :: A real planar Jacobian has negative determinant. What does this imply locally at a hyperbolic equilibrium? :: Its two eigenvalues are real and have opposite signs. The equilibrium is a saddle.
+Conserved energy :: For x′=y, y′=−x, why do trajectories stay on circles? :: The derivative of x²+y² is 2xy−2yx=0. The level curves of the conserved quantity are circles about the origin. :: ~ symbolic.equal("2*x*y+2*y*(-x)","0") :: equal (normal form)
+Exceptional orbit :: At r=4 does the logistic fixed orbit x=0 have Lyapunov exponent log 2? :: Its derivative is always 4 and hence its exponent is log 4. The almost-everywhere value log 2 refers to a different statement.
+Map identity :: For f(x)=x what is the Lyapunov exponent along any orbit? :: Every iterate has derivative 1 and log 1=0. At the reviewed pin a user-assigned map name can select a theorem for a different formula, so derive this value from the derivative.
+Escape versus membership :: For z→z²+c with z₀=0 and c=2, why does the critical orbit escape? :: It reaches 2 and then 6. Once above 2 on the positive axis, each subsequent value grows. A long bounded-looking finite prefix alone would not prove membership.
+Invariant intervals :: Prove that the logistic map 4x(1−x) sends [0,1] into [0,1]. :: The product is nonnegative on the interval and equals 1−4(x−1/2)², so its maximum is one. This range argument makes all subsequent real iterates in the interval well-defined. :: ~ symbolic.equal("4*x*(1-x)","1-4*(x-1/2)^2") :: equal (normal form)

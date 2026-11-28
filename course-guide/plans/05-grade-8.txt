@@ -1,0 +1,17 @@
+Students can move between exact roots and decimal estimates. A symbolic value alone does little to show why two lines have one intersection or why a transformation preserves length.
+Link a graph, a table and the symbolic equation. Drag points at integer grid locations, keep slope as a ratio, and label the exact radical alongside its decimal approximation.
+Number systems :: Compare rational and irrational values, simplify roots and use exponent laws. :: 1 2 3 4 5 a b 04.08
+Linear models :: Distinguish proportional from affine change and read a slope from two points. :: 6 7 8 9 12 04.01 c d
+Systems and data :: Solve intersecting-line problems and judge how well a trend describes data. :: 10 11 20 10.07 e f 06.07 03.11
+Distance and solids :: Use right triangles, units and volume ratios. :: 13 14 15 16 17 03.17 g h
+Transformations and angles :: Use coordinate rules to explain congruence, similarity and angle relations. :: 18 19 07.01 07.16 07.17 04.15 i j
+Bounding a square root :: Between which consecutive integers is √70? :: Compare 8² = 64 and 9² = 81 with 70. Monotonicity of squaring on nonnegative inputs puts the root between 8 and 9. :: [8,9].map(n=>new Integer(n).pow(2)).map(String).join(", ") :: 64, 81
+Magnitude in scientific notation :: How many times as large is 6×10⁷ as 3×10⁴? :: Divide the coefficients and subtract the exponents. :: =(6*10^7)/(3*10^4) :: 2000
+Initial value :: A tank already holds 9 litres and fills at 2 litres per minute. How much after 7 minutes? :: Its affine model is 9 + 2t. :: =9+2*7 :: 23
+Vertical lines :: Can the line through (2,1) and (2,5) have a finite slope? :: Its run is zero. No finite rise-to-run ratio exists. Write x = 2.
+Outliers :: A scatterplot has one point far to the right. What should you inspect before trusting a fitted slope? :: Compare the trend with and without the point, check the data entry and explain whether the point belongs to the population.
+Residual sign :: A line predicts 12 units and the observed value is 9. Find and interpret the residual. :: Observed minus predicted is −3. The point is below the line. :: =9-12 :: -3
+Diagonal of a box :: A box has perpendicular edges 2, 3 and 6. Find its space diagonal. :: The squared diagonal is 4+9+36 = 49, hence the positive length is 7. :: algebraic.sqrt(49).toRational() :: 7
+Cylinder scaling :: With height fixed, what happens to volume when the radius doubles? :: The two factors of radius each double, while π and height stay fixed. :: =2^2 :: 4
+Composition of translations :: Translate (1,−1) by (2,3) and then (−4,1). Where does it end? :: Add each displacement to the corresponding coordinate. :: [new Integer(1+2-4),new Integer(-1+3+1)] :: [-1, 3]
+Congruence evidence :: Does an enlargement of a nondegenerate triangle by factor 2 preserve congruence? :: Its angles stay the same and all side lengths double. It is similar and fails the equal-side-length test for congruence.

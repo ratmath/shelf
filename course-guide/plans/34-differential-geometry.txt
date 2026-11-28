@@ -1,0 +1,18 @@
+Coordinate computations become manageable when the parametrization and metric are explicit. Interpreting singular charts, orientation and intrinsic geometry is a separate mathematical task.
+Keep the chart, parameter range and chosen normal visible. Link a curve or surface plot to tangent vectors and offer coordinate and orthonormal components side by side.
+Geometry of curves :: Compute speed, length, curvature and Frenet frames and diagnose regularity. :: 1 2 3 4 5 6 a 13.20
+Geometry of surfaces :: Compute parametrizations, area elements, first forms and intrinsic distances. :: 8 10 11 13 13.19 13.13 b c
+Curvatures :: Interpret signed principal curvatures, compute Gaussian curvature and study minimal surfaces. :: 7 9 14 15 20 13.06 d e
+Connections and geodesics :: Compute coefficients and parallel transport and distinguish local from global minimization. :: 12 16 17 18 28.12 28.13 f g
+Global geometry :: Use Gauss–Bonnet, change charts and compare geometry with topology. :: 19 33.08 33.14 28.11 k h i j
+Regular parametrization :: Is γ(t)=(t³,0) regular everywhere? :: Its velocity vanishes at zero, so this parametrization fails regularity there even though its image is a straight line.
+Surface patches :: At which latitudes does the usual longitude-latitude chart of a sphere lose rank? :: Longitude has no effect at either pole. The longitude derivative vanishes there while the sphere itself remains smooth.
+Area scale :: A patch has first-form coefficients E=4, F=1, G=2. What is the square of its area density? :: The determinant EG−F² is 7, so the density itself is √7. :: =4*2-1^2 :: 7
+Change of normal :: What happens to mean and Gaussian curvature when a unit normal is reversed? :: Both principal curvatures reverse sign. Their mean changes sign and their product stays fixed.
+Umbilic points :: How can the shape operator identify an umbilic? :: At an umbilic it is a scalar multiple of the identity. Every tangent direction is then principal.
+Geodesic length :: Is a great-circle arc longer than a semicircle length-minimizing on the unit sphere? :: It is geodesic but the complementary arc along the same circle is shorter.
+Straightest paths :: In Euclidean Cartesian coordinates what do the geodesic equations reduce to? :: All Christoffel symbols vanish, so each coordinate has second derivative zero in an affine parameter.
+Flat torus :: What does Gauss–Bonnet predict for total curvature of a smooth closed torus? :: Its Euler characteristic is zero, so the integral of Gaussian curvature is zero. This allows positive and negative regions.
+Scaling :: A sphere of radius 3 has what Gaussian curvature? :: Principal curvatures have magnitude 1/3, so their product is 1/9. :: =1/3^2 :: 1/9
+Chart independence :: Why can Christoffel symbols vanish at a point even when curvature does not? :: Normal coordinates remove first-order metric variation there. Curvature involves derivatives of the connection as well.
+Holonomy and area :: Parallel transport around a positively oriented octant triangle on the unit sphere turns a vector through what angle modulo 2π? :: The signed holonomy is the integral of Gaussian curvature over the triangle. Its area is one eighth of 4π, so the turn is +π/2 modulo 2π for the positive orientation.

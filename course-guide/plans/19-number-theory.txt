@@ -1,0 +1,18 @@
+Exact integers and modular routines support calculations and witness checks. Success on a list of primes cannot establish a statement quantified over every prime.
+Keep the modulus attached to every residue. Offer extended-Euclid steps, probable-prime versus proven-prime labels and a separate pane to replay certificates.
+Divisibility and congruence :: Compute gcds, inverses, residue classes and simultaneous congruences. :: 1 2 3 16.10 16.12 16.13 a b
+Primes and arithmetic functions :: Count divisors, evaluate multiplicative functions and prove elementary identities. :: 4 5 6 7 19 20 02.17 c
+Quadratic and multiplicative residues :: Compare Legendre and Jacobi symbols, solve squares and find orders. :: 8 9 10 11 12 20.13 d e
+Primality and representation :: Distinguish witnesses, pseudoprimes and sums of squares. :: 13 14 15 21.03 16.19 f g h
+Diophantine methods :: Solve linear equations, use continued fractions and relate factorization to integer solutions. :: 16 17 18 16.11 20.19 k i j
+Divisibility criterion :: When can ax≡b modulo m be solved? :: A solution exists exactly when gcd(a,m) divides b. Divide by that gcd to obtain an invertible coefficient modulo the reduced modulus.
+Noncoprime moduli :: Can x≡1 mod 4 and x≡2 mod 6 hold simultaneously? :: A shared solution would have to be both odd and even. The residues disagree modulo gcd(4,6)=2. :: ~ numtheory.gcd(4,6) :: 2
+Infinitude of primes :: Why does adding one to a product of finitely many primes rule out a complete finite prime list? :: Every listed prime leaves remainder one. Any prime divisor of the new integer is outside the list, even when the new integer is composite.
+Squares modulo eight :: Which residues can an odd square have modulo 8? :: Write an odd number as 2k+1. Its square is 4k(k+1)+1, and one of k,k+1 is even. The only residue is 1. :: [1,3,5,7].map(x=>numtheory.modPow(x,2,8)) :: [1, 1, 1, 1]
+Order divisibility :: In a group of order 12, can an element have order 5? :: Lagrange's theorem forces the element order to divide 12. Five does not.
+Factoring a difference :: Factor 1001 by spotting a small divisor and finish the factorization. :: 1001=7×143=7×11×13. Check the three prime factors multiply back. :: =7*11*13 :: 1001
+A modular obstruction :: Can x²+y² equal 3 modulo 4? :: The only square residues are 0 and 1. Pairwise sums give 0, 1 or 2. :: ~ [0,1,2,3].map(x=>numtheory.modPow(x,2,4)) :: [0, 1, 0, 1]
+Valuation of a product :: Find the power of 3 dividing 18×27. :: The valuations 2 and 3 add. The highest power is 3⁵. :: =3^5 :: 243
+A primitive triple :: Use m=3,n=2 in Euclid's formula. Which Pythagorean triple results? :: The legs are m²−n² and 2mn. The hypotenuse is m²+n², giving (5,12,13). :: [new Integer(3**2-2**2),new Integer(2*3*2),new Integer(3**2+2**2)] :: [5, 12, 13]
+Uniqueness in a residue interval :: Why is there exactly one representative in {0,…,m−1} for each integer modulo positive m? :: Division with remainder supplies one. Two representatives in that interval differing by a multiple of m must coincide.
+Descent :: Why does x²=2y² have no positive integer solutions? :: A solution forces x even and then y even. Dividing both by two produces a solution with a smaller positive y, contradicting minimality.
