@@ -1045,7 +1045,7 @@ console.log(analytic.fixedPoint("cos(x)", "1/2").root);</code></pre>
 <p class="kicker">Day 40 / 40 <span>·</span> Function sequences</p><h2>Failure of a tail certificate</h2>
 <div class="statusline"><span class="tag assisted">Assisted</span><span>@ratmath/analytic</span></div>
 <h3>Problem</h3><div class="question">For aₙ=1/(1+(n−50)²), what is the least positive N with aₙ&lt;1/2 for all n≥N?</div>
-<h3>Worked solution</h3><div class="working">Values at 49,50,51 violate the strict inequality. From 52 onward the denominator is at least 5 and increases. The pinned verifier can accept an altered N=1, so check this argument independently.</div><h3>Using RatMath</h3><p>Enter the term in n. The sequence method works with the rule for the terms, so retain the index and its starting value when adapting the example.</p>
+<h3>Worked solution</h3><div class="working">Values at 49,50,51 violate the strict inequality. From 52 onward the denominator is at least 5 and increases. The certificate's verifier replays every index below 52, so an altered N=1 is rejected. The argument above is still the proof a student should write.</div><h3>Using RatMath</h3><p>Enter the term in n. The sequence method works with the rule for the terms, so retain the index and its starting value when adapting the example.</p>
 <div class="codehead"><span>JavaScript module</span><button type="button" data-copy>Copy example</button></div><pre class="source"><code>import * as analytic from "@ratmath/analytic";
 
 console.log(analytic.sequence("1/(1+(n-50)^2)").nFor("1/2").N);</code></pre>

@@ -858,12 +858,12 @@ console.log(String(symbolic.solve("sqrt(2x + 3) = x", "x")));</code></pre>
 <h3>Problem</h3><div class="question">Does every denominator zero create a vertical asymptote?</div>
 <h3>Worked solution</h3><div class="working">No. The factor at x=1 in (x²−1)/(x−1) cancels. The graph approaches 2 there.</div><h3>Working without a calculator</h3><p>Use the argument or construction in the worked solution. This lesson assigns the reasoning to the student.</p>
 <section class="input-range"><h3>Input range and limits</h3><p><strong>Typical inputs for this unit.</strong> Polynomials of degree 2–5, simple rational functions and one exponential or logarithm at a time.</p><p><strong>Scope of verification.</strong> This day asks for a hand argument, construction or interpretation. The worked instance gives the input. General claims need the reasoning shown above. A measured time, memory ceiling or finite input sweep would not verify that claim.</p></section>
-<aside class="practice"><h3>Problem-set practice</h3><p>Locate zeros and asymptotes, solve logarithmic equations and fit growth.</p><p><strong>Companion problem.</strong> On a base-ten logarithmic axis, what factor separates readings 2 and 5?</p><p><a href="#day-24"><span>Day 24</span> Log scales</a> · worked example</p></aside></article>
+<aside class="practice"><h3>Problem-set practice</h3><p>Locate zeros and asymptotes, solve logarithmic equations and fit growth.</p><p><strong>Companion problem.</strong> On a base-ten logarithmic axis, two points sit at positions 2 and 5, that is at 10² and 10⁵. What factor separates the values they mark?</p><p><a href="#day-24"><span>Day 24</span> Log scales</a> · worked example</p></aside></article>
 <article class="panel lesson" id="day-24" aria-label="Day 24" hidden>
 <p class="kicker">Day 24 / 40 <span>·</span> Algebraic and exponential models</p><h2>Log scales</h2>
 <div class="statusline"><span class="tag direct">Direct calculation</span><span>@ratmath/core</span></div>
-<h3>Problem</h3><div class="question">On a base-ten logarithmic axis, what factor separates readings 2 and 5?</div>
-<h3>Worked solution</h3><div class="working">Divide 10⁵ by 10².</div><h3>Using RatMath</h3><p>Put the arithmetic inside the R tag so RatMath parses the literals. Keep fractions as ratios throughout the calculation and attach the units from the problem to the result.</p>
+<h3>Problem</h3><div class="question">On a base-ten logarithmic axis, two points sit at positions 2 and 5, that is at 10² and 10⁵. What factor separates the values they mark?</div>
+<h3>Worked solution</h3><div class="working">Equal steps on the axis are equal factors. Divide 10⁵ by 10².</div><h3>Using RatMath</h3><p>Put the arithmetic inside the R tag so RatMath parses the literals. Keep fractions as ratios throughout the calculation and attach the units from the problem to the result.</p>
 <div class="codehead"><span>JavaScript module</span><button type="button" data-copy>Copy example</button></div><pre class="source"><code>import { R } from "@ratmath/core";
 
 console.log(String(R`10^(5-2)`));</code></pre>
