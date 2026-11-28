@@ -21,7 +21,7 @@ normal | For extreme tails, rounding a CDF to 1 before subtracting loses informa
 infer | Tail probability, degrees of freedom, ties and variance assumptions matter. A larger sample cannot repair an inappropriate test or model.
 regress | Rows, predictors and coefficient bit lengths all affect cost. A perfect line tests arithmetic, while noisy, singular or nearly collinear data require different diagnostics.
 dice | A sum of dice has only 5n+1 totals. Exact convolution still slows as support and rational weights grow. Enumerating ordered tuples grows as 6ⁿ.
-tuples | Constructing complete ordered outcomes takes space proportional to at least 6ⁿ. Use a sum distribution if the assignment only needs the total.
+tuples | An independent product stores its factors. Point lookup multiplies one weight per die. An arbitrary predicate may visit 6ⁿ tuples; asking for all entries also consumes exponential space.
 chain | An explicit transition matrix has n² entries. Check row sums, closed communicating classes and periodicity before interpreting a stationary law as a limit.
 density | Check total mass and nonnegativity on the full support. An interval containing one may leave room for an invalid density.
 sample | Required size grows roughly as the inverse square of the margin. Check the exact ceiling of both returned bound endpoints before trusting a large integer n.
@@ -55,7 +55,7 @@ automaton | Determinization may require up to 2ⁿ subsets of n NFA states. Lite
 machine | Simulation cost depends on executed transitions and tape use. Reaching a step budget establishes an incomplete trace only.
 orbit | For r=4 from 1/3 the reduced denominator squares each iterate. Exact integer growth can end a computation long before the orbit leaves [0,1].
 fractal | The middle-thirds set has 2ⁿ surviving intervals at stage n. Drawing or retaining every interval therefore consumes exponential space.
-bisection | The displayed iteration trace uses doubles; precision eventually stops improving. A valid bracket with several roots can give different roots for the trace and certified result.
+bisection | The displayed iteration trace uses doubles; precision eventually stops improving. A bracket with several roots can select different roots under different starting bounds. Compare the returned enclosure with the trace.
 sequence | A tiny ε may force a very large witness index. Check the whole tail when certifying an N for a nonmonotone sequence.
 quad | A cubic integrates exactly under Simpson’s rule. Other integrands need an error estimate, smoothness conditions and checks near singular endpoints.
 ode | Smaller steps reduce Euler truncation error for a suitably stable problem. The teaching trace uses doubles. Stiff equations can require vastly smaller steps.
@@ -102,3 +102,6 @@ simdim | The formula assumes the specified contraction ratios and separation hyp
 parallelogram | The theorem entry has no numeric argument. These times include an additional coordinate check. The symbolic certificate, with its hypotheses, supplies the general argument.
 ninepoint | The built-in theorem has fixed symbolic inputs. The independent right-triangle specialization tests coordinates at several scales; degenerate triangles fall outside the theorem.
 solids | These inputs select named solids from a finite catalog. Mesh processing for an arbitrary number of faces would be a different operation.
+coins | The supported currency is USD with US coin denominations. Amounts can remain exact rational values until the problem specifies cent rounding.
+clock | Clock arithmetic accepts whole seconds and tracks midnight crossings. Keep the shift plus starting seconds within the safe integer range. Very large exact durations can lose seconds on conversion to Number.
+calendar | Simple dates use the proleptic Gregorian calendar for years 1 through 9999. For elapsed civil time across zones or daylight-saving changes use a zoned time library.

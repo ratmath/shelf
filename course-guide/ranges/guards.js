@@ -29,7 +29,7 @@ export const guards = [
   [
     /logic\.(truthTable|countModels|minterms|maxterms)\(/,
     "logic/src/semantics.js",
-    78,
+    98,
     "A displayed truth table is capped at 16 atoms. Packed bit-table operations have a 22-atom library limit and can hit an engine limit sooner.",
   ],
   [
@@ -41,8 +41,8 @@ export const guards = [
   [
     /stats\.dice\(|stats\.die\([^)]*\)\.power\(/,
     "stats/src/finite.js",
-    122,
-    "A finite distribution product refuses more than 2,000,000 outcomes in an intermediate step. Storing the tuples can exhaust a smaller heap before that guard.",
+    160,
+    "Accessing all entries of an implicit product is capped at 2,000,000 outcomes. Point lookup and streaming work beyond this listing guard.",
   ],
   [
     /stats\.mannWhitneyTest/,

@@ -88,6 +88,7 @@ export function apiInfo(d) {
 export function workload(d, unit) {
   const { paths, methods, code } = apiInfo(d);
   if (!paths.length && !d.module) return null;
+  if (/units\.Q\([^)]*\b(quarter|dime|nickel|penny|cent|USD)\b/.test(code)) return {id:"coins",match:true};
   if (code.includes("logic.recursive")) {
     if (/\bfactorial\.at/.test(code)) return { id: "recursion", match: true };
     if (/\bmu\(/.test(code)) return { id: "mu", match: true };
@@ -96,6 +97,7 @@ export function workload(d, unit) {
   let best = null,
     score = 0;
   for (const [id, p] of Object.entries(probes)) {
+    if(id==="coins")continue;
     const names = p.api.split(" / ");
     const hit = names.every((name) => {
       const parts = name.split(".");

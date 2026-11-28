@@ -1,6 +1,7 @@
 export const findings = [
   {
     id: "input",
+    status: "Input contract",
     title: "An integer can lose a digit before RatMath receives it",
     matches: /\b(Rational|Integer|Number)\b|R`/,
     text: "The decimal integer 9007199254740993 supplied as a JavaScript Number has already become 9007199254740992. The Rational constructor refuses this unsafe Number. Supply a BigInt or an exact string. Converting a rounded Number back to BigInt preserves the earlier error.",
@@ -21,9 +22,10 @@ export const findings = [
   },
   {
     id: "bigint",
+    status: "Runtime limit",
     title: "BigInt capacity depends on the runtime",
     matches: /\.pow\(|\*\*|\.orbit\(|R`[^`]*\^/,
-    text: "On Bun 1.4.0 the shift producing 2^1048575 succeeded and the next one raised a BigInt size error. Node accepted both in this checkout. An intermediate numerator or denominator can reach the limit while the represented value is small.",
+    text: "Bun 1.4.2 and Node both accepted 2^1048575 and 2^1048576. The latter shift failed on Bun 1.4.0. Core now declares Bun ≥1.4.2. Passing these two shifts only establishes a lower bound on capacity.",
     run: () =>
       [1048575, 1048576].map((k) => {
         try {
@@ -35,16 +37,18 @@ export const findings = [
   },
   {
     id: "modelbits",
-    title: "A 20-atom truth table reaches Bun’s BigInt limit",
+    status: "Fixed",
+    title: "The 20-atom model count passes",
     matches: /countModels|truth.table/i,
-    text: "Counting models of a disjunction of 20 distinct atoms needs a truth bitset with 2²⁰ positions. Node returned 1048575. Bun 1.4.0 raised a BigInt size error before the library’s 22-atom guard. This is a runtime refusal at a realistic computational assignment size.",
+    text: "The disjunction of 20 distinct atoms has 2²⁰−1 = 1048575 satisfying assignments. Both runtimes now return that count. Logic also removed the extra bit required by its earlier intermediate mask.",
     run: (s) => String(s.logic.countModels(Array.from({ length: 20 }, (_, i) => "p" + i).join(" | "))),
   },
   {
     id: "split",
-    title: "A negative denominator can put a mediant outside its interval",
+    status: "Fixed",
+    title: "Mixed-denominator mediants stay inside the interval",
     matches: /mediant|FractionInterval/,
-    text: "Splitting [1/(−2),1/3] returned a split point of 2. Write the first endpoint as −1/2 and check that each child stays inside the parent.",
+    text: "Splitting [1/(−2),1/3] now gives a common endpoint 0/5. Both child intervals lie inside the parent.",
     run: (s) =>
       new s.FractionInterval(new s.Fraction(1, -2), new s.Fraction(1, 3))
         .mediantSplit()
@@ -52,16 +56,24 @@ export const findings = [
   },
   {
     id: "density",
-    title: "An enclosure of one can admit an unnormalized density",
+    status: "Qualified",
+    title: "A density can carry unproven total mass",
     matches: /fromDensity|normalize.*density/i,
-    text: "On [0,1], (1+10⁻⁵⁰)cos(x)/sin(1) has mass 1+10⁻⁵⁰. fromDensity accepted it with mass status “enclosure”. An interval containing one cannot certify equality to one.",
-    run: (s) => s.stats.fromDensity("(1+1/10^50)*cos(x)/sin(1)", [0, 1]).checks,
+    text: "On [0,1], (1+10⁻⁵⁰)cos(x)/sin(1) has mass 1+10⁻⁵⁰. The default result reports massProven=false and supplies its enclosure. Pass {requireExactMass:true} when a proof of unit mass is required. The strict option refuses this example.",
+    run: (s) => {
+      const f="(1+1/10^50)*cos(x)/sin(1)";
+      const {mass,massProven}=s.stats.fromDensity(f,[0,1]).checks;
+      let strict="accepted";
+      try { s.stats.fromDensity(f,[0,1],{requireExactMass:true}); } catch(e){ strict=e.name; }
+      return {mass,massProven,strict};
+    },
   },
   {
     id: "sample",
-    title: "A large sample size can round to the wrong integer",
+    status: "Fixed",
+    title: "Large sample sizes preserve the exact ceiling",
     matches: /sampleSize|power analysis/i,
-    text: "At margin 10⁻⁹, σ=1 and 95% confidence, both endpoints of the returned bound have ceiling 3841458820694125959. The returned n represents 3841458820694126080. Read the ceilings as exact integers and check that they agree.",
+    text: "At margin 10⁻⁹, σ=1 and 95% confidence, n and the ceilings of both bound endpoints now equal 3841458820694125959. The large result is a BigInt. Preserve that type during further calculations.",
     run: (s) => {
       const r = s.stats.sampleSize({ margin: "0.000000001", sigma: 1 });
       return [String(r.bound.low.ceil()), String(r.bound.high.ceil()), String(BigInt(r.n))];
@@ -69,16 +81,18 @@ export const findings = [
   },
   {
     id: "null",
-    title: "The power planner refuses an attainable target at the null",
+    status: "Fixed",
+    title: "Power at the null is handled explicitly",
     matches: /sampleSize|power analysis/i,
-    text: "With μ=μ₀, σ=1 and α=0.05, power for the continuous known-σ test is 0.05. A requested minimum of 0.04 is already satisfied. The planner refuses this case.",
-    run: (s) => s.stats.sampleSize({ power: "0.04", mu: 0, mu0: 0, sigma: 1 }),
+    text: "For μ=μ₀, σ=1 and α=0.05, the continuous known-σ test has power 0.05 for every positive sample size. The planner returns the minimum n=1 for a target of 0.04.",
+    run: (s) => s.stats.sampleSize({ power: "0.04", mu: 0, mu0: 0, sigma: 1 }).n,
   },
   {
     id: "root",
-    title: "A root certificate and its iteration trace can select different roots",
+    status: "Fixed",
+    title: "Bisection identifies the root selected by its trace",
     matches: /bisection/,
-    text: "On [0,10] for (x−1)(x−6)(x−9), bisection reported the exact root 6 while its last bracket enclosed 1. Isolate a single root before using the reported error or interpreting the trace.",
+    text: "For (x−1)(x−6)(x−9) on [0,10], the certificate now returns the root 1 inside the last displayed bracket. A sign-changing interval can still contain several roots.",
     run: (s) => {
       const b = s.analytic.bisection("(x-1)*(x-6)*(x-9)", [0, 10]),
         r = b.iterations.at(-1);
@@ -87,9 +101,10 @@ export const findings = [
   },
   {
     id: "tail",
-    title: "A sequence certificate can miss a later violation",
+    status: "Fixed",
+    title: "The verifier rejects a false tail index",
     matches: /verifyCertificate|\.nFor\(|analytic\.sequence/,
-    text: "For aₙ=1/(1+(n−50)²) the checker accepted a certificate changed to N=1 at ε=1/2. Yet a₅₀=1. Verify that monotonicity or a uniform bound covers every index from the claimed N onward.",
+    text: "For aₙ=1/(1+(n−50)²) and ε=1/2, changing N to 1 now fails verification. The later term a₅₀=1 proves the modified claim false.",
     run: (s) => {
       const c = s.analytic.sequence("1/(1+(n-50)^2)").nFor("1/2").certificate;
       return s.analytic.verifyCertificate({ ...c, N: 1 }).valid;
@@ -97,23 +112,37 @@ export const findings = [
   },
   {
     id: "capture",
-    title: "First-order equality substitution can capture a variable",
+    status: "Fixed",
+    title: "The first-order checker rejects variable capture",
     matches: /foEntails|checkFOProof|first.order|quantifier/i,
-    text: "The checker accepted ∀x P(x) from x=a and ∀x P(a) by equality substitution. A two-element model with x assigned to a and P true only of a refutes the conclusion. Check substitutions for capture and rename bound variables first.",
+    text: "Equality substitution from x=a and ∀x P(a) to ∀x P(x) now produces errors. A two-element model with x assigned to a and P true only of a refutes the conclusion.",
     run: (s) => s.logic.checkFOProof("1. x = a   premise\n2. ∀x P(a)   premise\n3. ∀x P(x)   =E 1, 2").status,
   },
   {
     id: "identity",
-    title: "A custom map’s name can trigger the wrong dynamical formula",
+    status: "Fixed",
+    title: "A display name no longer identifies a dynamical family",
     matches: /invariantDensity|lyapunov|chaos\.logistic/i,
-    text: "Naming the identity map “logistic” with metadata r=4 returned a Lyapunov exponent of log(2) from invariantDensity. The identity has derivative 1 and exponent 0. Use the actual map formula to check a named-map shortcut.",
+    text: "The custom identity map named “logistic” no longer receives the r=4 logistic exponent. The closed-form helper refuses the unrecognized formula. For the identity, log|f′|=0.",
     run: (s) => s.chaos.invariantDensity(s.chaos.map("x", { name: "logistic", params: { r: 4 } })).exponent,
   },
   {
     id: "boundary",
-    title: "An impossible boundary count can produce a surface name",
+    status: "Fixed",
+    title: "Invalid boundary counts are rejected",
     matches: /classifySurface|classification of surfaces/i,
-    text: "Euler characteristic 2 with orientability true and −2 boundary components returned “torus with -2 holes”. Validate nonnegative integer boundary counts before applying the surface classification.",
+    text: "Euler characteristic 2 with orientability true and −2 boundary circles now raises GeoError. The boundary count must be a nonnegative integer.",
     run: (s) => s.geo.classifySurface({ euler: 2, orientable: true, boundaryComponents: -2 }).name,
   },
+  {
+    id:"clockshift", status:"Open", title:"Very large clock durations can lose whole seconds",
+    matches:/units\.clock|clock arithmetic/i,
+    text:"Adding 9007199254740993 seconds to midnight returns second 27392 of the day. Exact reduction modulo 86400 gives 27393. ClockTime converts the duration to Number before wrapping. For huge durations, reduce with BigInt before constructing a classroom clock.",
+    run:s=>[s.units.clock("00:00").add("9007199254740993 s").secondsSinceMidnight,Number(9007199254740993n%86400n)]
+  },{
+    id:"outcomekey", status:"Open", title:"Two distinct categorical tuples can merge",
+    matches:/stats\.(finite|dice|die)\(/,
+    text:"A uniform table on the two arrays [‘a,sb’,‘c’] and [‘a’,‘b,sc’] should give each probability 1/2. The table reports one outcome with probability 1 because the composite string keys collide. Use unambiguous scalar IDs for such labels. Ordinary numeric dice faces have distinct keys.",
+    run:s=>{const x=["a,sb","c"],y=["a","b,sc"];const d=s.stats.finite([x,y]);return [d.size,String(d.p(x)),String(d.p(y))];}
+  }
 ];

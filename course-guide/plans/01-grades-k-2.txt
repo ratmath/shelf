@@ -1,4 +1,4 @@
-Children can check a count or a sum as soon as they have represented the objects. Translating a picture into symbols is usually the harder part. An adult can enter the expression after the child predicts the result.
+Children can check a count or a sum as soon as they have represented the objects. Translating a picture into symbols is usually the harder part. An adult can enter the expression after the child predicts the result. Core can now name a digit’s place, add US coin quantities, advance a clock time, and count calendar days.
 Let children drag counters into ten-frames, trade ten ones for a stick, and move a clock hand. Show the matching expression after each move. Offer a read-aloud prompt for comparison words.
 Counting collections :: Match objects one to one, count on from a starting number and recognize small groups. :: a b c 1 d 7 e f
 Making tens :: Compose and decompose tens, compare place values and represent the same number two ways. :: g 6 19 h 2 i 16 j
@@ -23,5 +23,5 @@ Sharing equally :: Twelve counters are shared among four children. How many does
 Halves of a shape :: Does cutting a rectangle into one small and one large piece make halves? :: No. Compare the areas by folding or overlaying. Two pieces count as halves only when their areas are equal.
 Shape attributes :: Can a square tilted onto a corner still be a square? :: Yes. Rotation preserves four equal sides and four right angles. Turn a paper cutout and identify those features.
 Iterating a length unit :: Three identical 4 cm rods touch end to end. How long is the row? :: Add equal lengths with no overlaps or gaps. :: =3*4 :: 12
-Calendar intervals :: Today is Monday. What day is three days later? :: Count Tuesday as one, Wednesday as two and Thursday as three. Use a calendar to practice crossing week boundaries.
+Calendar intervals :: Today is Monday. What day is three days later? :: Count Tuesday as one, Wednesday as two and Thursday as three. For an explicit Monday, 23 November 2026, advance three days. :: units.simpleDate("2026-11-23").addDays(3).weekdayName :: Thursday
 Reading a tally :: A tally chart has a crossed group of five and three loose strokes. How many votes? :: Count the group once and add the loose strokes. :: =5+3 :: 8

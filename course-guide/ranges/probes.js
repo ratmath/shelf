@@ -905,11 +905,11 @@ row(
   "stats.die.power",
   "six-sided dice in the ordered sample space",
   [1, 2, 3, 4],
-  [5, 6, 7, 8],
-  "There are 6^n distinct ordered tuples; each stored weight equals 1/6^n.",
+  [7, 9, 32, 100],
+  "The implicit product has 6^n ordered tuples. Check the exact count and the probability of the all-sixes tuple without listing it.",
   (s, n) => [
     () => s.stats.die().power(n),
-    (x) => x.size === 6 ** n && x.entries.every(([a, p]) => a.length === n && eq(p, 1, 6 ** n)),
+    (x) => x.count === 6n ** BigInt(n) && eq(x.p(Array(n).fill(6)), 1n, 6n ** BigInt(n)),
   ],
 );
 
@@ -1362,3 +1362,7 @@ row(
     ];
   },
 );
+
+row("coins", "units.Q", "quarters of a dollar", [0,1,3,10,40], [1000,1000000], "Each quarter is exactly 25 cents.", (s,n)=>[()=>s.units.Q(n+" quarter").to("cent").value,x=>eq(x,25*n)]);
+row("clock", "units.clock.add", "elapsed minutes after 23:30", [0,1,30,90,1440],[10080,525600], "Integer division gives the number of midnight crossings and the remainder gives the exact time on the 24-hour clock.", (s,n)=>[()=>s.units.clock("23:30").add(n+" min"),x=>x.daysLater===Math.floor((1410+n)/1440)&&x.secondsSinceMidnight===((1410+n)%1440)*60]);
+row("calendar", "units.simpleDate.addDays", "days after 2000-02-28", [0,1,2,7,30,365],[1461,36524,146097], "Compare the Gregorian date against UTC calendar arithmetic over days, centuries and a 400-year cycle.", (s,n)=>[()=>s.units.simpleDate("2000-02-28").addDays(n),x=>String(x)===new Date(Date.UTC(2000,1,28)+n*86400000).toISOString().slice(0,10)]);

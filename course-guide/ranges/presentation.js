@@ -38,7 +38,7 @@ for (const [id, p] of Object.entries(probes)) {
 }
 const outcome = {
   pass: "Passed",
-  mismatch: "Wrong integer",
+  mismatch: "Oracle mismatch",
   refused: "Library refusal",
   "time-budget": "Time cutoff",
   "heap-budget": "Heap exhausted",
@@ -136,7 +136,7 @@ function testExamples(d) {
 }
 function notice(list) {
   return list.length
-    ? `<details class="risk"><summary>Accuracy notes (${list.length})</summary>${list.map((f) => "<p><strong>" + esc(f.title) + ".</strong> " + esc(f.text) + "</p>").join("")}</details>`
+    ? `<details class="risk"><summary>Accuracy notes (${list.length})</summary>${list.map((f) => "<p><strong>" + esc(f.status+" · "+f.title) + ".</strong> " + esc(f.text) + "</p>").join("")}</details>`
     : "";
 }
 export function lessonRange(c, d) {
@@ -205,13 +205,13 @@ export function rangeCatalog() {
   const rows = Object.values(samples.entries).flat(),
     bad = rows.filter((r) => r.verdict === "mismatch").length;
   return `<section id="range-method" class="catalog-group"><h2>Input ranges, performance and accuracy</h2><p>The typical ranges are teaching estimates for the 185 units. A lesson reports its actual worked input, additional checks where available, and the workload used to explore cost. Changing a matrix’s rank, a graph’s density, a pole’s location or an integer’s factors can matter more than increasing a single size parameter.</p>
-<p>${Object.keys(examples.examples).length} different programs ran. ${number(examples.total)} additional arithmetic substitutions were compared with Python’s exact fractions. ${Object.keys(probes).length} parameterized workloads supplied ${rows.length} separate runs. ${rows.filter((r) => r.verdict === "pass").length} passed their stated checks and ${bad} returned an incorrect sample-size integer. The tables give refusals and resource stops individually.</p>
+<p>${Object.keys(examples.examples).length} different programs ran. ${number(examples.total)} additional arithmetic substitutions were compared with Python’s exact fractions. ${Object.keys(probes).length} parameterized workloads supplied ${rows.length} separate runs. ${rows.filter((r) => r.verdict === "pass").length} passed their stated checks and ${bad} disagreed with the stated mathematical check. The tables give refusals and resource stops individually.</p>
 <details><summary>How time, memory and correctness were measured</summary><p>Workloads ran under Node ${esc(samples.node)} on ${esc(samples.platform)} with ${esc(samples.cpu)}. Each size used a fresh process, with up to two such processes in parallel. The timer around the public call excludes imports and oracle checks. The four-second controller deadline includes fixture setup and calculation. The oracle has a separate four-second budget. Peak RSS includes runtime, imports, input, call and checker. The controller sampled RSS every 35 ms, capped it at ${samples.rssLimitMiB} MiB, and set a ${samples.heapMiB} MiB V8 old-space limit. A dash means no completed call timing was recorded. “Heap exhausted” means the child reached its configured allocation limit. Baseline and stretch points are shared across courses. The 100 ms and one-second marks are reference points for interactive use. These single runs identify practical scale and ordering; timings vary with hardware and load.</p>
-<p>Per-lesson timings use one run in a shared Node process. Package-test observations came from ${upstream.files} source test files run under Bun. ${upstream.partial.length} files had failing tests. Only successful test callbacks with a matching pass result contributed from those files. ${upstream.excluded.length} files were excluded completely. The Bun failure in the linear-algebra tests occurred in an unused fixture power before rational reconstruction ran. The logic failure occurred in the 20-atom model count. Passing cases can contain several API calls and only assert on the final result. Test links open the source at the exact package revision.</p><p>Root revision ${cod(samples.root)}.</p></details>
+<p>Per-lesson timings use one run in a shared Node process. Package-test observations came from ${upstream.files} source test files run under Bun. ${upstream.partial.length} files had failing tests. Only successful test callbacks with a matching pass result contributed from those files. ${upstream.excluded.length} files were excluded completely. The former unused linear-algebra fixture power was removed, and the 20-atom model count now passes on Bun 1.4.2. Passing cases can contain several API calls and only assert on the final result. Test links open the source at the exact package revision.</p><p>Root revision ${cod(samples.root)}.</p></details>
 <details><summary>Reproduced accuracy and runtime findings</summary>${findings
     .map(
       (f) =>
-        `<article><h3>${esc(f.title)}</h3><p>${esc(f.text)}</p>${Object.entries(observed)
+        `<article><h3>${esc(f.status+" · "+f.title)}</h3><p>${esc(f.text)}</p>${Object.entries(observed)
           .map(
             ([name, rec]) => "<p>" + name + " " + esc(rec.version) + " · " + cod(JSON.stringify(rec.observed[f.id])) + "</p>",
           )

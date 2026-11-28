@@ -137,7 +137,7 @@ const [s, i] = [a.supremum(), a.infimum()];
       code: `const F = analytic.functionSequence("x^n");
 [F.pointwise("1/2"), F.pointwise("1")]`,
       expect: "[0, 1]",
-      note: "Throws “an exponent may oscillate with growing size”: <code>pointwise</code> hands \\(x\\) to the sequence as a parameter that the limit code never substitutes. A bug; see the analytic fix.",
+      note: "The two calls give 0 and 1. For every 0 ≤ x < 1, the powers tend to zero by geometric decay, and at x = 1 every term is one.",
     },
     {
       topic: "Uniform convergence",
@@ -147,7 +147,7 @@ const [s, i] = [a.supremum(), a.infimum()];
 [F.uniform(["0", "1/2"]).verdict, F.uniform(["0", "1"]).verdict]`,
       expect: `["uniform", "not uniform"]`,
       fix: "analytic#20",
-      note: "Both are now proven: \\(x^n\\) is increasing in \\(x\\) on the interval for every \\(n\\), so the supremum is at the right end, where it tends to 0 on \\([0, \\tfrac12]\\) and to 1 on \\([0, 1]\\) (and the supremum over \\([0, 1)\\) is the same, by continuity).",
+      note: "The code takes two closed intervals. For the half-open interval in the question, fix n ≥ 1. As x approaches 1 from below, xⁿ approaches 1, so its supremum is 1 even though it is never attained. This proves failure of uniform convergence to zero.",
     },
     {
       topic: "Limits superior and inferior",

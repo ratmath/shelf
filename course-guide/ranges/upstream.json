@@ -1,9 +1,8 @@
 {
-  "files": 163,
+  "files": 168,
   "excluded": [],
   "partial": [
-    "linalg/tests/advanced.test.js",
-    "logic/tests/logic.test.js"
+    "analytic/tests/geometry.test.js"
   ],
   "cases": {
     "algebraic.add": {
@@ -320,8 +319,8 @@
       ]
     },
     "analytic.bisection": {
-      "tests": 2,
-      "inputs": 2,
+      "tests": 3,
+      "inputs": 3,
       "examples": [
         {
           "file": "analytic/tests/coursetest.test.js",
@@ -329,6 +328,14 @@
           "title": "starting values given exactly are read exactly",
           "args": [
             "\"x^2 - 2\", [\"1\", \"3/2\"] (n=2)"
+          ]
+        },
+        {
+          "file": "analytic/tests/methods.test.js",
+          "line": 51,
+          "title": "bisection reports the root its brackets close in on, not the one nearest the start",
+          "args": [
+            "\"(x - 1)*(x - 6)*(x - 9)\", [0, 10] (n=2)"
           ]
         },
         {
@@ -415,7 +422,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 68,
+          "line": 77,
           "title": "the error formula against the true error; Runge's example",
           "args": [
             "-1, 1, 9"
@@ -565,7 +572,7 @@
       "examples": [
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 118,
+          "line": 130,
           "title": "x² at 2 with ε = 1/100: δ = 0.002 works, and the worst case is 2001/250000",
           "args": [
             "\"x^2\", 2, \"1/100\", {delta=\"0.002\"}",
@@ -574,7 +581,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 148,
+          "line": 160,
           "title": "a δ that is too large fails the checker",
           "args": [
             "\"x^2\", 2, \"1/100\""
@@ -582,7 +589,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 136,
+          "line": 148,
           "title": "exact largest δ where the equation has a rational solution",
           "args": [
             "\"2x + 1\", 1, \"1/100\"",
@@ -803,7 +810,7 @@
         },
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 51,
+          "line": 60,
           "title": "fixed-point iteration converges at the rate of the multiplier",
           "args": [
             "\"cos(x)\", 1, {steps=30}"
@@ -821,6 +828,47 @@
           "title": "the value of a double and the error of an operation",
           "args": [
             "0.1, \"0.1\""
+          ]
+        }
+      ]
+    },
+    "analytic.fn": {
+      "tests": 51,
+      "inputs": 88,
+      "examples": [
+        {
+          "file": "analytic/tests/analysis-certificates.test.js",
+          "line": 156,
+          "title": "a corner: |x| at 0",
+          "args": [
+            "\"abs(x)\""
+          ]
+        },
+        {
+          "file": "analytic/tests/special.test.js",
+          "line": 67,
+          "title": "integrals, zeros and the gamma integral itself",
+          "args": [
+            "\"besselJ(0, x)\"",
+            "\"Si(x)\""
+          ]
+        },
+        {
+          "file": "analytic/tests/improper.test.js",
+          "line": 67,
+          "title": "the p-test",
+          "args": [
+            "\"1/x\"",
+            "\"1/x^(101/100)\""
+          ]
+        },
+        {
+          "file": "analytic/tests/expr.test.js",
+          "line": 45,
+          "title": "derivatives are simplified",
+          "args": [
+            "\"x^3 + 2x - 1/x\"",
+            "\"a*x^2\", {params={a=3}}"
           ]
         }
       ]
@@ -923,7 +971,7 @@
       "examples": [
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 214,
+          "line": 226,
           "title": "xⁿ: uniform on [0, 1/2], not on [0, 1]",
           "args": [
             "\"x^n\""
@@ -939,7 +987,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 237,
+          "line": 249,
           "title": "a wrong limit function is not uniform; a pole inside is not called monotone",
           "args": [
             "\"x^n\"",
@@ -948,7 +996,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 222,
+          "line": 234,
           "title": "witnesses x = 1/n: nx/(1 + n²x²), nx·e^(−nx), n²x(1 − x)ⁿ",
           "args": [
             "\"n*x/(1+n^2*x^2)\"",
@@ -978,7 +1026,7 @@
       "examples": [
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 214,
+          "line": 226,
           "title": "xⁿ: uniform on [0, 1/2], not on [0, 1]",
           "args": [
             "[\"0\", \"1/2\"] (n=2), undefined",
@@ -995,7 +1043,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 237,
+          "line": 249,
           "title": "a wrong limit function is not uniform; a pole inside is not called monotone",
           "args": [
             "[\"0\", \"1/2\"] (n=2), \"1\"",
@@ -1004,7 +1052,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 231,
+          "line": 243,
           "title": "uniform away from the trouble, and by a bound for every x at once",
           "args": [
             "[\"1\", \"2\"] (n=2), undefined",
@@ -1019,7 +1067,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 97,
+          "line": 106,
           "title": "rules, their true errors and their textbook bounds",
           "args": [
             "\"x^5 + x^4\", [0, 1] (n=2), 3"
@@ -1206,7 +1254,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 60,
+          "line": 69,
           "title": "exact divided differences, Newton and Lagrange forms",
           "args": [
             "[[0, 1] (n=2), [1, 3] (n=2), [2, 2] (n=2)] (3×2)"
@@ -1214,7 +1262,7 @@
         },
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 68,
+          "line": 77,
           "title": "the error formula against the true error; Runge's example",
           "args": [
             "\"sin(x)\", {nodes=[0/1, 1/3, 2/3, 1/1] (n=4)}",
@@ -1229,7 +1277,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 60,
+          "line": 69,
           "title": "exact divided differences, Newton and Lagrange forms",
           "args": [
             "\"1/2\""
@@ -1421,7 +1469,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 77,
+          "line": 86,
           "title": "splines and least squares are exact",
           "args": [
             "[[0, 1] (n=2), [1, 2] (n=2), [2, 2] (n=2), [3, 4] (n=2)] (4×2), 1"
@@ -1501,7 +1549,7 @@
       ]
     },
     "analytic.metric": {
-      "tests": 2,
+      "tests": 1,
       "inputs": 1,
       "examples": [
         {
@@ -1573,7 +1621,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 115,
+          "line": 124,
           "title": "global error against the validated solution; observed orders",
           "args": [
             "\"y - t^2 + 1\", {y0=\"1/2\", until=2, steps=4, method=\"rk4\"}"
@@ -1725,7 +1773,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 97,
+          "line": 106,
           "title": "rules, their true errors and their textbook bounds",
           "args": [
             "\"exp(x)\", [0, 1] (n=2), {rule=\"trapezoid\", n=4}",
@@ -1740,7 +1788,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 89,
+          "line": 98,
           "title": "the error of a difference quotient falls, then rises",
           "args": [
             "\"exp(x)\", 1"
@@ -1786,8 +1834,8 @@
       ]
     },
     "analytic.sequence": {
-      "tests": 20,
-      "inputs": 26,
+      "tests": 21,
+      "inputs": 27,
       "examples": [
         {
           "file": "analytic/tests/analysis-certificates.test.js",
@@ -1809,11 +1857,10 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 164,
-          "title": "n/2ⁿ peaks at 1/2 (n = 1 and 2); n² is unbounded above",
+          "line": 167,
+          "title": "1 − 1/n: sup 1 not attained, inf 0 attained at n = 1",
           "args": [
-            "\"n/2^n\"",
-            "\"n^2\""
+            "\"1 - 1/n\""
           ]
         },
         {
@@ -1863,8 +1910,8 @@
       ]
     },
     "analytic.sequence.nFor": {
-      "tests": 6,
-      "inputs": 3,
+      "tests": 7,
+      "inputs": 4,
       "examples": [
         {
           "file": "analytic/tests/analysis-certificates.test.js",
@@ -1876,7 +1923,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 106,
+          "line": 118,
           "title": "a wrong limit, an unbounded sequence and a bad ε are refused; a tampered certificate fails",
           "args": [
             "\"1/10\""
@@ -1888,6 +1935,15 @@
           "title": "(3n² + 1)/(2n² − n) → 3/2: N by hand",
           "args": [
             "\"1/1000\""
+          ]
+        },
+        {
+          "file": "analytic/tests/analysis-certificates.test.js",
+          "line": 106,
+          "title": "a certificate whose N is moved before a bump in the terms fails",
+          "args": [
+            "\"1/2\"",
+            "\"1/100\""
           ]
         }
       ]
@@ -1931,7 +1987,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 77,
+          "line": 86,
           "title": "splines and least squares are exact",
           "args": [
             "[[0, 0] (n=2), [1, 1] (n=2), [2, 0] (n=2), [3, 1] (n=2)] (4×2)"
@@ -1945,7 +2001,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 77,
+          "line": 86,
           "title": "splines and least squares are exact",
           "args": [
             "\"3/2\""
@@ -1959,7 +2015,7 @@
       "examples": [
         {
           "file": "analytic/tests/methods.test.js",
-          "line": 126,
+          "line": 135,
           "title": "stability intervals",
           "args": [
             "\"rk4\"",
@@ -2133,8 +2189,8 @@
       ]
     },
     "analytic.verifyCertificate": {
-      "tests": 9,
-      "inputs": 8,
+      "tests": 10,
+      "inputs": 9,
       "examples": [
         {
           "file": "analytic/tests/analysis-certificates.test.js",
@@ -2146,7 +2202,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 148,
+          "line": 160,
           "title": "a δ that is too large fails the checker",
           "args": [
             "{kind=\"δ for ε\", claim=\"|f(x) − f(x₀)| < ε whenever |x − x₀| < δ\", f=\"x^2\", variable=\"x\", x0=2/1}"
@@ -2154,7 +2210,7 @@
         },
         {
           "file": "analytic/tests/analysis-certificates.test.js",
-          "line": 106,
+          "line": 118,
           "title": "a wrong limit, an unbounded sequence and a bad ε are refused; a tampered certificate fails",
           "args": [
             "{kind=\"N for ε\", claim=\"|a(n) − L| < ε for every n ≥ N\", term=\"1/n\", variable=\"n\", from=1}"
@@ -2328,8 +2384,8 @@
       ]
     },
     "chaos.logistic": {
-      "tests": 19,
-      "inputs": 7,
+      "tests": 20,
+      "inputs": 8,
       "examples": [
         {
           "file": "chaos/tests/dynamics.test.js",
@@ -2341,7 +2397,7 @@
         },
         {
           "file": "chaos/tests/maps.test.js",
-          "line": 99,
+          "line": 109,
           "title": "a bounded orbit with long numerators is not mistaken for an escaping one",
           "args": [
             "4",
@@ -2383,7 +2439,7 @@
       ]
     },
     "chaos.logistic.fixedPoints": {
-      "tests": 2,
+      "tests": 3,
       "inputs": 1,
       "examples": [
         {
@@ -2433,8 +2489,8 @@
       ]
     },
     "chaos.lyapunovExponent": {
-      "tests": 3,
-      "inputs": 4,
+      "tests": 4,
+      "inputs": 5,
       "examples": [
         {
           "file": "chaos/tests/dynamics.test.js",
@@ -2442,6 +2498,14 @@
           "title": "logistic map at r = 4: an enclosure of log 2",
           "args": [
             "IteratedMap, {digits=4}"
+          ]
+        },
+        {
+          "file": "chaos/tests/dynamics.test.js",
+          "line": 126,
+          "title": "known densities are recognised by the formula, not the name",
+          "args": [
+            "IteratedMap, {digits=2}"
           ]
         },
         {
@@ -3370,8 +3434,8 @@
       ]
     },
     "core.Integer": {
-      "tests": 160,
-      "inputs": 56,
+      "tests": 170,
+      "inputs": 60,
       "examples": [
         {
           "file": "algebraic/tests/review.test.js",
@@ -3392,11 +3456,10 @@
         },
         {
           "file": "core/tests/integer.test.js",
-          "line": 148,
-          "title": "throws error for division by zero",
+          "line": 186,
+          "title": "negates a positive integer",
           "args": [
-            "5",
-            "0"
+            "5"
           ]
         },
         {
@@ -3474,8 +3537,8 @@
       ]
     },
     "core.Rational": {
-      "tests": 470,
-      "inputs": 431,
+      "tests": 485,
+      "inputs": 447,
       "examples": [
         {
           "file": "algebraic/tests/course-helpers.test.js",
@@ -3496,10 +3559,11 @@
         },
         {
           "file": "core/tests/rational.test.js",
-          "line": 53,
-          "title": "creates a rational from a string",
+          "line": 71,
+          "title": "handles negative numbers",
           "args": [
-            "\"3/4\""
+            "-3, 4",
+            "3, -4"
           ]
         },
         {
@@ -3554,7 +3618,7 @@
       ]
     },
     "core.Rational.floor": {
-      "tests": 2,
+      "tests": 4,
       "inputs": 1,
       "examples": [
         {
@@ -3567,9 +3631,50 @@
         }
       ]
     },
+    "core.Rational.multiply": {
+      "tests": 24,
+      "inputs": 45,
+      "examples": [
+        {
+          "file": "analytic/tests/course-helpers.test.js",
+          "line": 141,
+          "title": "the exact line search on a quadratic: t = |g|²/(gᵀHg) and perpendicular gradients",
+          "args": [
+            "-3/65",
+            "-88/1625"
+          ]
+        },
+        {
+          "file": "symbolic/tests/phase45.test.js",
+          "line": 99,
+          "title": "linear 3 by 3 systems agree with Cramer's rule (independent)",
+          "args": [
+            "4/1",
+            "-3/1"
+          ]
+        },
+        {
+          "file": "finance/tests/markets.test.js",
+          "line": 49,
+          "title": "long only: KKT certificate, and no feasible mix on a fine grid does better",
+          "args": [
+            "3/100",
+            "-7/100"
+          ]
+        },
+        {
+          "file": "analytic/tests/transform.test.js",
+          "line": 93,
+          "title": "definition, inverse, Parseval",
+          "args": [
+            "55/9"
+          ]
+        }
+      ]
+    },
     "core.Rational.roundTo": {
-      "tests": 1,
-      "inputs": 2,
+      "tests": 2,
+      "inputs": 4,
       "examples": [
         {
           "file": "core/tests/release-contracts.test.js",
@@ -3578,6 +3683,15 @@
           "args": [
             "1",
             "-2"
+          ]
+        },
+        {
+          "file": "core/tests/school-helpers.test.js",
+          "line": 38,
+          "title": "the default is school rounding (half-up); half-even is opt-in",
+          "args": [
+            "-1",
+            "-1, \"half-even\""
           ]
         }
       ]
@@ -5313,7 +5427,7 @@
       "examples": [
         {
           "file": "finance/tests/money.test.js",
-          "line": 105,
+          "line": 121,
           "title": "present and future values, annuities",
           "args": [
             "{payment=100, rate=\"5%\", periods=10}",
@@ -5437,7 +5551,7 @@
       "examples": [
         {
           "file": "finance/tests/money.test.js",
-          "line": 93,
+          "line": 109,
           "title": "interest and rates",
           "args": [
             "1000, \"10%\", 2",
@@ -5467,7 +5581,7 @@
       "examples": [
         {
           "file": "finance/tests/money.test.js",
-          "line": 93,
+          "line": 109,
           "title": "interest and rates",
           "args": [
             "\"12%\", 12",
@@ -5576,7 +5690,7 @@
       "examples": [
         {
           "file": "finance/tests/money.test.js",
-          "line": 105,
+          "line": 121,
           "title": "present and future values, annuities",
           "args": [
             "{payment=100, rate=\"5%\"}",
@@ -5591,7 +5705,7 @@
       "examples": [
         {
           "file": "finance/tests/money.test.js",
-          "line": 93,
+          "line": 109,
           "title": "interest and rates",
           "args": [
             "1000, \"5%\", 3"
@@ -5749,12 +5863,12 @@
     },
     "geo.classifySurface": {
       "tests": 1,
-      "inputs": 2,
+      "inputs": 4,
       "examples": [
         {
           "file": "geo/tests/topology.test.js",
           "line": 69,
-          "title": "classifySurface from χ: 8 − 24 + 14 = −2 orientable is genus 2",
+          "title": "classifySurface from χ: 10 − 36 + 24 = −2 orientable is genus 2",
           "args": [
             "{euler=-2, orientable=true}",
             "{euler=-1, orientable=false}"
@@ -5846,7 +5960,7 @@
       "examples": [
         {
           "file": "geo/tests/topology.test.js",
-          "line": 146,
+          "line": 152,
           "title": "counting topologies through preorders agrees with brute force (n ≤ 4)",
           "args": [
             "1",
@@ -6413,7 +6527,7 @@
       "examples": [
         {
           "file": "geo/tests/topology.test.js",
-          "line": 101,
+          "line": 107,
           "title": "a graph: χ = V − E and b₁ = E − V + 1 (Petersen graph)",
           "args": [
             "{vertices=[0, 1, 2, 3, …] (n=10), edges=[array[2], array[2], array[2], array[2], …] (15×2)}"
@@ -6427,7 +6541,7 @@
       "examples": [
         {
           "file": "geo/tests/topology.test.js",
-          "line": 79,
+          "line": 85,
           "title": "spheres Sⁿ: f-vector C(n+2, k+1), homology Z in 0 and n",
           "args": [
             "1",
@@ -6442,7 +6556,7 @@
       "examples": [
         {
           "file": "geo/tests/topology.test.js",
-          "line": 90,
+          "line": 96,
           "title": "the named surfaces: same classification from the triangulation and from the word",
           "args": [
             "(no arguments)"
@@ -6456,7 +6570,7 @@
       "examples": [
         {
           "file": "geo/tests/topology.test.js",
-          "line": 90,
+          "line": 96,
           "title": "the named surfaces: same classification from the triangulation and from the word",
           "args": [
             "(no arguments)"
@@ -6470,7 +6584,7 @@
       "examples": [
         {
           "file": "geo/tests/topology.test.js",
-          "line": 90,
+          "line": 96,
           "title": "the named surfaces: same classification from the triangulation and from the word",
           "args": [
             "1"
@@ -6552,7 +6666,7 @@
         },
         {
           "file": "geo/tests/topology.test.js",
-          "line": 90,
+          "line": 96,
           "title": "the named surfaces: same classification from the triangulation and from the word",
           "args": [
             "\"a b a^-1 b^-1\"",
@@ -6804,7 +6918,7 @@
         },
         {
           "file": "linalg/tests/advanced.test.js",
-          "line": 204,
+          "line": 217,
           "title": "every walkthrough runs and agrees with the fast routines",
           "args": [
             "[[2, 1, 1] (n=3), [1, 3, 2] (n=3), [1, 0, 0] (n=3)] (3×3)"
@@ -7270,7 +7384,7 @@
       "examples": [
         {
           "file": "linalg/tests/advanced.test.js",
-          "line": 182,
+          "line": 195,
           "title": "20×20 agrees with Jacobi",
           "args": [
             "[[-5, 1, 8, 2, …] (n=20), [6, 2, -7, -9, …] (n=20), [1, -3, 2, 4, …] (n=20), [-3, 6, -7, -3, …] (n=20), …] (20×20)"
@@ -7287,7 +7401,7 @@
         },
         {
           "file": "linalg/tests/advanced.test.js",
-          "line": 188,
+          "line": 201,
           "title": "perfect squares come out rational",
           "args": [
             "[[3, 0] (n=2), [0, 4] (n=2)] (2×2)"
@@ -7301,7 +7415,7 @@
       "examples": [
         {
           "file": "linalg/tests/advanced.test.js",
-          "line": 182,
+          "line": 195,
           "title": "20×20 agrees with Jacobi",
           "args": [
             "(no arguments)"
@@ -7611,6 +7725,21 @@
         }
       ]
     },
+    "logic.countModels": {
+      "tests": 1,
+      "inputs": 2,
+      "examples": [
+        {
+          "file": "logic/tests/logic.test.js",
+          "line": 110,
+          "title": "minterms, maxterms and counting",
+          "args": [
+            "\"p | q | r\"",
+            "Formula"
+          ]
+        }
+      ]
+    },
     "logic.entails": {
       "tests": 2,
       "inputs": 3,
@@ -7744,15 +7873,15 @@
       ]
     },
     "logic.fromMinterms": {
-      "tests": 2,
-      "inputs": 3,
+      "tests": 3,
+      "inputs": 4,
       "examples": [
         {
           "file": "logic/tests/logic.test.js",
-          "line": 306,
-          "title": "prime implicants, essential ones, and the choice among the rest",
+          "line": 110,
+          "title": "minterms, maxterms and counting",
           "args": [
-            "[\"a\", \"b\", \"c\"] (n=3), [0, 1, 2, 5, …] (n=6)"
+            "[\"p\", \"q\"] (n=2), [1, 2] (n=2)"
           ]
         },
         {
@@ -7762,6 +7891,14 @@
           "args": [
             "[\"a\", \"b\", \"c\", \"d\"] (n=4), [4, 8, 10, 11, …] (n=6)",
             "[\"a\", \"b\", \"c\", \"d\"] (n=4), [9, 14] (n=2)"
+          ]
+        },
+        {
+          "file": "logic/tests/logic.test.js",
+          "line": 306,
+          "title": "prime implicants, essential ones, and the choice among the rest",
+          "args": [
+            "[\"a\", \"b\", \"c\"] (n=3), [0, 1, 2, 5, …] (n=6)"
           ]
         }
       ]
@@ -8768,7 +8905,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 134,
+          "line": 135,
           "title": "Bayes' rule",
           "args": [
             "{sick=\"1/100\", well=\"99/100\"}, {sick=\"95/100\", well=\"5/100\"}",
@@ -8798,7 +8935,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 158,
+          "line": 159,
           "title": "binomial",
           "args": [
             "10, \"3/10\""
@@ -8815,7 +8952,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 436,
+          "line": 437,
           "title": "intervals for a proportion",
           "args": [
             "20, 21 decimal characters/22 decimal characters",
@@ -8824,7 +8961,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 228,
+          "line": 229,
           "title": "samplers agree with the probabilities",
           "args": [
             "12, \"1/3\""
@@ -8838,7 +8975,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 158,
+          "line": 159,
           "title": "binomial",
           "args": [
             "10",
@@ -8847,7 +8984,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 436,
+          "line": 437,
           "title": "intervals for a proportion",
           "args": [
             "7"
@@ -8855,7 +8992,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 417,
+          "line": 418,
           "title": "the binomial test",
           "args": [
             "6"
@@ -8901,7 +9038,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 336,
+          "line": 337,
           "title": "two variables",
           "args": [
             "[1, 2, 3, 4, …] (n=5), [2, 4, 5, 4, …] (n=5)",
@@ -8910,7 +9047,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 390,
+          "line": 391,
           "title": "the fast versions agree",
           "args": [
             "[1.5, 2.25, 3.1, 4.8, …] (n=6), [2.1, 2.9, 4.2, 5.1, …] (n=6)"
@@ -8919,22 +9056,54 @@
       ]
     },
     "stats.dice": {
-      "tests": 1,
-      "inputs": 1,
+      "tests": 4,
+      "inputs": 4,
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
           "line": 93,
           "title": "sums, products and powers",
           "args": [
+            "9",
             "2"
+          ]
+        },
+        {
+          "file": "stats/tests/product.test.js",
+          "line": 100,
+          "title": "sum convolves the parts",
+          "args": [
+            "20",
+            "2"
+          ]
+        },
+        {
+          "file": "stats/tests/product.test.js",
+          "line": 90,
+          "title": "seven dice: Astra's numbers",
+          "args": [
+            "7"
+          ]
+        }
+      ]
+    },
+    "stats.dice.prob": {
+      "tests": 2,
+      "inputs": 1,
+      "examples": [
+        {
+          "file": "stats/tests/product.test.js",
+          "line": 75,
+          "title": "nine dice stream without being listed",
+          "args": [
+            "function"
           ]
         }
       ]
     },
     "stats.die": {
-      "tests": 1,
-      "inputs": 1,
+      "tests": 4,
+      "inputs": 2,
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
@@ -8942,6 +9111,14 @@
           "title": "sums, products and powers",
           "args": [
             "(no arguments)"
+          ]
+        },
+        {
+          "file": "stats/tests/product.test.js",
+          "line": 96,
+          "title": "a sample reads the parts off one integer, as the table would",
+          "args": [
+            "4"
           ]
         }
       ]
@@ -8974,7 +9151,7 @@
         },
         {
           "file": "stats/tests/density.test.js",
-          "line": 104,
+          "line": 112,
           "title": "min of n exponentials: P(min ≤ t) = 1 − e^(−nλt)",
           "args": [
             "1"
@@ -8983,8 +9160,8 @@
       ]
     },
     "stats.finite": {
-      "tests": 6,
-      "inputs": 13,
+      "tests": 7,
+      "inputs": 14,
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
@@ -9005,7 +9182,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 146,
+          "line": 147,
           "title": "sampling follows the exact probabilities",
           "args": [
             "{a=\"1/10\", b=\"9/10\"}"
@@ -9013,7 +9190,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 106,
+          "line": 107,
           "title": "building distributions",
           "args": [
             "{H=\"1/2\", T=\"1/2\"}",
@@ -9028,7 +9205,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 106,
+          "line": 107,
           "title": "building distributions",
           "args": [
             "function"
@@ -9042,7 +9219,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 457,
+          "line": 458,
           "title": "Fisher's test",
           "args": [
             "[[3, 1] (n=2), [1, 3] (n=2)] (2×2)",
@@ -9083,8 +9260,8 @@
       ]
     },
     "stats.fromDensity": {
-      "tests": 7,
-      "inputs": 6,
+      "tests": 8,
+      "inputs": 7,
       "examples": [
         {
           "file": "stats/tests/density.test.js",
@@ -9096,7 +9273,7 @@
         },
         {
           "file": "stats/tests/density.test.js",
-          "line": 108,
+          "line": 116,
           "title": "seeded simulation of the max of 3 draws from c·x² on [0, 2]",
           "args": [
             "\"3/8*x^2\", [0, 2] (n=2)"
@@ -9104,7 +9281,7 @@
         },
         {
           "file": "stats/tests/density.test.js",
-          "line": 32,
+          "line": 40,
           "title": "rebuilds exponential(1) from exp(-x) with a certified mass",
           "args": [
             "\"exp(-x)\", [0, \"inf\"] (n=2)"
@@ -9113,9 +9290,9 @@
         {
           "file": "stats/tests/density.test.js",
           "line": 18,
-          "title": "rebuilds uniform(2, 5) exactly",
+          "title": "an enclosure of the mass that contains 1 is not reported as a proof",
           "args": [
-            "\"1/3\", [2, 5] (n=2)"
+            "\"(1 + 10^(-50))*cos(x)/sin(1)\", [0, 1] (n=2)"
           ]
         }
       ]
@@ -9126,7 +9303,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 179,
+          "line": 180,
           "title": "the others, against their definitions",
           "args": [
             "\"1/6\"",
@@ -9135,7 +9312,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 228,
+          "line": 229,
           "title": "samplers agree with the probabilities",
           "args": [
             "\"1/4\"",
@@ -9150,7 +9327,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 179,
+          "line": 180,
           "title": "the others, against their definitions",
           "args": [
             "52, 4, 5"
@@ -9158,7 +9335,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 228,
+          "line": 229,
           "title": "samplers agree with the probabilities",
           "args": [
             "30, 12, 7"
@@ -9172,7 +9349,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 281,
+          "line": 282,
           "title": "textbook quartiles: medians of the halves",
           "args": [
             "[3, 7, 8, 12, …] (n=8), {method=\"halves\"}"
@@ -9180,7 +9357,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 368,
+          "line": 369,
           "title": "interval data give enclosures",
           "args": [
             "[\"1.0:1.2\", \"1.9:2.1\", [2.8, 3.2] (n=2)] (n=3)"
@@ -9188,7 +9365,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 293,
+          "line": 294,
           "title": "quantiles by every method",
           "args": [
             "[1, 2, 3, 4, …] (n=10)"
@@ -9239,7 +9416,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 336,
+          "line": 337,
           "title": "two variables",
           "args": [
             "[1, 2, 3, 4, …] (n=5), [2, 4, 5, 4, …] (n=5)",
@@ -9264,7 +9441,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 390,
+          "line": 391,
           "title": "the fast versions agree",
           "args": [
             "[1.5, 2.25, 3.1, 4.8, …] (n=6), [2.1, 2.9, 4.2, 5.1, …] (n=6)"
@@ -9389,7 +9566,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 250,
+          "line": 251,
           "title": "centre and spread, exactly",
           "args": [
             "[2, 4, 4, 4, …] (n=8)",
@@ -9407,7 +9584,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 390,
+          "line": 391,
           "title": "the fast versions agree",
           "args": [
             "[1.5, 2.25, 3.1, 4.8, …] (n=6)"
@@ -9415,7 +9592,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 368,
+          "line": 369,
           "title": "interval data give enclosures",
           "args": [
             "[\"1.0:1.2\", \"1.9:2.1\", [2.8, 3.2] (n=2)] (n=3)"
@@ -9470,7 +9647,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 293,
+          "line": 294,
           "title": "quantiles by every method",
           "args": [
             "[1, 2, 3, 4, …] (n=10)"
@@ -9478,7 +9655,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 390,
+          "line": 391,
           "title": "the fast versions agree",
           "args": [
             "[1.5, 2.25, 3.1, 4.8, …] (n=6)"
@@ -9486,7 +9663,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 368,
+          "line": 369,
           "title": "interval data give enclosures",
           "args": [
             "[\"1.0:1.2\", \"1.9:2.1\", [2.8, 3.2] (n=2)] (n=3)"
@@ -9500,7 +9677,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 250,
+          "line": 251,
           "title": "centre and spread, exactly",
           "args": [
             "[2, 4, 4, 4, …] (n=8)",
@@ -9642,7 +9819,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 213,
+          "line": 214,
           "title": "Poisson probabilities are certified",
           "args": [
             "4"
@@ -9666,7 +9843,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 228,
+          "line": 229,
           "title": "samplers agree with the probabilities",
           "args": [
             "\"7/2\"",
@@ -9689,7 +9866,7 @@
         },
         {
           "file": "stats/tests/power.test.js",
-          "line": 85,
+          "line": 98,
           "title": "power targets: the smallest n, checked on both sides",
           "args": [
             "{mu0=100, mu=106, sigma=15, alternative=\"greater\", n=39}",
@@ -9721,7 +9898,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 436,
+          "line": 437,
           "title": "intervals for a proportion",
           "args": [
             "7, 20, {method=\"wilson\"}",
@@ -9760,7 +9937,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 281,
+          "line": 282,
           "title": "textbook quartiles: medians of the halves",
           "args": [
             "[1, 2, 3, 4, …] (n=9), {method=\"halves\"}",
@@ -9769,7 +9946,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 293,
+          "line": 294,
           "title": "quantiles by every method",
           "args": [
             "[1, 2, 3, 4, …] (n=10)"
@@ -9783,7 +9960,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 250,
+          "line": 251,
           "title": "centre and spread, exactly",
           "args": [
             "[2, 4, 4, 4, …] (n=8)"
@@ -9791,7 +9968,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 368,
+          "line": 369,
           "title": "interval data give enclosures",
           "args": [
             "[\"1.0:1.2\", \"1.9:2.1\", [2.8, 3.2] (n=2)] (n=3)",
@@ -9801,12 +9978,30 @@
       ]
     },
     "stats.sampleSize": {
-      "tests": 2,
-      "inputs": 7,
+      "tests": 4,
+      "inputs": 10,
       "examples": [
         {
           "file": "stats/tests/power.test.js",
-          "line": 78,
+          "line": 60,
+          "title": "with no effect, n = 1 reaches a target power up to alpha and nothing reaches more",
+          "args": [
+            "{power=\"0.04\", mu0=0, mu=0, sigma=1}",
+            "{power=\"0.04\", test=\"proportion\", p0=\"0.3\", p=\"0.3\"}"
+          ]
+        },
+        {
+          "file": "stats/tests/power.test.js",
+          "line": 98,
+          "title": "power targets: the smallest n, checked on both sides",
+          "args": [
+            "{power=\"0.8\", mu0=100, mu=106, sigma=15, alternative=\"greater\"}",
+            "{power=\"0.9\", mu0=0, mu=\"0.5\", sigma=1}"
+          ]
+        },
+        {
+          "file": "stats/tests/power.test.js",
+          "line": 91,
           "title": "margins of error",
           "args": [
             "{margin=\"0.03\"}",
@@ -9815,11 +10010,11 @@
         },
         {
           "file": "stats/tests/power.test.js",
-          "line": 85,
-          "title": "power targets: the smallest n, checked on both sides",
+          "line": 66,
+          "title": "a sample size above 2^53 comes back as an exact bigint",
           "args": [
-            "{power=\"0.8\", mu0=100, mu=106, sigma=15, alternative=\"greater\"}",
-            "{power=\"0.9\", mu0=0, mu=\"0.5\", sigma=1}"
+            "{margin=\"1/1000000000\", sigma=1}",
+            "{margin=2, sigma=10}"
           ]
         }
       ]
@@ -9830,7 +10025,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 250,
+          "line": 251,
           "title": "centre and spread, exactly",
           "args": [
             "[2, 4, 4, 4, …] (n=8), {population=true}",
@@ -9839,7 +10034,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 390,
+          "line": 391,
           "title": "the fast versions agree",
           "args": [
             "[1.5, 2.25, 3.1, 4.8, …] (n=6)"
@@ -9847,7 +10042,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 368,
+          "line": 369,
           "title": "interval data give enclosures",
           "args": [
             "[\"1.0:1.2\", \"1.9:2.1\", [2.8, 3.2] (n=2)] (n=3)"
@@ -9891,7 +10086,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 250,
+          "line": 251,
           "title": "centre and spread, exactly",
           "args": [
             "[2, 4, 4, 4, …] (n=8)"
@@ -9899,7 +10094,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 390,
+          "line": 391,
           "title": "the fast versions agree",
           "args": [
             "[1.5, 2.25, 3.1, 4.8, …] (n=6)"
@@ -9971,7 +10166,7 @@
         },
         {
           "file": "stats/tests/density.test.js",
-          "line": 70,
+          "line": 78,
           "title": "a decreasing g and the function form",
           "args": [
             "0, 1"
@@ -9979,7 +10174,7 @@
         },
         {
           "file": "stats/tests/density.test.js",
-          "line": 77,
+          "line": 85,
           "title": "independent check: P(√X ≤ y) = (y² − 1)/3 for X uniform on [1, 4]",
           "args": [
             "1, 4",
@@ -10002,7 +10197,7 @@
         },
         {
           "file": "stats/tests/density.test.js",
-          "line": 18,
+          "line": 26,
           "title": "rebuilds uniform(2, 5) exactly",
           "args": [
             "\"2\"",
@@ -10058,7 +10253,7 @@
       "examples": [
         {
           "file": "stats/tests/exact.test.js",
-          "line": 250,
+          "line": 251,
           "title": "centre and spread, exactly",
           "args": [
             "[2, 4, 4, 4, …] (n=8), {population=true}",
@@ -10076,7 +10271,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 390,
+          "line": 391,
           "title": "the fast versions agree",
           "args": [
             "[1.5, 2.25, 3.1, 4.8, …] (n=6)",
@@ -10085,7 +10280,7 @@
         },
         {
           "file": "stats/tests/exact.test.js",
-          "line": 368,
+          "line": 369,
           "title": "interval data give enclosures",
           "args": [
             "[\"1.0:1.2\", \"1.9:2.1\", [2.8, 3.2] (n=2)] (n=3)",

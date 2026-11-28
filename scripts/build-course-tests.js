@@ -22,7 +22,7 @@
 // --report prints every exercise's output and verdict to the terminal.
 // --strict exits with status 1 when any exercise errors (a gap whose code
 // throws included) or disagrees without being marked `expected: "disagrees"`
-// (the K–2 rounding row, a deliberate convention), so CI can fail on a
+// in the course data, so CI can fail on a
 // regression.
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from "node:fs";
 import { resolve, join } from "node:path";

@@ -42,13 +42,25 @@ if (process.argv[2] === "--worker") {
     start = performance.now();
   let keep = null,
     query;
-  if (mode === "eager") {
+  if (mode === "implicit") {
     keep = d.power(n);
     if (keep.size !== size) throw Error("Cardinality");
     query = () => {
       const p = keep.prob(event);
       checkq(p, expected(n), size);
       return String(p);
+    };
+  } else if (mode === "listed") {
+    keep = d.power(n).entries;
+    if (keep.length !== size) throw Error("Listed cardinality");
+    query = () => {
+      let hits=0;
+      for (const [roll, weight] of keep) {
+        checkq(weight, 1, size);
+        if(event(roll)) hits++;
+      }
+      if(hits!==expected(n))throw Error("Listed count");
+      return hits+"/"+size;
     };
   } else if (mode === "codes") {
     keep = new Uint32Array(size);
@@ -107,8 +119,8 @@ if (process.argv[2] === "--worker") {
   if (process.platform !== "linux") throw Error("RSS guard uses /proc on Linux.");
   const rows = [];
   for (const n of [6, 7, 8, 9])
-    for (const mode of ["codes", "stream", "sums", "eager"]) {
-      if (mode === "eager" && n === 9) continue; // Above the two-million-outcome guard.
+    for (const mode of ["codes", "stream", "sums", "implicit", "listed"]) {
+      if (mode === "listed" && n === 9) continue; // Above the two-million-outcome guard.
       const proc = fork(fileURLToPath(import.meta.url), ["--worker", mode, String(n)], {
         execArgv: ["--expose-gc", "--max-old-space-size=" + heapLimit],
         silent: true,

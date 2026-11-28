@@ -12,17 +12,14 @@ function encloses(lo, hi, width) {
 }
 const t = String.raw;
 export const revisions = {
-  "01.06": { code: "const tens = (486n / 10n) % 10n;\nnew Integer(tens * 10n)", expect: "80" },
-  "01.08": { code: 'new Rational(65n).roundTo(-1, "half-up")' },
-  "01.11": { code: "R`3*25+2*10+4`", expect: "99" },
   "01.12": {
-    code: 'const minutes = BigInt(String(R`2*60+30+45`));\nString(minutes / 60n) + ":" + String(minutes % 60n).padStart(2, "0")',
+    code: 'units.clock("2:30 PM").add("45 min").toString()',
+    expect: "3:15 PM",
+    q: "What time is it 45 minutes after 2:30 PM?",
   },
   "09.04": { role: "State the domain restriction sin(2x) ≠ 0 before canceling a common factor." },
   10.07: { q: t`For the fitted line \(\hat y=0.8x+1.8\), find the residual of the observation \((3,5)\).` },
   "15.20": {
-    code: "R`20+70*(4/7)^2`",
-    expect: "300/7",
     role: "Model the temperature excess above ambient and infer its ten-minute multiplier from the observations.",
   },
   17.07: {
@@ -75,11 +72,7 @@ export const revisions = {
     role: "The fixed-point iteration finds the cosine example. Apply the intermediate value theorem to f(x)−x to handle every continuous self-map.",
   },
   33.14: {
-    q: "Can a closed triangulated surface have 8 vertices, 24 edges and 14 triangular faces? Separately, what does Euler characteristic −2 imply for a connected, closed, orientable surface?",
-    a: "Each triangle contributes three edge incidences and each edge lies in two triangles. Here 42 ≠ 48, so these data are impossible. Independently, χ=2−2g gives genus two under the stated hypotheses.",
-    code: "const incidence = 3*14 === 2*24;\n[incidence, geo.classifySurface({euler: -2, orientable: true}).genus]",
-    expect: "[false, 2]",
-    role: "Count triangle–edge incidences before interpreting an Euler characteristic as a surface invariant.",
+    role: "Check 3F=2E, then use connectedness, closedness and orientability to infer the genus. Incidence balance alone does not construct a triangulation.",
   },
   35.04: {
     q: t`On the unit rod with zero endpoint temperatures and \(u(x,0)=x(1-x)\), find the first Fourier sine coefficient \(b_1\).`,

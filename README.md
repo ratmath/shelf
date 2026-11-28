@@ -1,8 +1,6 @@
 # ratmath
 
-All of RatMath in one import: [RatMath Core](https://ratmath.com/core/) (exact
-integers, fractions and rational intervals) and the subject libraries of the
-[RatMath Shelf](https://ratmath.com/shelf/), each under its own name.
+This release exports [RatMath Core](https://ratmath.com/core/) for exact integers, fractions and rational intervals. The course guides import subject libraries such as `@ratmath/stats` directly from the linked umbrella workspace. The [Shelf catalogue](https://ratmath.com/shelf/) lists the available libraries.
 
 ```sh
 npm install ratmath
@@ -100,6 +98,8 @@ error shows up in the build's last line and on the findings page.
 
 ### Forty-day course guides
 
+The [November 2026 QA follow-up](course-guide/qa-core-0.12.md) gives checked revisions, mathematical findings, benchmark results and remaining limits.
+
 Open [the course directory](docs/course-guide/index.html) and choose a course.
 Each HTML file contains its summary and all 40 lessons. Previous and Next, the
 lecture selector and the arrow keys change days. A fragment such as
@@ -121,9 +121,7 @@ bun run course-guide
 CHROMIUM_BIN=/usr/bin/chromium bun run course-guide:test
 ```
 
-Set `RATMATH_ROOT` to use a different prepared umbrella checkout. The original
-guide was checked at umbrella revision
-`46ee49b3051bc66b70bb6704b5ff453c1d606712`. The build checks every distinct
+Set `RATMATH_ROOT` to use a different prepared umbrella checkout. The updated guide was checked against umbrella revision `dbdb118` with Core 0.12.0 and Bun 1.4.2. The build checks every distinct
 executable problem before writing the pages. The browser check exercises all
 day views, local links used for navigation, phone layouts and the copyable
 programs with their actual package imports.
@@ -156,6 +154,7 @@ node scripts/measure-course-ranges.js
 node scripts/measure-course-examples.js
 node scripts/measure-dice-storage.js
 node scripts/collect-course-range-tests.js
+node scripts/check-classroom-core.js
 node scripts/check-course-range-findings.js
 bun scripts/check-course-range-findings.js
 node scripts/build-course-guide.js

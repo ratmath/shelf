@@ -1,6 +1,11 @@
 // Brief reading instructions for recurring public APIs. Exercise-specific
 // mathematical qualifications in review.js take precedence in the lesson.
 const patterns = [
+  [/units\.clock\(/, "Start with an explicit 12- or 24-hour time and add a duration with units. Read daysLater when the move crosses midnight. Clock arithmetic accepts whole seconds."],
+  [/units\.simpleDate\(/, "Enter a Gregorian date as YYYY-MM-DD. Add whole days, then read weekdayName. These classroom dates cover years 1–9999."],
+  [/units\.Q\([^)]*(quarter|penny|dime|nickel|cent)/, "Enter each US coin count with its denomination, add the quantities, then convert the total to cents or USD."],
+  [/\.roundTo\(/, "A negative place rounds to tens or hundreds. Core’s default half-up rule sends ties away from zero. For example, 65 rounds to 70 at the tens place, while half-even gives 60."],
+  [/\.placeValue\(/, "Place zero is ones, place one is tens, and place minus one is tenths. digitAt gives the digit and placeValue gives its contribution."],
   [
     /\bsequence\(/,
     "Enter the term in n. The sequence method works with the rule for the terms, so retain the index and its starting value when adapting the example.",

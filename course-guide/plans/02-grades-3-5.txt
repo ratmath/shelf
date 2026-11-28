@@ -5,7 +5,7 @@ Fraction size :: Compare parts of a whole, build equivalences and order fraction
 Products and quotients :: Scale a quantity, divide by a unit fraction and distinguish sharing from measuring. :: 01.15 9 10 e 03.05 f 03.01 g
 Decimals and units :: Express tenths and hundredths, align decimal places and convert lengths. :: 15 12 13 14 11 01.14 h 03.02
 Shape and number patterns :: Distinguish area from perimeter, partition solids and reason about factors. :: 17 18 19 20 01.18 i 01.17 j
-Rounding for estimation :: Estimate 397 × 21 by rounding to hundreds and tens. :: 400 × 20 gives 8,000. The choices of place value determine the estimate. :: =400*20 :: 8000
+Rounding for estimation :: Estimate 397 × 21 by rounding to hundreds and tens. :: 400 × 20 gives 8,000. The choices of place value determine the estimate. Core defaults to half-up, so exact ties go away from zero. Choose half-even when the assignment calls for it. :: new Rational(397).roundTo(-2).multiply(new Rational(21).roundTo(-1)) :: 8000
 Checking long division :: A pupil says 137 divided by 6 is 22 remainder 5. Check the claim. :: Recombine 6 × 22 + 5 and check that the remainder is below six. :: =6*22+5 :: 137
 Locating a fraction :: Where is 7/4 relative to 1 and 2? :: Seven quarters is one whole and three quarters. :: =7/4-1 :: 3/4
 Different wholes :: Is half of a 12-inch ribbon as long as half of an 8-inch ribbon? :: The same fraction acts on different wholes. The lengths differ by two inches. :: =12/2-8/2 :: 2
