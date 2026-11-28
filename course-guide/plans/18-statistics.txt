@@ -1,0 +1,17 @@
+Finite-sample tests are particularly useful when a discrete p-value is awkward by hand. The library cannot judge a study design from an array of measurements, and a result should state the null, alternative and sampling unit.
+Start with the sampling unit and design, then expose the chosen reference distribution, test statistic, effect estimate and interval together. Offer exact integer sample-size output and an explicit power curve.
+Estimation :: Write likelihoods, compute estimates and compare bias and precision. :: 1 2 3 10.01 17.16 a b c
+Intervals and tests :: Choose paired or independent samples and justify assumptions for an interval or test. :: 4 5 6 20 10.15 10.17 d e
+Regression and group comparisons :: Fit models, compare nested explanations and inspect residual structure. :: 7 8 9 10 10.06 10.07 f g
+Ranks and exact inference :: Choose rank or count methods, handle ties and interpret a goodness-of-fit statistic. :: 11 12 13 17 18 19 10.18 h
+Design, power and Bayesian inference :: Choose a target effect, estimate sample size and update a prior. :: 14 15 16 17.13 17.10 10.14 i j
+A likelihood boundary :: Ten independent Bernoulli trials all succeed. Where is the likelihood maximized on [0,1]? :: L(p)=p¹⁰ increases to its maximum at 1. Searching only for interior stationary points would miss the estimate.
+Squared-error loss :: An estimator has bias 2 and variance 5. Find its MSE. :: Add squared bias and variance. :: =5+2^2 :: 9
+Sufficient summaries :: Which statistic contains the sample dependence in the likelihood of n iid Bernoulli(p) observations? :: The likelihood is pˢ(1−p)ⁿ⁻ˢ with s the number of successes. The factorization theorem makes s sufficient.
+Confidence versus prediction :: Which interval includes variation of a new observation as well as uncertainty about its conditional mean? :: A prediction interval. State whether the target is one future response or its mean at that predictor value.
+Multiple testing :: With five tests at familywise level .05, what Bonferroni threshold applies to each? :: Allocate the error budget equally and apply the union bound. :: =0.05/5 :: 1/100
+Confounding :: Why might fitting outcome on treatment in an observational study give a misleading treatment effect? :: A variable associated with assignment and outcome may explain the association. Specify a causal design or defensible adjustment set.
+Residual degrees of freedom :: An intercept-plus-two-slope model has full rank on 20 observations. Find residual degrees of freedom. :: Three coefficients use three independent directions. :: =20-3 :: 17
+Permutation inference :: When is it defensible to shuffle treatment labels in a randomization test? :: The shuffle must follow the actual assignment mechanism under the null. Paired or blocked assignments constrain which shuffles are legal.
+Posterior predictive probability :: Under a Beta(2,3) prior observe four successes and one failure. Find the next-trial success probability. :: Update to Beta(6,4) and use its mean. :: =(2+4)/(2+3+5) :: 3/5
+Power at the null :: A continuous level-.05 z-test is applied when the null is exactly true. What is its rejection probability? :: It is .05 under the calibrated reference model. A request for power below .05 already holds at n=1.

@@ -1,0 +1,18 @@
+Automata and bounded simulations give immediate witnesses on small inputs. A terminating trace cannot establish universality, a pumping argument or an asymptotic bound.
+Provide a state-diagram editor, a synchronized tape or stack trace and a product-automaton view that can display a distinguishing word. Mark the step limit on simulations.
+Finite automata :: Trace transitions, minimize machines and compare languages. :: 1 2 3 4 5 6 a b
+Grammars and language families :: Construct derivations, inspect stack behavior and prove nonregularity. :: 7 8 9 10 c d 26.11 k
+Machines and computability :: Simulate machines and distinguish total procedures from partial ones. :: 11 12 13 14 15 31.01 e f
+Complexity and reductions :: Bound running time, reason about encodings and reduce decision problems. :: 16 17 18 19 31.08 31.04 g h
+Counting and verification :: Count accepted strings, verify certificates and compare growth rates. :: 20 25.16 16.08 26.19 31.02 16.20 i j
+Missing transition :: How should a DFA handle an unspecified transition before complementation? :: Complete the transition table with a rejecting sink for missing edges. Swapping final and nonfinal states then complements the language over the specified alphabet.
+Closure under reversal :: How can an NFA for the reversal of a regular language be constructed? :: Reverse every edge, make the old start accepting and use a fresh start with ε-edges to all old accepting states.
+Ambiguous grammar :: Give two root splits for a+a+a under E→E+E or a. :: Split after the first or second operand, producing a+(a+a) or (a+a)+a. These are different parse trees for the same string.
+Stack invariant :: Why can a single stack recognize properly nested parentheses? :: Push for each open and pop for each close. Reject a pop on empty and accept at end only when the stack is empty.
+Recognizer versus decider :: What may a recognizer do on a nonmember that a decider may not? :: A recognizer may loop forever on a nonmember. A decider must halt on every input.
+Diagonal language :: Why cannot a total halting tester be used consistently in the usual self-reference program? :: Define D(x) to loop when the tester predicts x(x) halts and halt otherwise. Both predictions for D(D) contradict its actual behavior.
+Encoding length :: For a positive integer written in binary, why is a loop of n iterations potentially exponential? :: Inputs with b bits can be as large as 2ᵇ−1. Running time must be measured in bits of input.
+Reduction direction :: To show B is NP-hard starting with known NP-hard A, which way must a polynomial reduction run? :: Map instances of A to instances of B preserving yes and no. A solver for B would then solve A.
+Witness length :: What certificate demonstrates a Hamiltonian cycle in a simple graph with at least three vertices? :: Give a permutation of the vertices. Check distinctness, every consecutive edge and the closing edge in polynomial time.
+Powerset growth :: What is the standard upper bound on DFA states obtained from an NFA with 12 states? :: Each DFA state represents a subset of the 12 states. The bound includes the empty subset. :: =2^12 :: 4096
+Grammar closure :: Are context-free languages closed under intersection with regular languages? :: Combine a pushdown automaton with a finite automaton in a product state. The pushdown stack remains the only stack, and both component acceptance conditions must hold.

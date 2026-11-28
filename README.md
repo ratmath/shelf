@@ -1,8 +1,6 @@
 # ratmath
 
-All of RatMath in one import: [RatMath Core](https://ratmath.com/core/) (exact
-integers, fractions and rational intervals) and the subject libraries of the
-[RatMath Shelf](https://ratmath.com/shelf/), each under its own name.
+This release exports [RatMath Core](https://ratmath.com/core/) for exact integers, fractions and rational intervals. The course guides import subject libraries such as `@ratmath/stats` directly from the linked umbrella workspace. The [Shelf catalogue](https://ratmath.com/shelf/) lists the available libraries.
 
 ```sh
 npm install ratmath
@@ -105,6 +103,79 @@ bun run course-tests --only calculus-1 --report --no-write   # print one course'
 
 When a library changes, rebuild and commit the pages; a new disagreement or
 error shows up in the build's last line and on the findings page.
+
+### Forty-day course guides
+
+The [November 2026 QA follow-up](course-guide/qa-core-0.12.md) gives checked revisions, mathematical findings, benchmark results and remaining limits.
+
+Open [the course directory](docs/course-guide/index.html) and choose a course.
+Each HTML file contains its summary and all 40 lessons. Previous and Next, the
+lecture selector and the arrow keys change days. A fragment such as
+`real-analysis.html#day-28` links directly to a lesson. Each course file embeds its
+navigation, styling and typeset equations and can be shared on its own. Keep
+the course files beside the directory page to browse the full collection offline.
+Copyable examples run as ES modules in the linked umbrella workspace.
+
+The summaries count each focal problem once. Direct and assisted problems both
+count toward the helpful percentage. The summary also shows the direct share,
+the number worked by hand, and course-specific calculator suggestions. Some
+courses revisit problems from neighboring courses. These percentages describe
+the selected syllabi.
+
+From this Shelf checkout in the prepared umbrella workspace:
+
+```sh
+bun run course-guide
+CHROMIUM_BIN=/usr/bin/chromium bun run course-guide:test
+```
+
+Set `RATMATH_ROOT` to use a different prepared umbrella checkout. The updated guide was checked against umbrella revision `dbdb118` with Core 0.12.0 and Bun 1.4.2. The build checks every distinct
+executable problem before writing the pages. The browser check exercises all
+day views, local links used for navigation, phone layouts and the copyable
+programs with their actual package imports.
+
+Edit the matching file under `course-guide/plans/` to change a syllabus.
+The first two lines discuss package usability and calculator design. The next
+five lines each give a unit title, typical problem families and eight lesson
+references, separated by ` :: `. An integer selects a question in the course's
+own bank. A reference such as `12.04` selects question 4 from course 12.
+Letters select the additional lesson rows in order. Each row gives a title,
+problem and solution, with optional JavaScript and expected output. Prefix
+arithmetic with `=` to use Core's R tag or prefix a calculation with `~ ` for
+partial assistance. `course-guide/review.js` keeps classroom variants and
+mathematical qualifications together. Regenerate the checked-in HTML after edits.
+
+The input-range section on each day includes the course’s estimated problem scale,
+a focal check, and applicable package fixtures and scaling measurements. The
+directory includes all workload results, observed wrong answers and runtime
+limits. Exact package revisions and machine details are in
+`course-guide/ranges/measurements.json`. The build uses committed measurements
+so an ordinary documentation rebuild preserves the published benchmark numbers.
+
+To recollect the evidence, run the following from this checkout. The scaling
+controller needs Linux and Node. The arithmetic oracle uses Python 3's standard
+library. Package-test observation uses the umbrella's TypeScript and Bun.
+`BUN_BIN` can name a Bun executable outside PATH.
+
+```sh
+node scripts/measure-course-ranges.js
+node scripts/measure-course-examples.js
+node scripts/measure-dice-storage.js
+node scripts/collect-course-range-tests.js
+node scripts/check-classroom-core.js
+node scripts/check-course-range-findings.js
+bun scripts/check-course-range-findings.js
+node scripts/build-course-guide.js
+```
+
+The separate dice-storage comparison tests a larger 3 GiB V8 old-space budget
+with a 4 GiB process RSS guard. To export measured runs and one evidence row
+per lesson as CSV, use `node scripts/export-course-ranges.js <directory>`.
+
+You can pass workload names such as `dice tuples` to the scaling controller to
+refresh selected families against the same package revisions. All timing rows
+are single observations. The benchmark table records cutoffs and refusals as
+well as verified outputs.
 
 ### PDFs of the docs
 

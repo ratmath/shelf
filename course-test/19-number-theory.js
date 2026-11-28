@@ -136,7 +136,7 @@ export default {
 const p = numtheory.pell(7);
 [cf.preperiod, cf.period, p.x, p.y]`,
       expect: "[[3], [1, 1, 1, 1, 6], 8, 3]",
-      note: "<code>periodicContinuedFraction</code> refuses <code>algebraic.sqrt(13n)</code> (it throws inside algebraic; see the algebraic fix) and needs <code>fromQuadratic(p, q, d, r)</code> for \\((p + q\\sqrt d)/r\\).",
+      note: "Both <code>algebraic.sqrt(13n)</code> and the displayed quadratic representation give initial term 3 and repeating block 1, 1, 1, 1, 6. Check the Pell solution independently by computing 8² − 7·3² = 1.",
     },
     {
       topic: "Legendre's formula",

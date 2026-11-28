@@ -1,0 +1,27 @@
+Children can check a count or a sum as soon as they have represented the objects. Translating a picture into symbols is usually the harder part. An adult can enter the expression after the child predicts the result. Core can now name a digit’s place, add US coin quantities, advance a clock time, and count calendar days.
+Let children drag counters into ten-frames, trade ten ones for a stick, and move a clock hand. Show the matching expression after each move. Offer a read-aloud prompt for comparison words.
+Counting collections :: Match objects one to one, count on from a starting number and recognize small groups. :: a b c 1 d 7 e f
+Making tens :: Compose and decompose tens, compare place values and represent the same number two ways. :: g 6 19 h 2 i 16 j
+Joining and separating :: Model stories with addition or subtraction and decide which quantity is unknown. :: k 3 4 5 10 l 17 m
+Groups and shares :: Build equal groups, count arrays and partition a whole into equal parts. :: 9 15 n o 13 p 18 q
+Measurement and data :: Measure, compare, tell time and organize a small set of observations. :: 14 r 11 12 s 8 20 t
+One-to-one counting :: Five buttons are spread far apart. If you push them together, how many are there? :: Still five. Pair each button with exactly one counting word. A numeral on screen cannot tell whether a child counted the same button twice.
+Counting on :: Start at 8. What number comes three steps later? :: Say 9, 10, 11 as you move once for each step. :: =8+3 :: 11
+A set with zero :: Three birds fly away from a branch holding three birds. How many remain? :: Each departure removes one from the set. :: =3-3 :: 0
+Counting backward :: Start at 14 and count down four steps. Where do you land? :: Trace 13, 12, 11, 10. :: =14-4 :: 10
+Quick images :: How could you recognize six dots arranged in two rows without counting singly? :: See three above three. Cover and reveal the card briefly to see which groups the child recognizes.
+Ordering three cards :: Put 19, 9 and 21 in increasing order. :: Nine has no tens. Of the two remaining cards, one ten comes before two tens. :: [19,9,21].map(n=>new Integer(n)).sort((a,b)=>Number(a.value-b.value)).map(String).join(", ") :: 9, 19, 21
+Ten-frame complements :: Seven spaces on a ten-frame are filled. How many are empty? :: Count the three empty spaces or subtract seven from ten. :: =10-7 :: 3
+Expanded notation :: What number has four hundreds, no tens and six ones? :: The zero holds the tens place in 406. :: =4*100+0*10+6 :: 406
+Doubles and near doubles :: Use 6 + 6 to find 6 + 7. :: Add one more to the double. :: =6+6+1 :: 13
+Regroup ones :: Trade sixteen ones for one ten and some ones. How many ones stay loose? :: Remove one group of ten. :: =16-10 :: 6
+Compare two groups :: Mei has 12 blocks and Ali has 8. How many blocks would Ali need to tie? :: Match eight pairs first. Four blocks have no partner. :: =12-8 :: 4
+Unknown start :: Some frogs sat on a log. After four jumped away, nine remained. How many started there? :: Undo the departure by adding four. :: =9+4 :: 13
+Estimate before counting :: Could 48 + 51 be close to 10 or close to 100? :: Each addend is near 50. Check the estimate with the exact total. :: =48+51 :: 99
+Arrays :: Draw two rows of six dots. How many dots would three such rows have? :: Keep six in each row and attach one more row. :: =3*6 :: 18
+Sharing equally :: Twelve counters are shared among four children. How many does each get? :: Deal one at a time until each child has the same number. :: =12/4 :: 3
+Halves of a shape :: Does cutting a rectangle into one small and one large piece make halves? :: No. Compare the areas by folding or overlaying. Two pieces count as halves only when their areas are equal.
+Shape attributes :: Can a square tilted onto a corner still be a square? :: Yes. Rotation preserves four equal sides and four right angles. Turn a paper cutout and identify those features.
+Iterating a length unit :: Three identical 4 cm rods touch end to end. How long is the row? :: Add equal lengths with no overlaps or gaps. :: =3*4 :: 12
+Calendar intervals :: Today is Monday. What day is three days later? :: Count Tuesday as one, Wednesday as two and Thursday as three. For an explicit Monday, 23 November 2026, advance three days. :: units.simpleDate("2026-11-23").addDays(3).weekdayName :: Thursday
+Reading a tally :: A tally chart has a crossed group of five and three loose strokes. How many votes? :: Count the group once and add the loose strokes. :: =5+3 :: 8

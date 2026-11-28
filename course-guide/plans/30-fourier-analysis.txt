@@ -1,0 +1,18 @@
+The analytic library can build coefficients and approximations for many textbook bases. Users must specify period and normalization and distinguish mean-square convergence from pointwise convergence.
+Display the basis, period and normalization beside the coefficients. Link a partial sum, an error-energy plot and the reconstructed signal with sampling frequency shown.
+Fourier series :: Use parity, compute coefficients and interpret endpoint and jump values. :: 1 2 3 4 5 12.03 a b
+Energy and convergence :: Apply orthogonality, Parseval and projection identities. :: 6 20 14.12 14.13 23.15 23.16 c d
+Discrete spectra :: Compute DFTs, distinguish sampling from periodic extension and explain aliasing. :: 7 8 9 k 24.09 e f g
+Transforms and convolution :: Use shifts, convolution, transform pairs and Laplace inversion. :: 10 11 12 13 19 15.12 h 15.13
+Eigenfunction expansions :: Choose series for boundary conditions and solve separated PDEs. :: 14 15 16 17 18 35.04 i j
+DC coefficient :: A signal has value 3 throughout one period. What is its constant Fourier-series term? :: The mean is 3. In the convention a₀/2 this means a₀=6. :: =2*3 :: 6
+Even extension :: Which coefficients vanish when a function on [0,L] is extended evenly to [−L,L]? :: Every sine coefficient vanishes since the product of the even extension with sine is odd.
+Bessel bound :: An orthonormal expansion has first two coefficient magnitudes 3 and 4. What lower bound follows for the squared norm? :: The orthogonal projection has squared norm 9+16, bounded by the full energy. :: =3^2+4^2 :: 25
+Gibbs oscillations :: Does adding more Fourier modes at a jump make the maximum relative overshoot tend to zero? :: For a standard jump the overshoot persists near the jump while the oscillatory region narrows. Pointwise and uniform convergence differ.
+DFT bin spacing :: Sample a signal at 800 Hz for 100 samples. What is the bin spacing? :: Frequency spacing is sampling rate divided by sample count. :: =800/100 :: 8
+Real-signal symmetry :: If a real length-eight signal has DFT value 3+2i in bin 1, what is bin 7? :: Conjugate symmetry gives 3−2i, with the usual unnormalized forward transform. :: complex.complex("3+2i").conj() :: 3 - 2i
+Circular convolution :: Why zero-pad two length-four sequences before using an FFT for their linear convolution? :: The linear convolution has length seven. Transform length at least seven avoids wrapping the tail onto early indices. :: =4+4-1 :: 7
+Time translation :: With transform kernel exp(−iωt), what factor accompanies replacing f(t) by f(t−a)? :: Substitute u=t−a. The transform is multiplied by exp(−iωa).
+Heat smoothing :: For diffusivity κ>0, which of the modes n=2 and n=5 decays faster on the same interval? :: Decay rates are proportional to n². The fifth mode has 25/4 times the rate of the second. :: =5^2/2^2 :: 25/4
+Boundary compatibility :: Which basis automatically satisfies zero endpoint values on [0,L]? :: Sines sin(nπx/L) vanish at both endpoints. This makes them suitable eigenfunctions for homogeneous Dirichlet data.
+Sampling at the Nyquist frequency :: If sin(2πft) is sampled at t=k/(2f), what sequence is observed? :: Every sample equals sin(kπ)=0. A sine component exactly at the boundary can disappear at this sampling phase; use a strictly larger sampling rate for this example.

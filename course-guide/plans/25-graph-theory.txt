@@ -1,0 +1,18 @@
+Drawings and exact graph objects complement each other. A returned coloring is an upper bound until a lower bound establishes optimality. Checking one embedding and proving nonplanarity also require different witnesses.
+Keep vertex labels stable while editing the drawing. Highlight a cut, coloring, matching or subdivision on the graph and show the independently checkable witness size.
+Graphs and trees :: Relate degrees, connectivity, cut vertices, labelled trees and spanning trees. :: 1 2 3 4 16.17 k a b
+Walks and cycles :: Distinguish Euler and Hamilton conditions and compute paths or walks. :: 5 6 7 16 16.14 16.15 c d
+Planar and topological graphs :: Test embeddings, count faces and use subdivisions or genus. :: 8 9 10 33.15 28.17 33.09 e f
+Coloring and extremal problems :: Bound colorings, cliques and independent sets and identify a bipartition. :: 11 12 18 19 20 16.20 g h
+Graph algorithms and invariants :: Match vertices, optimize flows and distinguish graph isomorphism from weaker invariants. :: 13 14 15 17 16.16 27.15 i j
+Degree parity :: Can a graph have exactly three vertices of odd degree? :: The degree sum is twice the edge count. Any odd sum would contradict that identity.
+Tree induction :: Why must a finite tree with at least two vertices have a leaf? :: Take a longest simple path. An extra neighbor of its endpoint would either extend the path or create a cycle.
+Walk versus path :: Can the adjacency-matrix square count walks that revisit their starting vertex? :: Yes. Traversing an edge out and back contributes to a diagonal entry. A path with distinct vertices excludes that walk.
+Directed reachability :: In a directed chain A→B→C, are A and C strongly connected? :: A reaches C, but no directed path returns. The underlying undirected chain is connected. :: discrete.isStronglyConnected(discrete.digraph([["A","B"],["B","C"]])) :: false
+Planar edge bound :: Can a simple planar graph on six vertices have 14 edges? :: For at least three vertices E≤3V−6, giving at most twelve. :: =3*6-6 :: 12
+Bipartite planar graphs :: Use the face-length bound to explain why K₃,₃ is nonplanar. :: In a planar embedding its faces would have length at least four. Euler then gives E≤2V−4=8 while K₃,₃ has 9 edges.
+Independent set bound :: What is the relation between a vertex cover and the complement of an independent set? :: A set is independent exactly when its complement meets every edge. This equivalence translates minimum covers into maximum independent sets.
+Odd cycles :: How many colors are necessary and sufficient for a cycle of length five? :: Alternating two colors fails on the closing edge. A third color on the last vertex completes a proper coloring. :: discrete.chromaticNumber(discrete.cycleGraph(5)).number :: 3
+Hall obstruction :: Three applicants collectively qualify for only two jobs. Can a matching place all three? :: Their neighborhood has size below the size of the applicant set, violating Hall's necessary condition. :: ~ discrete.maximumMatching(discrete.completeBipartite(3,2)).size :: 2
+Degree sequences and isomorphism :: Are a 6-cycle and two disjoint triangles isomorphic? :: Both have six vertices all of degree two. Only the cycle is connected, which distinguishes them. :: discrete.isIsomorphic(discrete.cycleGraph(6),discrete.disjointUnion(discrete.cycleGraph(3),discrete.cycleGraph(3))) :: false
+Tree recognition :: A connected undirected graph has 12 vertices and 11 edges. Must it be a tree? :: Yes. A spanning tree already requires all 11 edges. An additional cycle would allow removal of an edge while keeping the graph connected, which would leave too few edges.

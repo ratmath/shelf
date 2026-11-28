@@ -1,0 +1,18 @@
+Exact payoff arithmetic and equilibrium routines are helpful once utilities and allowed moves are explicit. Credible threats, information sets and strategic assumptions require interpretation.
+Provide a payoff editor with row and column players named. Highlight unilateral deviations, trace information sets and display support conditions together with mixed-strategy probabilities.
+Normal form and best response :: Identify dominance, best responses, Nash equilibria and Pareto improvements. :: 1 2 6 18 19 20 a b
+Zero-sum play :: Relate minimax to linear programming and compute guaranteed payoffs. :: 3 4 5 37.01 37.02 37.20 c d
+Sequential and combinatorial games :: Roll back a tree, use credibility and classify impartial positions. :: 7 8 9 10 16.08 e f g
+Cooperation and collective choice :: Compare worths, core constraints, marginal contributions and voting rules. :: 11 12 13 14 16 26.17 h 16.05
+Matching and assignments :: Distinguish stability, efficiency, feasibility and distributional assumptions. :: 15 17 25.13 25.14 k 17.12 i j
+Pareto improvement :: Is moving from payoffs (1,1) to (3,1) a Pareto improvement? :: One player gains and the other is unchanged. No player loses.
+Nash versus welfare :: Does an outcome maximizing the sum of payoffs have to be a Nash equilibrium? :: No. Mutual cooperation in a prisoner's dilemma can maximize total payoff while each player has a profitable deviation.
+Expected payoff :: A row action pays 4 against left and −2 against right. Left occurs with probability 1/3. What is the expected payoff? :: Weight by the opponent's probabilities. :: =4/3-2*2/3 :: 0
+Invariance under translation :: Add 5 to every row-player payoff in a zero-sum payoff matrix. What happens to optimal policies and the value? :: Every expected payoff rises by the same constant. Optimal policies are unchanged and the row value rises by five, with the column payoffs adjusted to preserve zero sum.
+Noncredible threats :: After entry a monopolist earns 3 by accommodating and 1 by fighting. Is a threat to fight credible in the final subgame? :: At that decision node accommodating strictly improves its payoff. Backward induction eliminates the threat.
+Information sets :: Why can two nodes in the same information set not have independently chosen actions in a pure strategy? :: The player cannot distinguish those nodes when acting. A strategy specifies one action for the information set.
+Repeated play :: With discount factor 1/2, what is the present value of receiving 2 each period starting now? :: Sum the geometric series 2/(1−δ). :: =2/(1-1/2) :: 4
+Coalitional rationality :: A coalition can secure 9 but its members are allocated 4 and 3. Can this allocation lie in the core? :: They receive only 7 in total and can split the extra 2 to improve both payoffs.
+Blocking pairs :: In a matching, both members of an unmatched pair prefer one another to their current partners. What follows? :: They form a blocking pair, which disproves stability under those preferences.
+Bayesian actions :: A high type occurs with probability 1/4. An action pays 8 against high and 0 otherwise. Compare with a sure payoff of 3. :: The first action's expected payoff is 2. A risk-neutral player prefers the sure 3. :: =8/4 :: 2
+Blocking coalitions :: Three players jointly earn 12. Players 1 and 2 alone can earn 9. Does the proposed allocation (4,4,4) survive their blocking threat under transferable utility? :: Their current total is 8. They can divide 9 as 4.5 each, strictly improving both payoffs. :: ~ =9-(4+4) :: 1

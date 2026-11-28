@@ -1,5 +1,8 @@
 # Course Test follow-up roadmap
 
+**Release update, 28 November 2026.** This planning record predates Core 0.12.0. Current rounding defaults to half-up, and Rational’s integer rounding methods return Core Integers. The integrated Course Test now reports 735 agreements, one partial and four gaps in 740 exercises. The historical counts and proposals below describe the earlier planning baseline.
+
+
 Written 2026-11-27 from a review of the Course Test (`docs/course-test/`), and
 agreed with James the same day. It lists the work that would turn the
 exercises that are not clean agreements into agreements, who should do each

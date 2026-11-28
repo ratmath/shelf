@@ -1,0 +1,61 @@
+{
+  "version": "v24.22.3",
+  "observed": {
+    "input": {
+      "numberSeen": "9007199254740992",
+      "constructorResult": "Rational numerator must be a safe integer; use a string or bigint for exact values",
+      "fromString": "9007199254740993",
+      "fromBigInt": "9007199254740993"
+    },
+    "bigint": [
+      "accepted",
+      "accepted"
+    ],
+    "modelbits": "1048575",
+    "split": [
+      [
+        "1/-2",
+        "0/5"
+      ],
+      [
+        "0/5",
+        "1/3"
+      ]
+    ],
+    "density": {
+      "mass": "enclosure",
+      "massProven": false,
+      "strict": "StatsError"
+    },
+    "sample": [
+      "3841458820694125959",
+      "3841458820694125959",
+      "3841458820694125959"
+    ],
+    "null": 1,
+    "root": [
+      "1:1",
+      0.9999847412109375,
+      1.0000038146972656
+    ],
+    "tail": false,
+    "capture": "errors",
+    "identity": {
+      "error": "ChaosError",
+      "message": "no closed form for the invariant density of this map is known here; pass { distribution, interval } to lyapunovExponent yourself"
+    },
+    "boundary": {
+      "error": "GeoError",
+      "message": "the number of boundary circles is a whole number, 0 or more; got -2"
+    },
+    "clockshift": [
+      27392,
+      27393
+    ],
+    "outcomekey": [
+      1,
+      "1",
+      "1"
+    ]
+  }
+}

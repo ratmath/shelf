@@ -1,0 +1,18 @@
+Exact complex arithmetic, branch-labelled functions and contour tools suit concrete calculations. A contour passing through a pole or a multivalued logarithm requires a domain decision first.
+Draw singularities, branch cuts and oriented contours in the same plane. Show winding numbers and both boundary values on a cut. Offer a theorem checklist before evaluating an integral.
+Complex arithmetic and topology :: Convert representations, solve root problems and reason about the complex plane. :: 1 2 3 09.09 08.01 a b 33.05
+Elementary functions :: Compute exponentials, choose branches and interpret analyticity. :: 4 5 6 7 8 09.07 c d
+Contour integration :: Choose orientations, use Cauchy's theorem and evaluate residues. :: 9 10 11 12 13 14 e f
+Series and singularities :: Determine annuli, classify isolated singularities and count zeros. :: 15 16 17 12.16 23.07 g h k
+Maps and special functions :: Study Möbius maps, conformality and analytic continuation. :: 18 19 20 28.05 28.06 30.12 i j
+Triangle inequality :: Give an example with strict inequality in |z+w| ≤ |z|+|w|. :: With z=1 and w=i the sides are √2 and 2. The summands point in different directions.
+Open disks :: Is {z: |z|≤1} an open set in C? :: At any boundary point every disk contains points outside the set. One such point disproves openness.
+Logarithm periods :: Find every z with exp(z)=1. :: Its real part is zero. Its imaginary part must be an integer multiple of 2π, giving z=2πik.
+Differentiability at one point :: Is the conjugation map complex differentiable at zero? :: The difference quotient is 1 along the real axis and −1 along the imaginary axis. There is no complex derivative.
+Contour through a pole :: Can the ordinary residue theorem be applied directly when a simple pole lies on the integration path? :: The integrand is undefined on the contour. Specify an indentation or a principal-value prescription before assigning a value.
+Cauchy estimates :: If |f|≤6 on |z|=2 and f is holomorphic on and inside the circle, bound |f″(0)|. :: Cauchy's estimate gives 2!M/R². :: =2*6/2^2 :: 3
+Radius from singularities :: Find the Taylor radius about 1 of 1/(z+2). :: The only singularity is at −2, three units from the centre. :: =1-(-2) :: 3
+Rouché on a circle :: How many zeros does z⁵+2z+1 have in |z|<2? :: On the circle |z⁵|=32 and |2z+1|≤5. Rouché gives the same zero count as z⁵, namely five with multiplicity.
+Conformality :: Where does z↦z² fail the nonzero-derivative test for conformality? :: Its derivative 2z vanishes at the origin. There the map doubles small angles.
+Identity theorem :: Why do coincident values on {1/n} force two entire functions to agree? :: Their difference has zeros accumulating at 0, an interior point of the connected domain. The identity theorem gives equality everywhere.
+Annuli of convergence :: Expand 1/(z−2) about zero for |z|>2. :: Factor out z and use the geometric sum in 2/z. The expansion is Σ from n=0 to infinity of 2ⁿ/zⁿ⁺¹. The condition |2/z|<1 fixes the annulus.

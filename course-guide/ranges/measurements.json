@@ -1,0 +1,4924 @@
+{
+  "node": "v24.22.3",
+  "platform": "linux x64",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "budgetMs": 4000,
+  "rssLimitMiB": 384,
+  "heapMiB": 224,
+  "root": "dbdb1187cd75441ac90871b4d7d446902a9b0060",
+  "pins": {
+    "core": "4e8c3f5e8d02cf1bd40dfff33f4f1a07a1e50cd0",
+    "algebraic": "04a08983c44a7ba5417d014fffecf8226874cb10",
+    "analytic": "08d78e76c6db672d3ee5e829ac64a465f955a6c0",
+    "linalg": "77cf8421ed3d91b6b80f44da0d324cdc42a53638",
+    "graphics": "17713ff7788e1d2dd2430a4fb5abfb84c1519d9e",
+    "structures": "0eabfd21b881b1cdc17bfcb7114791435c43d55d",
+    "symbolic": "decb4bfe64019fd91e3c81a772d9ae32be7af4a1",
+    "complex": "180da312031d8b7a5246c0ef139228c60e581266",
+    "discrete": "94d099ae65336b548f316785dfb50c61f5901d9f",
+    "stats": "8f9d83c745254bac83b48f67ce8d4896a8073a64",
+    "numtheory": "e340cee37f07f4603338be151a6a4dcb19c55ecc",
+    "logic": "29a99e9818677c0f2ff69ead6f7bf1cd9a3d08b4",
+    "chaos": "a0dd13b9d03db3151a857727d16684df40d1ee2c",
+    "geo": "f147654b2696cadf0178e63c9d4a4a576bea367e",
+    "finance": "4d9d4e857d192f483c6d83851d69c8269b17b077"
+  },
+  "entries": {
+    "whole": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 1.7491,
+        "rssMiB": 75
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 1.7011,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 1.7776,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 1.8767,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 1.5481,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 1.3566,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 1.3905,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 1000000000,
+        "verdict": "pass",
+        "elapsedMs": 1.6897,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 9007199254740991,
+        "verdict": "pass",
+        "elapsedMs": 1.6684,
+        "rssMiB": 75.3
+      }
+    ],
+    "fraction": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.0335,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.0356,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.0395,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 0.0392,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.0407,
+        "rssMiB": 75
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 0.0353,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 1000003,
+        "verdict": "pass",
+        "elapsedMs": 0.0441,
+        "rssMiB": 75
+      },
+      {
+        "n": 1000000007,
+        "verdict": "pass",
+        "elapsedMs": 0.0377,
+        "rssMiB": 76.3
+      }
+    ],
+    "bits": [
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.3172,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 0.035,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 0.0448,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 256,
+        "verdict": "pass",
+        "elapsedMs": 0.1062,
+        "rssMiB": 74
+      },
+      {
+        "n": 1024,
+        "verdict": "pass",
+        "elapsedMs": 0.0353,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 8192,
+        "verdict": "pass",
+        "elapsedMs": 0.0755,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 32768,
+        "verdict": "pass",
+        "elapsedMs": 0.245,
+        "rssMiB": 75
+      },
+      {
+        "n": 131072,
+        "verdict": "pass",
+        "elapsedMs": 1.5291,
+        "rssMiB": 75.5
+      }
+    ],
+    "list": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1728,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.1922,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.2691,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 1.5185,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 5.2937,
+        "rssMiB": 80.9
+      },
+      {
+        "n": 100000,
+        "verdict": "pass",
+        "elapsedMs": 11.5732,
+        "rssMiB": 109.6
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 141.2285,
+        "rssMiB": 277.5
+      }
+    ],
+    "decimal": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.1126,
+        "rssMiB": 75
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1508,
+        "rssMiB": 75
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.123,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.1191,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.1203,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 0.4185,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 250,
+        "verdict": "pass",
+        "elapsedMs": 0.1241,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 0.1316,
+        "rssMiB": 75.8
+      }
+    ],
+    "unit": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.5144,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.4442,
+        "rssMiB": 74.1
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.4417,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 0.4799,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 0.7099,
+        "rssMiB": 75
+      },
+      {
+        "n": 1000000000,
+        "verdict": "pass",
+        "elapsedMs": 0.3051,
+        "rssMiB": 75.7
+      }
+    ],
+    "linear": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 16.7553,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 7.7248,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 29.0956,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 12.7858,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 28.5018,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 1000000000,
+        "verdict": "pass",
+        "elapsedMs": 6.4823,
+        "rssMiB": 75.9
+      }
+    ],
+    "poly": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 26.1033,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 3.0549,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 2.7491,
+        "rssMiB": 77.3
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 4.2313,
+        "rssMiB": 79.5
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 5.8817,
+        "rssMiB": 82.6
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 6.1204,
+        "rssMiB": 87.9
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 15.7311,
+        "rssMiB": 89.5
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 47.6803,
+        "rssMiB": 96.3
+      }
+    ],
+    "derivative": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1566,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.1922,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.2761,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.6416,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 18.8269,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 0.4064,
+        "rssMiB": 75
+      },
+      {
+        "n": 256,
+        "verdict": "pass",
+        "elapsedMs": 0.2408,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 1024,
+        "verdict": "pass",
+        "elapsedMs": 0.4591,
+        "rssMiB": 74.4
+      }
+    ],
+    "integral": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 5.9773,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 8.6634,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 7.1426,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 9.2189,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 8.4775,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 56.1096,
+        "rssMiB": 88.9
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 78.0554,
+        "rssMiB": 88.4
+      },
+      {
+        "n": 500,
+        "verdict": "pass",
+        "elapsedMs": 194.811,
+        "rssMiB": 88.7
+      }
+    ],
+    "limit": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 9.6567,
+        "rssMiB": 76.6
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 9.6566,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 10.3457,
+        "rssMiB": 77
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 16.392,
+        "rssMiB": 77.6
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 16.7109,
+        "rssMiB": 78.7
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 44.0145,
+        "rssMiB": 88.5
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 1020.8087,
+        "rssMiB": 91.5
+      }
+    ],
+    "radical": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.3117,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.2752,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 0.2366,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 0.2377,
+        "rssMiB": 74.1
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 0.2848,
+        "rssMiB": 74.1
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 0.2657,
+        "rssMiB": 74.3
+      }
+    ],
+    "det": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.7312,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.8102,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.8758,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 1.3199,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 1.5765,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 7.0954,
+        "rssMiB": 77.5
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 21.2778,
+        "rssMiB": 81.7
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 67.1105,
+        "rssMiB": 90.3
+      },
+      {
+        "n": 200,
+        "verdict": "pass",
+        "elapsedMs": 383.1283,
+        "rssMiB": 131.8
+      }
+    ],
+    "solve": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 22.317,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 2.278,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 7.023,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 2.4708,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 4.3357,
+        "rssMiB": 77.1
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 8.0569,
+        "rssMiB": 79.4
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 63.87,
+        "rssMiB": 89.9
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 64.25,
+        "rssMiB": 90.7
+      }
+    ],
+    "eigen": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 1.921,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 6.1368,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 3.1069,
+        "rssMiB": 75
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 7.053,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 4.2641,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 7.9046,
+        "rssMiB": 78.4
+      },
+      {
+        "n": 18,
+        "verdict": "pass",
+        "elapsedMs": 18.2998,
+        "rssMiB": 87.1
+      }
+    ],
+    "ls": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 1.8835,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 2.8119,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 2.0547,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 2.4305,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 4.0038,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 500,
+        "verdict": "pass",
+        "elapsedMs": 18.4833,
+        "rssMiB": 81.3
+      },
+      {
+        "n": 2000,
+        "verdict": "pass",
+        "elapsedMs": 68.1383,
+        "rssMiB": 92.5
+      }
+    ],
+    "mean": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.7963,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.2313,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 0.6564,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.3699,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 2.2941,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 10.1437,
+        "rssMiB": 83.6
+      },
+      {
+        "n": 100000,
+        "verdict": "pass",
+        "elapsedMs": 129.2091,
+        "rssMiB": 142.2
+      }
+    ],
+    "median": [
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.7742,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 0.6852,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 0.5455,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.6982,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 1.8263,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 9.5498,
+        "rssMiB": 81.4
+      },
+      {
+        "n": 100000,
+        "verdict": "pass",
+        "elapsedMs": 89.2009,
+        "rssMiB": 116
+      }
+    ],
+    "binomial": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.5266,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.4955,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 0.7231,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 10.6075,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 500,
+        "verdict": "pass",
+        "elapsedMs": 0.559,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 2000,
+        "verdict": "pass",
+        "elapsedMs": 0.5357,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 0.8358,
+        "rssMiB": 74.4
+      }
+    ],
+    "normal": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 1.0992,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 15.8439,
+        "rssMiB": 85.7
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 57.8505,
+        "rssMiB": 87.5
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 37.7286,
+        "rssMiB": 88.1
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 67.2796,
+        "rssMiB": 88.3
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 111.6263,
+        "rssMiB": 88.6
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 236.4336,
+        "rssMiB": 89.9
+      },
+      {
+        "n": 24,
+        "verdict": "pass",
+        "elapsedMs": 1.2535,
+        "rssMiB": 75.1
+      }
+    ],
+    "infer": [
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 1.6236,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 1.7727,
+        "rssMiB": 75
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 1.6836,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 1.2824,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 200,
+        "verdict": "pass",
+        "elapsedMs": 3.2436,
+        "rssMiB": 75
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 5.4953,
+        "rssMiB": 78.8
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 83.3161,
+        "rssMiB": 88.5
+      }
+    ],
+    "regress": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 3.1117,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.5783,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 1.7428,
+        "rssMiB": 76
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 2.6221,
+        "rssMiB": 75
+      },
+      {
+        "n": 200,
+        "verdict": "pass",
+        "elapsedMs": 4.206,
+        "rssMiB": 76.8
+      },
+      {
+        "n": 2000,
+        "verdict": "pass",
+        "elapsedMs": 36.0047,
+        "rssMiB": 88.2
+      },
+      {
+        "n": 20000,
+        "verdict": "pass",
+        "elapsedMs": 276.025,
+        "rssMiB": 132.4
+      }
+    ],
+    "dice": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 3.941,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 1.6342,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 3.0337,
+        "rssMiB": 77.2
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 10.1911,
+        "rssMiB": 79.1
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 67.1841,
+        "rssMiB": 89.7
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 1984.699,
+        "rssMiB": 215.1
+      },
+      {
+        "n": 250,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 250.2
+      },
+      {
+        "n": 500,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 274.8
+      }
+    ],
+    "chain": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 5.0347,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 1.6058,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 2.6919,
+        "rssMiB": 75
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 16.4751,
+        "rssMiB": 77
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 36.5742,
+        "rssMiB": 83.9
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 111.8176,
+        "rssMiB": 92.9
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 655.0661,
+        "rssMiB": 144.2
+      }
+    ],
+    "density": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 2.8455,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 4.0197,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 5.2579,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 5.7109,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 5.3706,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 7.1361,
+        "rssMiB": 77.1
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 12.8099,
+        "rssMiB": 77.8
+      }
+    ],
+    "sample": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 57.4703,
+        "rssMiB": 88.6
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 41.2437,
+        "rssMiB": 87.9
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 34.9303,
+        "rssMiB": 88.9
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 36.8488,
+        "rssMiB": 88.8
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 55.5325,
+        "rssMiB": 89.2
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 43.7575,
+        "rssMiB": 88.7
+      },
+      {
+        "n": 9,
+        "verdict": "pass",
+        "elapsedMs": 45.0427,
+        "rssMiB": 88.3
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 116.9303,
+        "rssMiB": 89.1
+      }
+    ],
+    "gcd": [
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.1706,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.1318,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 0.1287,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 0.1312,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 256,
+        "verdict": "pass",
+        "elapsedMs": 0.1241,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 4096,
+        "verdict": "pass",
+        "elapsedMs": 0.165,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 32768,
+        "verdict": "pass",
+        "elapsedMs": 0.1833,
+        "rssMiB": 75.3
+      }
+    ],
+    "modular": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.0831,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.0811,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.129,
+        "rssMiB": 74.3
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 0.0845,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 0.088,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 1024,
+        "verdict": "pass",
+        "elapsedMs": 0.2044,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 8192,
+        "verdict": "pass",
+        "elapsedMs": 2.513,
+        "rssMiB": 81.1
+      }
+    ],
+    "factor": [
+      {
+        "n": 15,
+        "verdict": "pass",
+        "elapsedMs": 0.3314,
+        "rssMiB": 76
+      },
+      {
+        "n": 77,
+        "verdict": "pass",
+        "elapsedMs": 0.3095,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 899,
+        "verdict": "pass",
+        "elapsedMs": 0.2981,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 10403,
+        "verdict": "pass",
+        "elapsedMs": 0.3269,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 1022117,
+        "verdict": "pass",
+        "elapsedMs": 0.3967,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 100160063,
+        "verdict": "pass",
+        "elapsedMs": 0.9225,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 1000036000099,
+        "verdict": "pass",
+        "elapsedMs": 5.1207,
+        "rssMiB": 77
+      }
+    ],
+    "primepi": [
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.1852,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.1627,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 0.2346,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 0.6781,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 100000,
+        "verdict": "pass",
+        "elapsedMs": 2.6277,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 4.6661,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 10000000,
+        "verdict": "pass",
+        "elapsedMs": 20.5552,
+        "rssMiB": 81
+      }
+    ],
+    "choose": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.1442,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.1511,
+        "rssMiB": 73.9
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.1419,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 52,
+        "verdict": "pass",
+        "elapsedMs": 0.1406,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.1278,
+        "rssMiB": 75
+      },
+      {
+        "n": 500,
+        "verdict": "pass",
+        "elapsedMs": 0.171,
+        "rssMiB": 76
+      },
+      {
+        "n": 2000,
+        "verdict": "pass",
+        "elapsedMs": 0.526,
+        "rssMiB": 78.6
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 8.3561,
+        "rssMiB": 88
+      }
+    ],
+    "partitions": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.174,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.1727,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.1945,
+        "rssMiB": 74
+      },
+      {
+        "n": 15,
+        "verdict": "pass",
+        "elapsedMs": 0.2784,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 0.2501,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 3.45,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 512,
+        "verdict": "pass",
+        "elapsedMs": 180.8926,
+        "rssMiB": 113
+      }
+    ],
+    "symmetric": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 1.1608,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 1.3603,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 2.0659,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 10.2754,
+        "rssMiB": 80.6
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 157.2619,
+        "rssMiB": 90.6
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 73.2012,
+        "rssMiB": 89.4
+      },
+      {
+        "n": 8,
+        "verdict": "refused",
+        "elapsedMs": 26.9921,
+        "detail": "RangeError: the group has more than 20000 elements",
+        "rssMiB": 90.1
+      }
+    ],
+    "ring": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.3731,
+        "rssMiB": 74.3
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 0.6105,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 0.4726,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 0.5415,
+        "rssMiB": 75
+      },
+      {
+        "n": 120,
+        "verdict": "pass",
+        "elapsedMs": 1.2878,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 6.5932,
+        "rssMiB": 76.5
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 22.5909,
+        "rssMiB": 87
+      }
+    ],
+    "galois": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 2.529,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 2.3011,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 2.0181,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 11,
+        "verdict": "pass",
+        "elapsedMs": 2.3895,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 101,
+        "verdict": "pass",
+        "elapsedMs": 1.9158,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 1009,
+        "verdict": "pass",
+        "elapsedMs": 3.4726,
+        "rssMiB": 76.6
+      },
+      {
+        "n": 10007,
+        "verdict": "pass",
+        "elapsedMs": 2.4137,
+        "rssMiB": 74.9
+      }
+    ],
+    "smith": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.3097,
+        "rssMiB": 74.3
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.4477,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.4002,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.4234,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.5649,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 2.5491,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 7.5198,
+        "rssMiB": 81.2
+      }
+    ],
+    "complex": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 1.1996,
+        "rssMiB": 76
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.8872,
+        "rssMiB": 75
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.5193,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.5492,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 100000,
+        "verdict": "pass",
+        "elapsedMs": 0.5336,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 1000000000,
+        "verdict": "pass",
+        "elapsedMs": 0.5397,
+        "rssMiB": 75.5
+      }
+    ],
+    "winding": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 1.185,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 1.5981,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 1.1558,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 1.4875,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 2.5908,
+        "rssMiB": 76
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 7.4997,
+        "rssMiB": 78.1
+      },
+      {
+        "n": 1024,
+        "verdict": "pass",
+        "elapsedMs": 49.3789,
+        "rssMiB": 89
+      }
+    ],
+    "residue": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 141.2038,
+        "rssMiB": 92.4
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 162.6829,
+        "rssMiB": 90
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 144.2408,
+        "rssMiB": 90.1
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 156.8618,
+        "rssMiB": 92.2
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 159.5395,
+        "rssMiB": 90.4
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 132.0072,
+        "rssMiB": 91.3
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 111.2784,
+        "rssMiB": 91.4
+      }
+    ],
+    "graph": [
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.2515,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.3818,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.4062,
+        "rssMiB": 75
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 0.4241,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 0.349,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.6094,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 20.724,
+        "rssMiB": 77.9
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 21.7047,
+        "rssMiB": 92.2
+      }
+    ],
+    "graphcount": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.2302,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 3.5191,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.304,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.3885,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 0.809,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 9.8999,
+        "rssMiB": 77.8
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 23.833,
+        "rssMiB": 88.7
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 387.079,
+        "rssMiB": 123.2
+      }
+    ],
+    "colour": [
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.5921,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.6839,
+        "rssMiB": 75
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 1.1488,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.8656,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 15,
+        "verdict": "pass",
+        "elapsedMs": 1.7363,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 1.604,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 1.1735,
+        "rssMiB": 76
+      },
+      {
+        "n": 101,
+        "verdict": "pass",
+        "elapsedMs": 8.0572,
+        "rssMiB": 79
+      }
+    ],
+    "matching": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.8688,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.511,
+        "rssMiB": 74.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.7829,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 1.2081,
+        "rssMiB": 75
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 4.0596,
+        "rssMiB": 78.9
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 24.2226,
+        "rssMiB": 91.6
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 102.4887,
+        "rssMiB": 125.5
+      }
+    ],
+    "lp": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 1.3001,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 1.2752,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 3.7626,
+        "rssMiB": 74
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 1.9818,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 2.8338,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 3.7126,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 9.6634,
+        "rssMiB": 78.2
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 57.9042,
+        "rssMiB": 84.5
+      }
+    ],
+    "ip": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 2.0644,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 3.0673,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 4.1705,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 4.8393,
+        "rssMiB": 76.8
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 13.4445,
+        "rssMiB": 81.5
+      },
+      {
+        "n": 24,
+        "verdict": "pass",
+        "elapsedMs": 30.4533,
+        "rssMiB": 90.7
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 38.6434,
+        "rssMiB": 90.8
+      }
+    ],
+    "assign": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 2.6223,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 2.0493,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 10.5202,
+        "rssMiB": 77.3
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 52.5007,
+        "rssMiB": 92.3
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 564.5021,
+        "rssMiB": 127.2
+      },
+      {
+        "n": 32,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 271.4
+      },
+      {
+        "n": 64,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 315.2
+      },
+      {
+        "n": 128,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 333.5
+      }
+    ],
+    "game": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 3.6,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 2.0174,
+        "rssMiB": 75
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 3.652,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 2.6924,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 3.3143,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 4.7902,
+        "rssMiB": 76.6
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 19.801,
+        "rssMiB": 79.3
+      }
+    ],
+    "point": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.1931,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1971,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.1513,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.1691,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 0.2976,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 1000000000,
+        "verdict": "pass",
+        "elapsedMs": 0.1746,
+        "rssMiB": 75.5
+      }
+    ],
+    "triangle": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.2696,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.3876,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.2872,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.2644,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.2781,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 0.2677,
+        "rssMiB": 76.8
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 0.2727,
+        "rssMiB": 75.3
+      }
+    ],
+    "topology": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.172,
+        "rssMiB": 75
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.2089,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.2981,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 18.8572,
+        "rssMiB": 77.3
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 941.2145,
+        "rssMiB": 88.6
+      },
+      {
+        "n": 6,
+        "verdict": "refused",
+        "elapsedMs": 0.1699,
+        "detail": "GeoError: counting by preorders is limited to n ≤ 5 here (6 points have 209527 topologies)",
+        "rssMiB": 75.6
+      }
+    ],
+    "logic": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.2896,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.2677,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.4261,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.3715,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 0.7198,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 2.3282,
+        "rssMiB": 78
+      },
+      {
+        "n": 19,
+        "verdict": "pass",
+        "elapsedMs": 10.4971,
+        "rssMiB": 88.2
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 21.1577,
+        "rssMiB": 97.1
+      },
+      {
+        "n": 24,
+        "verdict": "refused",
+        "elapsedMs": 0.4402,
+        "detail": "LogicError: a table over 24 atoms has 2^24 rows; use satisfiable() or valid() instead",
+        "rssMiB": 75.4
+      }
+    ],
+    "proof": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 1.8413,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 1.9114,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 2.1799,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 2.7474,
+        "rssMiB": 76.8
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 3.0459,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 9.7245,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 6.8594,
+        "rssMiB": 78.4
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 20.4913,
+        "rssMiB": 89.4
+      }
+    ],
+    "automaton": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.7002,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.8466,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.9998,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 1.1133,
+        "rssMiB": 75
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 7.0602,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 4.5605,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 2.3233,
+        "rssMiB": 76.7
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 5.4632,
+        "rssMiB": 78.5
+      }
+    ],
+    "machine": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.2477,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.1414,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.1409,
+        "rssMiB": 76
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.1488,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 0.2007,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 0.3486,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 512,
+        "verdict": "pass",
+        "elapsedMs": 1.5591,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 2048,
+        "verdict": "pass",
+        "elapsedMs": 21.8139,
+        "rssMiB": 75.1
+      }
+    ],
+    "orbit": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 1.1558,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.7931,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.7974,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 0.889,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 1.2805,
+        "rssMiB": 77.4
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 3.3625,
+        "rssMiB": 76.7
+      },
+      {
+        "n": 15,
+        "verdict": "pass",
+        "elapsedMs": 173.9644,
+        "rssMiB": 88.4
+      },
+      {
+        "n": 18,
+        "verdict": "refused",
+        "elapsedMs": 771.7043,
+        "detail": "ChaosError: the exact orbit needs more than 200000 binary digits by step 16; use enclosedOrbit for long orbits",
+        "rssMiB": 89
+      },
+      {
+        "n": 20,
+        "verdict": "refused",
+        "elapsedMs": 711.7863,
+        "detail": "ChaosError: the exact orbit needs more than 200000 binary digits by step 16; use enclosedOrbit for long orbits",
+        "rssMiB": 88.5
+      }
+    ],
+    "fractal": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.1561,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.3745,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.4054,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 10.8413,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 13.8247,
+        "rssMiB": 90.6
+      },
+      {
+        "n": 14,
+        "verdict": "pass",
+        "elapsedMs": 156.4707,
+        "rssMiB": 129.1
+      },
+      {
+        "n": 18,
+        "verdict": "pass",
+        "elapsedMs": 2500.5896,
+        "rssMiB": 378.4
+      }
+    ],
+    "bisection": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 4.236,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 4.7245,
+        "rssMiB": 77.2
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 4.1178,
+        "rssMiB": 77
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 6.6703,
+        "rssMiB": 76.9
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 4.2684,
+        "rssMiB": 77.4
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 4.1773,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 4.8977,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 24,
+        "verdict": "pass",
+        "elapsedMs": 7.6644,
+        "rssMiB": 79.5
+      }
+    ],
+    "sequence": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 8.2025,
+        "rssMiB": 79.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 10.0994,
+        "rssMiB": 79.5
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 8.3988,
+        "rssMiB": 80.3
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 18.4871,
+        "rssMiB": 80.5
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 8.6694,
+        "rssMiB": 80.2
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 8.8359,
+        "rssMiB": 80.3
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 10.7088,
+        "rssMiB": 78.8
+      },
+      {
+        "n": 16,
+        "verdict": "refused",
+        "elapsedMs": 10.3515,
+        "detail": "AnalyticError: no index was found where the terms are within ε of the limit",
+        "rssMiB": 80.5
+      }
+    ],
+    "quad": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 4.6748,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 5.0598,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 5.7981,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 10.2033,
+        "rssMiB": 76.9
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 8.7664,
+        "rssMiB": 77.8
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 19.654,
+        "rssMiB": 87.5
+      },
+      {
+        "n": 512,
+        "verdict": "pass",
+        "elapsedMs": 37.5354,
+        "rssMiB": 90.1
+      },
+      {
+        "n": 2048,
+        "verdict": "pass",
+        "elapsedMs": 119.5875,
+        "rssMiB": 90.9
+      }
+    ],
+    "ode": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 50.9952,
+        "rssMiB": 90.3
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 34.0076,
+        "rssMiB": 89.8
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 36.2401,
+        "rssMiB": 89.6
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 61.4292,
+        "rssMiB": 89.9
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 66.4495,
+        "rssMiB": 90.3
+      },
+      {
+        "n": 300,
+        "verdict": "pass",
+        "elapsedMs": 116.6691,
+        "rssMiB": 89.3
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 292.2337,
+        "rssMiB": 90.4
+      }
+    ],
+    "interpolation": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.8686,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.7954,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.9517,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 1.2816,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 2.2342,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 5.3547,
+        "rssMiB": 77.9
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 17.0568,
+        "rssMiB": 89.7
+      }
+    ],
+    "curve": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 2.8704,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 2.8904,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 2.8057,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 2.8543,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 2.9281,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 3.1629,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 3.101,
+        "rssMiB": 76.2
+      }
+    ],
+    "surface": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 4.6607,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 14.6677,
+        "rssMiB": 76
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 7.0814,
+        "rssMiB": 77.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 5.0383,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 4.9699,
+        "rssMiB": 76.7
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 4.7341,
+        "rssMiB": 76.7
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 5.0887,
+        "rssMiB": 76.7
+      }
+    ],
+    "heat": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 458.2675,
+        "rssMiB": 90.1
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 491.061,
+        "rssMiB": 92.1
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 631.938,
+        "rssMiB": 90.8
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 828.4045,
+        "rssMiB": 93
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 1509.6464,
+        "rssMiB": 127.2
+      },
+      {
+        "n": 32,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 135.3
+      },
+      {
+        "n": 64,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 136
+      }
+    ],
+    "wave": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 3.5462,
+        "rssMiB": 76.5
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 3.1927,
+        "rssMiB": 76.9
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 3.4006,
+        "rssMiB": 77
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 3.3096,
+        "rssMiB": 76.5
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 5.4524,
+        "rssMiB": 77.1
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 3.299,
+        "rssMiB": 76.7
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 3.9375,
+        "rssMiB": 77.3
+      }
+    ],
+    "fourier": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 32.7895,
+        "rssMiB": 89.7
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 109.2314,
+        "rssMiB": 90.9
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 215.1969,
+        "rssMiB": 91
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 764.1409,
+        "rssMiB": 92.7
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 2617.0143,
+        "rssMiB": 131.8
+      },
+      {
+        "n": 32,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 133.5
+      },
+      {
+        "n": 64,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 134.2
+      }
+    ],
+    "dft": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.887,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.8152,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 1.0669,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 2.0779,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 3.293,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 17.1043,
+        "rssMiB": 79.6
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 29.3516,
+        "rssMiB": 83.2
+      },
+      {
+        "n": 256,
+        "verdict": "pass",
+        "elapsedMs": 134.2782,
+        "rssMiB": 91.3
+      }
+    ],
+    "compound": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.4326,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 1.1373,
+        "rssMiB": 76
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.5651,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 0.4189,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.468,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 500,
+        "verdict": "pass",
+        "elapsedMs": 0.9054,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 2000,
+        "verdict": "pass",
+        "elapsedMs": 5.5851,
+        "rssMiB": 78.5
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 207.2477,
+        "rssMiB": 89.3
+      }
+    ],
+    "annuity": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.461,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 0.5214,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 60,
+        "verdict": "pass",
+        "elapsedMs": 0.5378,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 360,
+        "verdict": "pass",
+        "elapsedMs": 1.0805,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 4.2288,
+        "rssMiB": 77.9
+      },
+      {
+        "n": 5000,
+        "verdict": "pass",
+        "elapsedMs": 117.2443,
+        "rssMiB": 89.3
+      },
+      {
+        "n": 20000,
+        "verdict": "pass",
+        "elapsedMs": 2552.6014,
+        "rssMiB": 89.5
+      }
+    ],
+    "tree": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.6746,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.8789,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.6562,
+        "rssMiB": 76.8
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 1.5116,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 3.3029,
+        "rssMiB": 78.6
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 11.2591,
+        "rssMiB": 83.3
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 56.4032,
+        "rssMiB": 90.2
+      },
+      {
+        "n": 250,
+        "verdict": "pass",
+        "elapsedMs": 702.7361,
+        "rssMiB": 90.7
+      },
+      {
+        "n": 2001,
+        "verdict": "refused",
+        "elapsedMs": 0.3304,
+        "detail": "FinanceError: an exact tree is limited to 2000 steps (its fractions grow with every step); use float: true for a quick preview",
+        "rssMiB": 75.5
+      }
+    ],
+    "gradient": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.9757,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.942,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.8604,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 1.0698,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 1.5499,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 2.8989,
+        "rssMiB": 77
+      },
+      {
+        "n": 300,
+        "verdict": "pass",
+        "elapsedMs": 7.0253,
+        "rssMiB": 81.6
+      }
+    ],
+    "tuples": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.6496,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.6539,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.9531,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.7555,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 0.7515,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 9,
+        "verdict": "pass",
+        "elapsedMs": 0.7878,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 1.6785,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 2.0777,
+        "rssMiB": 76.7
+      }
+    ],
+    "trig": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 2.2847,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 2.4613,
+        "rssMiB": 76.7
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 2.2988,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 2.2626,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 4.4829,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 6.7909,
+        "rssMiB": 75.2
+      }
+    ],
+    "alginterp": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.5071,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.6698,
+        "rssMiB": 74.3
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.4735,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 0.5734,
+        "rssMiB": 75
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.5395,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 2.4236,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 7.1435,
+        "rssMiB": 77.7
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 10.1751,
+        "rssMiB": 83.9
+      }
+    ],
+    "legendrepoly": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.1002,
+        "rssMiB": 75
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.0726,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.7002,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.702,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.7452,
+        "rssMiB": 76
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 2.4615,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 8.7668,
+        "rssMiB": 86.5
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 65.4362,
+        "rssMiB": 88.3
+      }
+    ],
+    "classify": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.647,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.5025,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.8211,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.7167,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.5165,
+        "rssMiB": 76.5
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 0.6646,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 2.7385,
+        "rssMiB": 75.2
+      }
+    ],
+    "transport": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 3.1003,
+        "rssMiB": 73.6
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 2.1501,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 1.4093,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 1.9011,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 2.3105,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 1.3626,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 2.5186,
+        "rssMiB": 76.1
+      }
+    ],
+    "fixcount": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.2367,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.1852,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.2232,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.1886,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.2202,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.4801,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 1.2162,
+        "rssMiB": 77.4
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 35.5189,
+        "rssMiB": 88.3
+      }
+    ],
+    "shark": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1131,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.0889,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.1475,
+        "rssMiB": 74.2
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.0989,
+        "rssMiB": 74.3
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.1672,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 0.111,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 0.0936,
+        "rssMiB": 76.1
+      }
+    ],
+    "cyclic": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.7385,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.827,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 6,
+        "verdict": "pass",
+        "elapsedMs": 0.9367,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 0.9542,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 24,
+        "verdict": "pass",
+        "elapsedMs": 1.5204,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 7.1875,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 115.7724,
+        "rssMiB": 80.6
+      },
+      {
+        "n": 10000,
+        "verdict": "rss-budget",
+        "detail": "calculation",
+        "rssMiB": 393.3
+      }
+    ],
+    "order": [
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.2815,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.4129,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 0.3001,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 11,
+        "verdict": "pass",
+        "elapsedMs": 0.3522,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 23,
+        "verdict": "pass",
+        "elapsedMs": 0.3378,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 101,
+        "verdict": "pass",
+        "elapsedMs": 0.3839,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 1009,
+        "verdict": "pass",
+        "elapsedMs": 0.5116,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 10007,
+        "verdict": "pass",
+        "elapsedMs": 0.4752,
+        "rssMiB": 74.3
+      }
+    ],
+    "primitive": [
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.2437,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.2467,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 0.3729,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 11,
+        "verdict": "pass",
+        "elapsedMs": 0.3348,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 23,
+        "verdict": "pass",
+        "elapsedMs": 0.4057,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 101,
+        "verdict": "pass",
+        "elapsedMs": 0.3024,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 1009,
+        "verdict": "pass",
+        "elapsedMs": 0.2826,
+        "rssMiB": 73.9
+      },
+      {
+        "n": 10007,
+        "verdict": "pass",
+        "elapsedMs": 0.2865,
+        "rssMiB": 75.6
+      }
+    ],
+    "finitegroup": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.2463,
+        "rssMiB": 75
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.3019,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.7354,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 3.0648,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 11,
+        "verdict": "pass",
+        "elapsedMs": 1.6303,
+        "rssMiB": 76.9
+      },
+      {
+        "n": 19,
+        "verdict": "pass",
+        "elapsedMs": 9.4644,
+        "rssMiB": 80.9
+      },
+      {
+        "n": 31,
+        "verdict": "pass",
+        "elapsedMs": 17.9625,
+        "rssMiB": 88.5
+      }
+    ],
+    "rref": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.9373,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.7996,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 1.0548,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 2.4548,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 3.0693,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 8.8241,
+        "rssMiB": 78.7
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 19.671,
+        "rssMiB": 89.3
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 119.2354,
+        "rssMiB": 92.8
+      }
+    ],
+    "spline": [
+      {
+        "n": 2,
+        "verdict": "refused",
+        "elapsedMs": 0.4335,
+        "detail": "AnalyticError: a spline needs at least three points",
+        "rssMiB": 75.6
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 1.1024,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.8923,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 2.1089,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 5.6583,
+        "rssMiB": 78.3
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 69.5258,
+        "rssMiB": 92.4
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 226.1955,
+        "rssMiB": 122.1
+      },
+      {
+        "n": 200,
+        "verdict": "pass",
+        "elapsedMs": 1587.8133,
+        "rssMiB": 186.4
+      }
+    ],
+    "simple": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.2914,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.3646,
+        "rssMiB": 74.3
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.4455,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.5652,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 0.2795,
+        "rssMiB": 75
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.3449,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 0.2892,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 100000,
+        "verdict": "pass",
+        "elapsedMs": 0.3783,
+        "rssMiB": 74.2
+      }
+    ],
+    "actuary": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 1.4851,
+        "rssMiB": 74.9
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 0.8326,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 40,
+        "verdict": "pass",
+        "elapsedMs": 1.846,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 65,
+        "verdict": "pass",
+        "elapsedMs": 0.828,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 90,
+        "verdict": "pass",
+        "elapsedMs": 0.5815,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 98,
+        "verdict": "pass",
+        "elapsedMs": 0.5227,
+        "rssMiB": 76
+      },
+      {
+        "n": 99,
+        "verdict": "pass",
+        "elapsedMs": 0.6474,
+        "rssMiB": 75.4
+      }
+    ],
+    "loan": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.9626,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 1.5802,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 60,
+        "verdict": "pass",
+        "elapsedMs": 3.6405,
+        "rssMiB": 76.7
+      },
+      {
+        "n": 360,
+        "verdict": "pass",
+        "elapsedMs": 10.6612,
+        "rssMiB": 81.7
+      },
+      {
+        "n": 600,
+        "verdict": "pass",
+        "elapsedMs": 48.6886,
+        "rssMiB": 88.1
+      },
+      {
+        "n": 1200,
+        "verdict": "refused",
+        "elapsedMs": 13.0933,
+        "detail": "FinanceError: in period 1 the payment 0.50 does not cover the interest 0.50",
+        "rssMiB": 81.6
+      },
+      {
+        "n": 2400,
+        "verdict": "refused",
+        "elapsedMs": 87.1047,
+        "detail": "FinanceError: in period 1 the payment 0.50 does not cover the interest 0.50",
+        "rssMiB": 89
+      }
+    ],
+    "recursion": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.1252,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1483,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.249,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 28.8647,
+        "rssMiB": 88
+      },
+      {
+        "n": 12,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 89.4
+      },
+      {
+        "n": 20,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 88.4
+      },
+      {
+        "n": 50,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 88.1
+      },
+      {
+        "n": 100,
+        "verdict": "time-budget",
+        "detail": "calculation",
+        "rssMiB": 88.9
+      }
+    ],
+    "minDFA": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.7929,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.6542,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 0.5091,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 0.9168,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 1.5501,
+        "rssMiB": 76.1
+      },
+      {
+        "n": 32,
+        "verdict": "pass",
+        "elapsedMs": 6.9497,
+        "rssMiB": 76.8
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 4.9891,
+        "rssMiB": 82.1
+      }
+    ],
+    "metric": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 3.827,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.3841,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.2865,
+        "rssMiB": 73.9
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.319,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 0.2857,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 0.2835,
+        "rssMiB": 75.1
+      }
+    ],
+    "bimatrix": [
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 1.1676,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 1.7398,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 4.561,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 6.4643,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 4.2708,
+        "rssMiB": 77.6
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 39.6471,
+        "rssMiB": 90.2
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 109.781,
+        "rssMiB": 92.4
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 777.1178,
+        "rssMiB": 126.8
+      }
+    ],
+    "linearfit": [
+      {
+        "n": 4,
+        "verdict": "pass",
+        "elapsedMs": 1.0148,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.9405,
+        "rssMiB": 74.6
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 5.1788,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 20.9108,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 200,
+        "verdict": "pass",
+        "elapsedMs": 10.0679,
+        "rssMiB": 80.1
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 33.3881,
+        "rssMiB": 89.1
+      },
+      {
+        "n": 5000,
+        "verdict": "pass",
+        "elapsedMs": 106.2377,
+        "rssMiB": 124.9
+      }
+    ],
+    "complexparse": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 1.0202,
+        "rssMiB": 74.5
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 1.8127,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.6151,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.6245,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.8378,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 1.3601,
+        "rssMiB": 75.6
+      }
+    ],
+    "together": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 3.0667,
+        "rssMiB": 76.4
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 3.7921,
+        "rssMiB": 77.5
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 3.2628,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 3.5317,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 6.8768,
+        "rssMiB": 76.9
+      },
+      {
+        "n": 50,
+        "verdict": "pass",
+        "elapsedMs": 3.9582,
+        "rssMiB": 75
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 9.9212,
+        "rssMiB": 75.6
+      }
+    ],
+    "fo": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 4.2686,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 4.6418,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 3.4084,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 2.767,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 7.0558,
+        "rssMiB": 76.2
+      },
+      {
+        "n": 12,
+        "verdict": "pass",
+        "elapsedMs": 10.0875,
+        "rssMiB": 77.2
+      },
+      {
+        "n": 20,
+        "verdict": "pass",
+        "elapsedMs": 7.9783,
+        "rssMiB": 77.7
+      }
+    ],
+    "pda": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.1428,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1963,
+        "rssMiB": 75.5
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.2254,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.2288,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.252,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 25,
+        "verdict": "pass",
+        "elapsedMs": 0.3651,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 2.3439,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 500,
+        "verdict": "pass",
+        "elapsedMs": 8.8093,
+        "rssMiB": 76.7
+      }
+    ],
+    "compose": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.0918,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1079,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 0.1137,
+        "rssMiB": 76.3
+      },
+      {
+        "n": 21,
+        "verdict": "pass",
+        "elapsedMs": 0.9185,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.2546,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 500,
+        "verdict": "pass",
+        "elapsedMs": 5.1604,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 1.3309,
+        "rssMiB": 75.4
+      }
+    ],
+    "mu": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.0678,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.0584,
+        "rssMiB": 74.1
+      },
+      {
+        "n": 9,
+        "verdict": "pass",
+        "elapsedMs": 0.0577,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 0.0618,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 0.0655,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 0.0781,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 0.4877,
+        "rssMiB": 74.2
+      }
+    ],
+    "simdim": [
+      {
+        "n": 8,
+        "verdict": "pass",
+        "elapsedMs": 3.6352,
+        "rssMiB": 75.7
+      },
+      {
+        "n": 16,
+        "verdict": "pass",
+        "elapsedMs": 6.6481,
+        "rssMiB": 76.7
+      },
+      {
+        "n": 24,
+        "verdict": "pass",
+        "elapsedMs": 3.4662,
+        "rssMiB": 75.9
+      },
+      {
+        "n": 40,
+        "verdict": "pass",
+        "elapsedMs": 4.6985,
+        "rssMiB": 77.1
+      },
+      {
+        "n": 64,
+        "verdict": "pass",
+        "elapsedMs": 4.7357,
+        "rssMiB": 77.9
+      },
+      {
+        "n": 128,
+        "verdict": "pass",
+        "elapsedMs": 14.2987,
+        "rssMiB": 78.2
+      },
+      {
+        "n": 256,
+        "verdict": "pass",
+        "elapsedMs": 12.5313,
+        "rssMiB": 79.5
+      }
+    ],
+    "parallelogram": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 23.1823,
+        "rssMiB": 79.8
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 13.2872,
+        "rssMiB": 80
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 23.2299,
+        "rssMiB": 80.3
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 16.8079,
+        "rssMiB": 80.3
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 12.3841,
+        "rssMiB": 81.3
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 15.3593,
+        "rssMiB": 79.4
+      }
+    ],
+    "ninepoint": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 117.9858,
+        "rssMiB": 91.2
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 200.6597,
+        "rssMiB": 91
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 101.2512,
+        "rssMiB": 92.3
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 109.4574,
+        "rssMiB": 90.8
+      },
+      {
+        "n": 100,
+        "verdict": "pass",
+        "elapsedMs": 91.3214,
+        "rssMiB": 91.6
+      },
+      {
+        "n": 10000,
+        "verdict": "pass",
+        "elapsedMs": 113.8062,
+        "rssMiB": 91.3
+      }
+    ],
+    "solids": [
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 1.2272,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 3.728,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 3.4217,
+        "rssMiB": 76.6
+      },
+      {
+        "n": 5,
+        "verdict": "pass",
+        "elapsedMs": 443.9693,
+        "rssMiB": 94.9
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 436.8325,
+        "rssMiB": 95.5
+      },
+      {
+        "n": 9,
+        "verdict": "pass",
+        "elapsedMs": 938.7364,
+        "rssMiB": 99.7
+      }
+    ],
+    "coins": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.2032,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.1856,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 3,
+        "verdict": "pass",
+        "elapsedMs": 0.1842,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 10,
+        "verdict": "pass",
+        "elapsedMs": 0.1856,
+        "rssMiB": 74.3
+      },
+      {
+        "n": 40,
+        "verdict": "pass",
+        "elapsedMs": 0.2367,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 1000,
+        "verdict": "pass",
+        "elapsedMs": 0.3247,
+        "rssMiB": 74.7
+      },
+      {
+        "n": 1000000,
+        "verdict": "pass",
+        "elapsedMs": 0.2257,
+        "rssMiB": 74
+      }
+    ],
+    "clock": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.4438,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.4527,
+        "rssMiB": 75.2
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 0.516,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 90,
+        "verdict": "pass",
+        "elapsedMs": 0.4117,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 1440,
+        "verdict": "pass",
+        "elapsedMs": 0.4352,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 10080,
+        "verdict": "pass",
+        "elapsedMs": 0.4602,
+        "rssMiB": 76
+      },
+      {
+        "n": 525600,
+        "verdict": "pass",
+        "elapsedMs": 0.5798,
+        "rssMiB": 75.3
+      }
+    ],
+    "calendar": [
+      {
+        "n": 0,
+        "verdict": "pass",
+        "elapsedMs": 0.2607,
+        "rssMiB": 75.1
+      },
+      {
+        "n": 1,
+        "verdict": "pass",
+        "elapsedMs": 0.2235,
+        "rssMiB": 75.4
+      },
+      {
+        "n": 2,
+        "verdict": "pass",
+        "elapsedMs": 0.2893,
+        "rssMiB": 74.8
+      },
+      {
+        "n": 7,
+        "verdict": "pass",
+        "elapsedMs": 0.2316,
+        "rssMiB": 75
+      },
+      {
+        "n": 30,
+        "verdict": "pass",
+        "elapsedMs": 0.271,
+        "rssMiB": 75.8
+      },
+      {
+        "n": 365,
+        "verdict": "pass",
+        "elapsedMs": 0.2911,
+        "rssMiB": 75.6
+      },
+      {
+        "n": 1461,
+        "verdict": "pass",
+        "elapsedMs": 0.2216,
+        "rssMiB": 75.3
+      },
+      {
+        "n": 36524,
+        "verdict": "pass",
+        "elapsedMs": 0.238,
+        "rssMiB": 74.4
+      },
+      {
+        "n": 146097,
+        "verdict": "pass",
+        "elapsedMs": 0.2268,
+        "rssMiB": 75.7
+      }
+    ]
+  }
+}

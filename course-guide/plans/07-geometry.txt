@@ -1,0 +1,17 @@
+Exact coordinates help with lengths, intersections and constructions. A numerical check on a particular triangle serves a different purpose from a deduction from congruence or parallelism.
+Allow constraints such as perpendicular or tangent to be attached to the drawing. Distinguish measured values from givens and open a proof panel that lists the assumptions used.
+Coordinates and congruence :: Find midpoints, check lengths and identify rigid motions. :: 1 2 3 16 05.14 05.18 a b
+Similarity and trigonometry :: Use proportional sides, right-triangle ratios and non-right triangle laws. :: 5 6 7 8 9 17 04.13 c
+Polygons and circles :: Relate angles, arcs, chords and tangent segments. :: 4 10 11 12 13 14 d e
+Measurement and constructions :: Build perpendiculars, locate centres and compute areas and volumes. :: 15 18 19 05.16 05.17 04.16 f g
+Proof and applications :: Supply missing hypotheses, select congruence criteria and justify constructions. :: 20 28.01 28.02 28.09 28.10 h i j
+Congruence criteria :: Do two angles and the included side determine a triangle up to congruence? :: Yes, for a nondegenerate triangle. Place the side, draw rays making the prescribed angles and use their intersection. Reflection gives a congruent copy.
+Parallel slopes :: A line has slope −2/3. What slope does a perpendicular nonvertical line have? :: The product of the two slopes is −1, so take the negative reciprocal. :: =-1/(-2/3) :: 3/2
+Ambiguous triangles :: Can two sides and a nonincluded angle determine two different triangles? :: Yes. With A = 30°, a = 7 and b = 10, the altitude b sin A = 5 is below a, while a is below b. The opposite vertex can lie at either intersection with the ray.
+Intersecting chords :: Chord segments of lengths 3 and 8 meet segments of lengths 4 and x. Find x. :: The products of segments on each chord agree. :: =3*8/4 :: 6
+Exterior angles :: A convex polygon has five equal exterior turning angles. What is one turn? :: A complete boundary traversal turns through 360°. :: =360/5 :: 72
+A frustum by subtraction :: A pyramid has volume 81. A similar cap has half its linear scale. What volume remains? :: The cap occupies one eighth of the original volume. :: =81*(1-1/8) :: 567/8
+Constructing an angle bisector :: How do two equal circles help bisect an angle with a compass? :: Mark equally distant points on its rays, draw equal-radius arcs meeting inside the angle, and join their meeting point to the vertex. Congruent triangles certify the angles.
+The converse trap :: Does equal area imply congruence for rectangles? :: No. The 1×12 and 3×4 rectangles have equal area and different side lengths. A counterexample disproves the converse.
+Necessary hypotheses :: Why must a triangle inequality be strict in a construction from three side lengths? :: For lengths 2, 3 and 5 the endpoints meet on one line. Equality gives zero area.
+Coordinate proof :: Explain why the diagonals of a parallelogram bisect one another using positions 0, u, v and u+v. :: Both diagonal midpoints have position (u+v)/2. This vector identity applies to all such parallelograms.

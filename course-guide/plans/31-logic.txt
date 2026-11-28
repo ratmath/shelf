@@ -1,0 +1,20 @@
+The logic package makes finite truth tables, countermodels and many proof steps inspectable. Translating ordinary language, choosing a calculus and checking side conditions still require judgment.
+Offer a formula editor with scopes highlighted, a truth-table view with counterexample rows and a proof tree that displays discharged assumptions and fresh-variable conditions.
+Propositions and translation :: Translate connectives, distinguish implication from converse, and construct truth tables. :: a 1 2 20 16.01 16.02 b 4
+Boolean normal forms :: Normalize formulas, count satisfying assignments and relate truth functions to circuits. :: 3 5 8 32.16 32.19 c d 32.17
+Proof systems :: Derive consequences, diagnose invalid inferences and compare classical and constructive reasoning. :: 6 7 9 18 19 e f 16.09
+Quantification and models :: Interpret formulas in a structure and track bound variables during transformations. :: 10 11 12 13 14 15 g h
+Modal and metatheoretic reasoning :: Analyze accessibility frames, countermodels, consistency and decidability. :: 16 17 32.15 k l m i j
+Converse error :: Does wet pavement imply rain if rain implies wet pavement? :: A sprinkler makes the pavement wet without rain. This valuation satisfies the implication and falsifies its converse. :: logic.entails("p -> q, q","p").status :: invalid
+Empty conjunction :: What truth value should a conjunction of no premises have? :: True is the identity for conjunction. Adding the empty list of premises must leave a conjunction unchanged.
+Equisatisfiability :: Can adding fresh variables preserve satisfiability while changing the number of models? :: Yes. The tautology p∨¬p has two assignments on p. Conjoining q∨¬q allows four assignments on p,q. :: [logic.countModels("p | ~p"),logic.countModels("(p | ~p) & (q | ~q)")] :: [2, 4]
+Resolution invariant :: Why does resolving A∨p and B∨¬p entail A∨B? :: If both A and B were false, the two premises would force p and its negation simultaneously. :: ~ logic.entails("a | p, b | ~p","a | b").status :: valid
+Scope of a hypothesis :: From a temporary assumption P one derives Q. What survives after discharging P? :: Implication introduction yields P→Q in the remaining context. The derivation does not give unconditional Q. :: ~ logic.entails("p -> q","q").status :: invalid
+Vacuous truth :: Is every element of the empty set even? :: Yes. A counterexample needs an element of the empty set, so none exists.
+Capture-free substitution :: Substitute y for free x in ∀y R(x,y). :: First rename bound y to a fresh z. The result ∀z R(y,z) leaves the substituted y free.
+Existence versus uniqueness :: Give a first-order formula for exactly one object satisfying P. :: Use ∃x (P(x) ∧ ∀y (P(y) → y=x)). Existence and the uniqueness condition are both necessary.
+Reflexive frames :: Why does □P imply P in every reflexive frame? :: The current world is one of its own accessible worlds, so truth at every accessible world includes truth here.
+Soundness versus completeness :: What direction does each property connect derivability and semantic consequence? :: Soundness sends a derivation to validity in all models. Completeness sends validity in all models to existence of a derivation.
+Modal duality :: In Kripke semantics, why does ¬□¬P have the same truth value as ◇P? :: Negating “every successor falsifies P” gives “some successor satisfies P.” At a dead end the box is vacuously true and both dual diamond expressions are false.
+Semantic compactness :: If an infinite set of classical propositional formulas has no model, must some finite subset already lack a model? :: Yes, by compactness. Its contrapositive says that satisfiability of every finite subset implies satisfiability of the full set.
+Inconsistent assumptions :: Why is every formula a semantic consequence of {P,¬P} in classical logic? :: Entailment quantifies over valuations satisfying all premises. There are none, so none can falsify the proposed conclusion while satisfying the premises. :: logic.entails("p, ~p","q").status :: valid

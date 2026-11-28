@@ -1,0 +1,17 @@
+Exact ratios, fraction division and signed coordinates fit Core well. Students must choose a common unit and decide whether a comparison asks for a difference or a quotient.
+Use a double number line linked to a ratio table. Keep units on both axes and let a learner switch between one unit, one hundred units and the actual whole.
+Ratios and rates :: Simplify ratios, find equivalent pairs and scale a recipe. :: 1 2 04.01 a 3 4 b 02.08
+Fraction operations :: Interpret division, factor whole numbers and distribute multiplication. :: 5 6 7 8 02.10 02.18 c d
+Signed numbers and expressions :: Order integers, locate points and evaluate expressions. :: 9 10 11 12 e 13 14 15
+Shapes and measuring :: Use length, area and volume formulas with consistent units. :: 16 17 02.19 02.20 02.11 f g h
+Data and comparisons :: Choose a centre, describe spread and compare groups or inequalities. :: 18 19 20 01.20 04.20 i j 04.17
+Scaling recipes :: A recipe uses 2 cups of lentils for 3 cups of water. How much water goes with 5 cups of lentils? :: Keep the water-to-lentil ratio at 3/2. :: =5*3/2 :: 15/2
+Percent as a unit rate :: Express 7 of 20 tiles as a percentage. :: Find the number per hundred by scaling both counts by five. :: =7/20*100 :: 35
+Factoring a sum :: Write 18 + 30 as a product with its greatest common factor. :: Both terms are divisible by six and 3 and 5 have no common factor above one. The product is 6(3+5). :: ~ numtheory.gcd(18,30) :: 6
+Estimation with quotients :: Is 19.8 divided by 0.5 close to ten or forty? :: Two halves fit in one, so the quotient is almost twice twenty. :: =19.8/0.5 :: 198/5
+Opposites on a number line :: What is the distance between −7 and −2? :: Count five intervals between the points. :: =-2-(-7) :: 5
+Nets of solids :: Which faces must appear in a net for a 2×3×4 box? :: A pair of 2×3 faces, a pair of 2×4 faces and a pair of 3×4 faces. Fold a sketch to check that the chosen arrangement closes.
+Surface area :: Find the area of material in a closed 2×3×4 box. :: Count both faces in each congruent pair. :: =2*(2*3+2*4+3*4) :: 52
+Area by dissection :: A 6×4 rectangle has a 2×1 corner cut out. Find its remaining area. :: Subtract the missing rectangle from the enclosing rectangle. :: =6*4-2*1 :: 22
+Statistical questions :: Which question anticipates variability: my age today, or the ages of children on my street? :: The second asks about a group whose ages can differ. Identify the population and what one observation measures.
+Mean absolute deviation :: Find the mean absolute deviation of 2, 4 and 6 from their mean. :: Their mean is 4. Average the distances 2, 0 and 2. :: =(2+0+2)/3 :: 4/3

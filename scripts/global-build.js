@@ -4,5 +4,6 @@ export const GLOBAL_BUILD = {
   entrypoints: [new URL("./global-entry.js", import.meta.url).pathname],
   target: "browser",
   format: "iife",
-  minify: { whitespace: true, syntax: true, identifiers: true, keepNames: true },
+  // Core uses constructor names for mixed Integer/Rational arithmetic.
+  minify: { whitespace: true, syntax: true, identifiers: false },
 };

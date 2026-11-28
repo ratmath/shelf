@@ -1,0 +1,18 @@
+Separated solutions and transform pairs are approachable once the domain, boundary conditions and sign convention are specified. Choosing a model and proving uniqueness need reasoning outside a displayed formula.
+Put the domain and boundary conditions into a diagram. Show the separated basis, coefficient normalization and residual, and overlay a boundary or initial trace against the requested data.
+Classification and transport :: Classify principal parts, trace characteristics and identify admissible initial data. :: 1 2 15.01 k 13.03 a b c
+Diffusion :: Solve initial-boundary problems, compare modes and impose conservation. :: 3 4 5 6 16 17 30.16 d
+Waves :: Apply d’Alembert, model velocity data and interpret travel times and reflection. :: 7 8 9 10 30.17 15.08 e f
+Elliptic problems :: Solve boundary-value problems and use uniqueness and the maximum principle. :: 11 12 13 18 30.18 13.18 g h
+Spectral methods :: Choose eigenfunctions, analyze expansions and verify the separated field. :: 14 15 19 20 30.15 30.05 i j
+Order and linearity :: Classify uₜ+u uₓ=0 by order and linearity. :: It is first order and quasilinear. The coefficient of uₓ depends on u.
+Characteristic crossing :: For inviscid Burgers with u(x,0)=−x, when do classical characteristics first meet? :: A characteristic from ξ is x=ξ−tξ. At t=1 every such line passes through x=0 and the smooth solution breaks down.
+Initial and boundary data :: For uₜ+2uₓ=0 on x>0, which boundary supplies inflow? :: Characteristics move right, so x=0 supplies values to the domain for positive time.
+Diffusion time scale :: If the rod length doubles and diffusivity stays fixed, how does its first-mode decay time change? :: The time scale is proportional to L²/κ, so it quadruples. :: =2^2 :: 4
+Domain of dependence :: For a wave with speed 3, what initial interval influences (x,t)=(5,2)? :: The characteristic endpoints are 5−6 and 5+6. Velocity data across [−1,11] enter d’Alembert’s integral. :: [R`5-3*2`,R`5+3*2`] :: [-1, 11]
+Fixed-end reflection :: Why use an odd extension at x=0 for a wave with zero displacement there? :: Reflected contributions cancel at the endpoint. An even extension instead enforces a zero normal derivative for smooth data.
+Maximum principle :: Can a nonconstant harmonic temperature on a bounded connected domain attain its maximum strictly inside? :: No. The strong maximum principle rules this out. Continuity on the closure allows the boundary to carry the maximum.
+Neumann uniqueness :: Why can a pure Neumann Poisson solution be unique only up to a constant on a connected domain? :: Adding a constant leaves the Laplacian and normal derivative unchanged. A mean-value condition can select one solution if compatibility holds.
+Eigenfunction orthogonality :: Which inner product is appropriate for a Sturm–Liouville problem with weight w? :: Integrate f(x)g(x)w(x) over the domain for real functions, conjugating one factor for complex functions.
+Heat stability :: The explicit centered heat scheme on a uniform one-dimensional grid has r=κΔt/Δx². Does r=3/4 meet the usual stability bound? :: No. The standard bound is r≤1/2. The Nyquist amplification factor 1−4r is −2, of magnitude 2. :: ~ =1-4*3/4 :: -2
+Boundary compatibility :: On a finite rod with u(0,t)=0 and continuous data up to t=0, can u(x,0)=1 for all x including the left endpoint? :: The corner requires both 0 and 1. A solution taking those data continuously on the closed space-time domain cannot exist.

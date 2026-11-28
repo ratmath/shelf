@@ -1,0 +1,17 @@
+Exact counts and graph algorithms are convenient. Turning language into quantifiers or identifying a bijection is the difficult step, and a finite check cannot establish an inductive claim.
+Switch among set, graph and formula views while preserving the student's labels. Let a proof request record the base case, induction hypothesis and step separately.
+Logic and proof :: Translate claims, negate quantifiers, construct counterexamples and justify induction. :: 1 2 9 20 31.02 a b c
+Counting :: Choose ordered or unordered objects, handle repetition and exclude prohibited choices. :: 3 4 5 6 7 26.05 26.11 d
+Recurrences and arithmetic :: Solve recurrences, use Euclid and compute in modular rings. :: 8 10 11 12 13 19.02 e f
+Graphs and trees :: Recognize trails, optimize paths and count spanning trees. :: 14 15 16 17 25.01 25.02 g h
+Relations and representations :: Work with equivalence, order, number systems and algorithmic growth. :: 18 19 25.20 32.18 20.05 26.16 i j
+Negating a claim :: Negate “every student submitted at least one exercise.” :: Some student submitted no exercises. Swap the universal and existential quantifiers and negate the predicate.
+Vacuous truth :: Is “every element of the empty set is even” true? :: Yes. A counterexample would have to be an element of the empty set.
+The induction step :: To prove 1+3+⋯+(2n−1)=n², what identity closes the step? :: Starting from k², the next odd term is 2k+1. Their sum is (k+1)². The base case n=1 must also hold. :: ~ symbolic.equal("k^2+2*k+1","(k+1)^2") :: equal (normal form)
+Complement counting :: How many length-five binary strings contain at least one 1? :: Remove the all-zero word from all 32 strings. :: =2^5-1 :: 31
+Invariant parity :: A move changes a counter by ±2. Can a path from 3 reach 8? :: Each move preserves parity. The start is odd and the proposed endpoint is even.
+Euclidean remainders :: Find the nonnegative residue of −17 modulo 5. :: Add a multiple of 5 to enter [0,5). :: =-17+4*5 :: 3
+Forest edge counts :: A forest has 11 vertices and 3 components. How many edges does it have? :: Each tree contributes one fewer edge than vertex. :: =11-3 :: 8
+Bridge versus cycle :: Why can no edge of a simple cycle be a bridge in its graph? :: The remaining arc of the cycle still connects the two endpoints after deletion.
+Partial orders :: In the divisibility order on positive integers, must 6 and 10 be comparable? :: Neither divides the other. Antisymmetry and transitivity do not imply totality.
+Function counting :: How many functions from a three-element labelled set to a two-element set are there? :: Each of three inputs independently selects one of two outputs. :: =2^3 :: 8

@@ -1,0 +1,18 @@
+Exact counting functions make large answers readable, but interpreting labels, order, repetition and symmetry is the main part of setting up a counting argument.
+Ask which objects are distinguishable and which symmetries identify outcomes. Display a small enumeration beside the counting formula and offer ranking for larger families.
+Elementary counts :: Choose ordered versus unordered models and use complements or bounded sums. :: 1 2 3 4 19 16.04 a b
+Partitions of sets and permutations :: Count onto functions, cycles and descents and distinguish their recurrences. :: 5 6 7 8 16.05 17.20 c d
+Integer partitions and series :: Count ordered parts, derive recurrences and extract coefficients. :: 9 10 13 14 15 16.08 e f
+Identities and structures :: Use lattice paths, labelled trees and block designs to build counting arguments. :: 11 12 16 20 25.03 25.04 g h
+Group actions and probability :: Count equivalence classes, fixed objects and expected occurrences. :: 17 18 20.20 k 17.02 17.03 i j
+Multiplication principle :: How many strings consist of two uppercase English letters followed by one decimal digit if repeats are allowed? :: Each of the three positions can be selected independently. :: =26^2*10 :: 6760
+Repeated choices :: Count size-three multisets from four types. :: Place three identical items among four bins. Stars and bars gives choose(6,3). :: discrete.binomial(6,3) :: 20
+Double counting edges :: Count incidence pairs (vertex,edge) in K₅ two ways. :: Five vertices each have four neighbors, and ten edges each have two ends. Both counts give twenty. :: =5*4 :: 20
+Bijections :: Explain why subsets of an n-element set correspond to binary strings of length n. :: Fix an order on the elements and use one membership bit per element. Reading the one-bits reverses the construction.
+Generating a bounded part :: What polynomial encodes choosing zero, one or two copies of a part of size 3? :: Each permitted total contributes one monomial. The factor is 1+x³+x⁶.
+Boundary conditions :: Strings of length n without consecutive ones follow a Fibonacci recurrence. What are the counts for n=0 and 1? :: There is one empty string and two single-bit strings. These initial values determine the recurrence.
+Monotone lattice paths :: Count paths with three right steps and two up steps. :: Choose positions for the two up steps among five. :: discrete.binomial(5,2) :: 10
+Divisibility in a block design :: If every pair of nine points occurs in one triple, how many triples are required? :: Each triple accounts for three pairs. Divide the 36 total pairs by three. :: discrete.binomial(9,2)/3n :: 12
+A rotation fixes a coloring :: How many two-colorings of four labelled positions are unchanged by a half turn? :: Opposite positions must match, leaving two independent color choices. :: =2^2 :: 4
+Linearity of expectation :: How many fixed points does a uniformly random permutation of n≥1 objects have on average? :: Each position is fixed with probability 1/n. The sum of n indicator expectations is one regardless of dependence.
+Necklace reflection :: How many length-three binary necklaces remain distinct under rotations and reflections? :: The dihedral group on three positions realizes every permutation. Only the number of black beads matters, so the four possibilities have zero, one, two or three black beads. :: ~ =(8+2*2+3*4)/6 :: 4

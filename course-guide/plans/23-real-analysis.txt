@@ -1,0 +1,17 @@
+RatMath can supply exact examples and some bounds. A general existence argument needs hypotheses and a proof. Independently check quantifiers in a returned sequence certificate before accepting a claimed threshold.
+Let the user specify ε, the domain and the order of quantifiers. Mark endpoints as open or closed and distinguish a checked finite prefix from a proof on an entire tail.
+Real numbers and sequences :: Use completeness, construct counterexamples and find thresholds. :: 1 2 3 17 20 a b c
+Series and rearrangements :: Test convergence, bound tails and distinguish absolute convergence. :: 4 5 6 7 18 12.13 12.15 d
+Continuity and derivatives :: Prove continuity, check hypotheses of IVT/MVT and bound errors. :: 8 9 10 11 12 19 11.10 e
+Integration :: Compute Darboux sums, test integrability and handle improper limits. :: 13 14 12.07 12.08 11.16 11.17 f g
+Function sequences :: Compare modes of convergence, exchange operations and use compactness. :: 15 16 30.20 33.04 33.07 h i j
+Supremum versus maximum :: Does the interval (0,1) have a supremum and a maximum? :: Its supremum is 1. Every member x has a larger member (x+1)/2, so no maximum exists.
+Quantifier order :: In the definition of sequence convergence, may N depend on the index n? :: N may depend on ε. A single N must work for all n≥N. Choosing it after n changes the statement.
+Cauchy sequences :: Why does every convergent real sequence have the Cauchy property? :: Put both sufficiently late terms within ε/2 of the limit. The triangle inequality gives distance less than ε between them.
+A divergent subsequence :: Can a sequence converge when two subsequences tend to different limits? :: Every subsequence of a convergent sequence shares its limit. Distinct subsequential limits rule out convergence.
+Compactness and continuity :: Why does a continuous real function on [a,b] attain its maximum? :: Its image is compact in R, hence bounded and closed. It contains its supremum.
+A discontinuous integrable function :: Is a bounded function on [0,1] that is 1 only at x=1/2 and zero elsewhere Riemann integrable? :: Isolate the one nonzero point in an arbitrarily short collection of subintervals. Upper sums tend to zero and lower sums are zero.
+A nonintegrable bounded function :: For the indicator of Q on [0,1], find every lower and upper Darboux sum. :: Every nondegenerate subinterval meets rational and irrational numbers, so lower sums are 0 and upper sums are 1.
+Uniform limits :: Why is a uniform limit of continuous functions continuous? :: Split |f(x)−f(a)| into three differences. Bound the outer two uniformly by ε/3 and apply continuity of a single approximant to the middle term.
+Interchanging limits and integrals :: On [0,1] let fₙ=n on (0,1/n) and zero elsewhere. Does pointwise convergence to zero force the integrals to vanish? :: Each integral equals 1. Concentration on a shrinking interval prevents passing the limit through the integral.
+Failure of a tail certificate :: For aₙ=1/(1+(n−50)²), what is the least positive N with aₙ<1/2 for all n≥N? :: Values at 49,50,51 violate the strict inequality. From 52 onward the denominator is at least 5 and increases. The pinned verifier can accept an altered N=1, so check this argument independently. :: ~ analytic.sequence("1/(1+(n-50)^2)").nFor("1/2").N :: 52

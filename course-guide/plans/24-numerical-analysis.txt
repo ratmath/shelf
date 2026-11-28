@@ -1,0 +1,18 @@
+Preview values are convenient for exploring an algorithm; exact references help separate discretization from roundoff. The pinned bisection routine can report another root when an initial bracket contains several. Isolate the target before trusting its error column.
+Expose working precision, iteration history, residual, step size and a proven bound separately. Make absolute and relative error explicit and let students compare two mesh sizes.
+Arithmetic and conditioning :: Decode binary floats, identify cancellation and distinguish residual from forward error. :: 1 2 19 14.03 11.14 a b c
+Nonlinear equations :: Select a bracket, estimate convergence order and establish a contraction. :: 3 4 5 6 11.15 23.19 d e
+Approximation :: Interpolate, choose nodes, fit a model and extrapolate cautiously. :: 7 8 9 10 11 14.14 f g
+Quadrature :: Derive weights, use polynomial exactness and control discretization error. :: 12 13 14 12.11 23.12 23.13 h k
+ODEs and linear systems :: Step through time, assess stability and solve with factorizations or iterations. :: 15 16 17 18 20 15.19 i j
+Relative error :: Approximate 1/3 by 0.33. Find the absolute relative error. :: Divide the absolute difference by the absolute exact value to obtain one percent. :: =(1/3-0.33)/(1/3) :: 1/100
+Stable reformulation :: Rewrite √(1+x)−1 for small positive x to avoid subtraction of nearly equal numbers. :: Multiply by the conjugate to get x/(√(1+x)+1). The formulas agree on the common domain.
+Residual and conditioning :: For 10⁻⁸x=1, how much forward error corresponds to an absolute residual of 10⁻⁸? :: Divide by the magnitude of the coefficient. A small absolute residual can mean a forward error of one. :: =(1/10^8)/(1/10^8) :: 1
+Bracket length :: After ten halvings of [1,2], what is the width of the retained bracket? :: Each bisection halves the preceding width. The midpoint error is at most half of the final width if that bracket contains the intended root. :: =1/2^10 :: 1/1024
+Newton at a multiple root :: For f(x)=(x−1)², derive the recurrence of the error under Newton's method. :: For x≠1 the correction is (x−1)/2. The next error is half the old error, giving linear convergence.
+Polynomial exactness :: What degree-one polynomial interpolates f(0)=1 and f(2)=5? :: Its slope is (5−1)/2=2 and the intercept is 1, so p(x)=1+2x. :: =(5-1)/2 :: 2
+Runge's phenomenon :: Why can increasing the degree on equally spaced nodes worsen the sup-norm interpolation error? :: High-degree basis functions can amplify oscillations near the ends. Compare the error there with a Chebyshev-node or piecewise approximation.
+Quadrature extrapolation :: An O(h²) rule returns 1.40 at h and 1.25 at h/2. Estimate the extrapolated limit. :: Cancelling the leading quadratic term gives (4·1.25−1.40)/3 = 1.20. :: =(4*1.25-1.40)/3 :: 6/5
+Explicit Euler stability :: For y′=−4y, find the positive h for which the Euler amplification has magnitude strictly below 1. :: Solve |1−4h|<1. This gives 0<h<1/2. At equality the numerical solution oscillates without decay.
+Pivoting :: Does zero in the first diagonal entry of [[0,1],[1,0]] imply singularity? :: The determinant is −1. Swap the rows before elimination. :: linalg.det([[0,1],[1,0]]).exact() :: -1
+Quadrature orders :: The trapezoid errors on mesh widths h and h/2 are approximately 0.08 and 0.02. What order does their ratio suggest? :: The error decreased by a factor of four when the width halved. An hᵖ law therefore suggests p=2. Two measurements alone do not prove the asymptotic order. :: ~ =0.08/0.02 :: 4

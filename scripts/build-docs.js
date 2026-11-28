@@ -17,9 +17,10 @@ import { runCode } from "../docs/assets/runbox.js";
 const NAME = "ratmath";
 const SITE = "shelf";
 const TITLE = "The RatMath Shelf";
-const DESCRIPTION = "All of RatMath in one import: exact arithmetic and the RatMath Shelf subject libraries.";
+const DESCRIPTION = "Core exact arithmetic in the ratmath package and direct imports for Shelf subject libraries.";
 
-const out = await Bun.build({ entrypoints: ["./scripts/docs-entry.js"], outdir: "./docs/assets", naming: `${NAME}.js`, target: "browser", format: "esm", minify: { whitespace: true, syntax: true, identifiers: true, keepNames: true } });
+// Core uses constructor names for mixed Integer/Rational arithmetic.
+const out = await Bun.build({ entrypoints: ["./scripts/docs-entry.js"], outdir: "./docs/assets", naming: `${NAME}.js`, target: "browser", format: "esm", minify: { whitespace: true, syntax: true, identifiers: false } });
 if (!out.success) {
   for (const m of out.logs) console.error(m);
   process.exit(1);

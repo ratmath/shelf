@@ -76,6 +76,10 @@ test("the browser bundle sets a global Ratmath", async () => {
   const G = sandbox.Ratmath;
   expect(typeof G).toBe("object");
   expect(G.R`1/3 + 1/6`.toString()).toBe("1/2");
+  const half = new G.Rational(65, 2);
+  expect(new G.Rational(65).roundTo(-1).toString()).toBe("70");
+  expect(new G.Rational(half.floor()).toString()).toBe("32");
+  expect(half.add(half.floor()).toString()).toBe("129/2");
   expect(G.core.Rational).toBe(G.Rational);
   expect(G.shelf.length).toBe(14);
   for (const name of LIBS) expect(typeof G[name]).toBe("object");
