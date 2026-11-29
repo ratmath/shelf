@@ -41,8 +41,10 @@ function exampleModule(code, scope) {
   );
   const libraries = [...LIBRARIES, "units"].filter((n) => names.includes(n));
   const named = names.filter((n) => !libraries.includes(n));
-  const imports = libraries.map((n) => `import * as ${n} from "@ratmath/${n === "units" ? "core/units" : n}";`);
-  if (named.length) imports.push(`import { ${named.join(", ")} } from "@ratmath/core";`);
+  // One npm package, ratmath, gives Core's names and every library; units is Core's subpath.
+  const fromRatmath = [...libraries.filter((n) => n !== "units"), ...named];
+  const imports = fromRatmath.length ? [`import { ${fromRatmath.join(", ")} } from "ratmath";`] : [];
+  if (libraries.includes("units")) imports.push(`import * as units from "@ratmath/core/units";`);
   if (/\bPRINT\(/.test(code)) imports.push("const PRINT = console.log;");
   return {
     imports: imports.join("\n"),

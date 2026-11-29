@@ -14,7 +14,10 @@ export async function loadScope(ROOT) {
     // the commit too, where the library is a git checkout: unreleased changes share a version number
     let commit = "";
     try {
-      commit = execFileSync("git", ["-C", realpathSync(dir), "rev-parse", "--short", "HEAD"], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+      // only when the package directory is itself a checkout, not an npm install inside some other repository
+      const real = realpathSync(dir);
+      const git = (...a) => execFileSync("git", ["-C", real, ...a], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
+      if (realpathSync(git("rev-parse", "--show-toplevel")) === real) commit = git("rev-parse", "--short", "HEAD");
     } catch {
       // not a checkout (an installed package)
     }

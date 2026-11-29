@@ -4,7 +4,7 @@ import { resolve, join } from "node:path";
 import { curriculum } from "../course-guide/curriculum.js";
 import { coursePage, catalog } from "../course-guide/pages.js";
 
-const root = resolve(process.env.RATMATH_ROOT ?? "../..");
+const root = resolve(process.env.RATMATH_ROOT ?? ".");
 const { courses, versions, unique, runs } = await curriculum(root);
 // Render and validate every page before replacing any previously built pages.
 const pages = courses.map((c) => [c.slug + ".html", coursePage(c)]);

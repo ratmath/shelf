@@ -1,522 +1,100 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Course directory · RatMath Course Guide</title><style>* {
-  box-sizing: border-box;
-}
-:root {
-  color-scheme: light;
-  --ink: #182a36;
-  --muted: #435765;
-  --green: #1d6358;
-  --cream: #f6f4ed;
-  --rule: #d3d8d3;
-  --paper: #fffefa;
-  --display: "STIX Two Text", Georgia, serif;
-  --body: Inter, system-ui, sans-serif;
-}
-body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--ink);
-  font: 1rem/1.65 var(--body);
-}
-a {
-  color: var(--green);
-  text-underline-offset: 0.18em;
-}
-a:hover {
-  text-decoration-thickness: 2px;
-}
-button,
-select {
-  font: inherit;
-  color: inherit;
-}
-button,
-a.primary,
-select {
-  border-radius: 5px;
-}
-:focus-visible {
-  outline: 3px solid #be641d;
-  outline-offset: 3px;
-}
-.wrap {
-  max-width: 63rem;
-  margin: auto;
-  padding: 0 clamp(1rem, 4vw, 3rem);
-}
-header {
-  background: #172f36;
-  color: white;
-}
-.mast {
-  height: 3.6rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-.mast a {
-  color: #e9f3eb;
-  text-decoration: none;
-}
-.wordmark {
-  font: bold 1.45rem var(--display);
-}
-.wordmark span {
-  font-weight: 400;
-}
-main {
-  padding-bottom: 4rem !important;
-}
-.courseintro,
-.catalogintro {
-  padding: 2.4rem 0 1.4rem;
-}
-.catalogintro {
-  max-width: 48rem;
-}
-h1,
-h2,
-h3,
-p {
-  margin: 0 0 0.65rem;
-}
-h1,
-h2,
-h3 {
-  line-height: 1.16;
-  text-wrap: balance;
-}
-h1,
-h2 {
-  font-family: var(--display);
-  font-weight: 500;
-  letter-spacing: -0.025em;
-}
-h1 {
-  font-size: clamp(2.35rem, 6vw, 4rem);
-}
-h2 {
-  font-size: clamp(1.9rem, 4vw, 2.75rem);
-}
-h3 {
-  margin-top: 1.35rem;
-  font-size: 1.06rem;
-}
-.kicker,
-.outlabel,
-.codehead {
-  font-weight: 700;
-  font-size: 0.79rem;
-  letter-spacing: 0.05em;
-}
-.kicker,
-.outlabel {
-  color: var(--green);
-}
-.kicker span {
-  margin: 0 0.28rem;
-}
-.lead {
-  font-size: 1.14rem;
-}
-.controls,
-.levels {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  flex-wrap: wrap;
-}
-.controls label,
-.keyhint,
-.libraries,
-.statusline,
-.coverlink {
-  font-size: 0.9rem;
-}
-.controls {
-  border-block: 1px solid var(--rule);
-  padding: 0.7rem 0;
-}
-.controls select {
-  min-width: 0;
-  flex: 1;
-  max-width: 29rem;
-  padding: 0.5rem 0.45rem;
-  border: 1px solid #a3b3aa;
-  background: var(--paper);
-}
-button,
-.primary,
-.levels a {
-  padding: 0.45rem 0.8rem;
-  background: var(--paper);
-  border: 1px solid #a3b3aa;
-  cursor: pointer;
-}
-.controls button:disabled {
-  opacity: 0.45;
-  cursor: default;
-}
-.primary {
-  display: inline-block;
-  background: var(--green);
-  color: white;
-  text-decoration: none;
-}
-.summarylink {
-  margin-left: auto;
-}
-.keyhint {
-  color: var(--muted);
-  margin: 0.4rem 0 1.2rem;
-}
-.panel,
-.catalog-group article,
-main > details {
-  padding: clamp(1rem, 3.6vw, 2.2rem);
-  background: var(--paper);
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-}
-.panel[hidden] {
-  display: none;
-}
-.overview-grid {
-  display: grid;
-  grid-template-columns: minmax(12rem, 1fr) 1.55fr;
-  gap: 2rem;
-  margin: 1.35rem 0;
-}
-.overview-grid h3:first-child {
-  margin-top: 0;
-}
-.measure {
-  background: #eaf1e9;
-  padding: 1.2rem;
-  border-radius: 5px;
-}
-.measure strong {
-  font: 500 3rem/1 var(--display);
-  color: var(--green);
-}
-.measure p {
-  font-size: 0.93rem;
-  margin: 0.5rem 0;
-}
-.bar {
-  display: flex;
-  height: 7px;
-  overflow: hidden;
-  border-radius: 6px;
-  background: #c5ccc3;
-  margin: 1rem 0;
-}
-.bar i {
-  background: #24675b;
-}
-.bar b {
-  background: #b2874d;
-}
-dl {
-  margin: 0;
-  font-size: 0.9rem;
-}
-dl div {
-  display: flex;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-dd {
-  margin: 0;
-  font-variant-numeric: tabular-nums;
-}
-details {
-  margin: 1rem 0;
-  border-top: 1px solid var(--rule);
-  padding-top: 0.6rem;
-}
-summary {
-  cursor: pointer;
-  font-weight: 620;
-  color: var(--green);
-}
-details[open] > summary {
-  margin-bottom: 0.6rem;
-}
-.unit {
-  margin: 0.5rem 0;
-}
-.unit summary span,
-.unit li span {
-  color: var(--muted);
-  font-size: 0.86rem;
-  padding-right: 0.3rem;
-}
-.unit ol {
-  list-style: none;
-  padding-left: 0.8rem;
-}
-.statusline {
-  display: flex;
-  gap: 0.7rem;
-  align-items: center;
-  flex-wrap: wrap;
-  color: var(--muted);
-}
-.tag {
-  border-radius: 4px;
-  padding: 0.12rem 0.55rem;
-  color: #254a40;
-  background: #e6f1e8;
-}
-.tag.assisted {
-  background: #f7edda;
-  color: #6a4818;
-}
-.tag.hand {
-  background: #e9edf1;
-  color: #394b59;
-}
-.question,
-.working,
-.practice {
-  overflow-wrap: anywhere;
-}
-.question {
-  font-size: 1.12rem;
-}
-.working {
-  border-left: 3px solid #84a59a;
-  padding: 0.1rem 0 0.1rem 1rem;
-}
-math {
-  font-size: 1.09em;
-}
-math[display="block"] {
-  overflow-x: auto;
-  max-width: 100%;
-}
-pre,
-code {
-  font-family: "IBM Plex Mono", ui-monospace, monospace;
-}
-.codehead {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  background: #213d43;
-  color: white;
-  border-radius: 6px 6px 0 0;
-  padding: 0.45rem 0.8rem;
-}
-.codehead button {
-  background: transparent;
-  color: white;
-  padding: 0.22rem 0.55rem;
-  font-size: 0.78rem;
-}
-pre {
-  font-size: 0.87rem;
-  line-height: 1.6;
-  margin: 0;
-  overflow: auto;
-  max-width: 100%;
-  tab-size: 2;
-}
-.source {
-  padding: 1rem;
-  background: #142c32;
-  color: #f0f7ec;
-  border-radius: 0 0 6px 6px;
-}
-.outlabel {
-  margin: 0.8rem 0 0.2rem;
-}
-.output {
-  background: #eff2eb;
-  border: 1px solid var(--rule);
-  border-radius: 4px;
-  padding: 0.6rem 0.85rem;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-}
-.runhelp {
-  font-size: 0.9rem;
-}
-.practice {
-  border-top: 1px solid var(--rule);
-  margin-top: 1.5rem;
-}
-.cards {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.75rem;
-}
-.catalog-group {
-  margin: 2.4rem 0;
-}
-.catalog-group h2 {
-  margin-bottom: 1rem;
-}
-.catalog-group article {
-  padding: 1.2rem;
-}
-.catalog-group h3 {
-  font-family: var(--display);
-  font-size: 1.35rem;
-  margin: 0 0 0.5rem;
-}
-.catalog-group p {
-  font-size: 0.9rem;
-  color: var(--muted);
-}
-.levels a {
-  border-radius: 5px;
-  text-decoration: none;
-  font-size: 0.85rem;
-}
-.skip,
-.sr {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-}
-.skip:focus {
-  width: auto;
-  height: auto;
-  clip-path: none;
-  z-index: 2;
-  background: white;
-  padding: 0.5rem;
-  color: var(--ink);
-}
-@media (max-width: 600px) {
-  .cards,
-  .overview-grid {
-    grid-template-columns: 1fr;
-  }
-  .overview-grid {
-    gap: 1rem;
-  }
-  .controls {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-  .controls select {
-    max-width: 100%;
-    width: 100%;
-    grid-column: 1/-1;
-    grid-row: 1;
-  }
-  .controls label {
-    position: absolute;
-    clip-path: inset(50%);
-  }
-  .summarylink {
-    grid-column: 1/-1;
-    justify-self: center;
-    margin: 0;
-  }
-  .courseintro {
-    padding-top: 1.35rem;
-  }
-  .keyhint {
-    text-align: center;
-    font-size: 0.82rem;
-  }
-}
-@media print {
-  header,
-  .controls,
-  .keyhint,
-  .codehead button,
-  .skip,
-  .summarylink {
-    display: none;
-  }
-  .wrap {
-    max-width: none;
-  }
-  .panel {
-    border: 0;
-  }
-  .source {
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
-    background: white;
-    color: black;
-  }
-}
-
-.turn {
-  display: flex;
-  justify-content: space-between;
-  margin: 1rem 0;
-}
-.turn button:disabled {
-  opacity: 0.45;
-  cursor: default;
-}
-@media print {
-  .turn {
-    display: none;
-  }
-}
-
-.unitstats {
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-.controls {
-  position: sticky;
-  top: 0;
-  z-index: 2;
-  background: var(--cream);
-}
-.panel {
-  scroll-margin-top: 5rem;
-}
-@media (max-width: 600px) {
-  .keyhint {
-    display: none;
-  }
-  .panel {
-    margin-top: 0.85rem;
-    scroll-margin-top: 9.5rem;
-  }
-}
-.katex {
-  display: inline-block;
-  max-width: 100%;
-  overflow-x: auto;
-  overflow-y: hidden;
-  vertical-align: middle;
-  padding-block: 0.12em;
-}
-.question,
-.working,
-.practice {
-  max-width: 100%;
-  overflow-x: auto;
-}
-
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Course directory · RatMath Course Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/style.css?v=8e84d9d07c"><style>/* Course guide layout on top of the shared Shelf stylesheet (docs/assets/style.css).
+   Colours and fonts come from its tokens, so light and dark themes follow the rest of the site. */
+.guide-links { display: flex; flex-direction: column; gap: .1rem; font-size: .92rem; }
+.guide-links a { padding: .3rem .6rem; border-radius: 6px; color: var(--fg); text-decoration: none; }
+.guide-links a:hover { background: var(--sunk); }
+.guide-links a.on { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.kicker, .outlabel { font: 600 .74rem/1.3 var(--font-body); letter-spacing: .07em; text-transform: uppercase; color: var(--accent); margin: 0 0 .4rem; }
+.kicker span { margin: 0 .28rem; }
+.lead { font-size: 1.08rem; color: var(--muted); }
+.courseintro, .catalogintro { padding: .4rem 0 1rem; }
+.catalogintro { max-width: 48rem; }
+.controls, .levels { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+.controls { position: sticky; top: 0; z-index: 2; background: var(--bg); border-block: 1px solid var(--line); padding: .6rem 0; }
+.controls label { font-size: .88rem; color: var(--muted); }
+.controls select { min-width: 0; flex: 1; max-width: 29rem; font: inherit; padding: .42rem .45rem; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--fg); }
+.summarylink { margin-left: auto; font-size: .9rem; }
+.keyhint { color: var(--muted); font-size: .85rem; margin: .4rem 0 1rem; }
+.levels a { padding: .3rem .7rem; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; font-size: .86rem; color: var(--fg); background: var(--surface); }
+.levels a:hover { border-color: var(--accent); color: var(--accent); }
+a.primary { display: inline-block; padding: .45rem .9rem; border-radius: 7px; background: var(--accent); color: var(--surface); text-decoration: none; font-weight: 500; }
+.panel, .catalog-group article { padding: clamp(1rem, 3vw, 1.8rem); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.panel { scroll-margin-top: 5rem; }
+.panel[hidden] { display: none; }
+.panel h2 { margin-top: .2rem; }
+.overview-grid { display: grid; grid-template-columns: minmax(12rem, 1fr) 1.55fr; gap: 2rem; margin: 1.2rem 0; }
+.overview-grid h3:first-child { margin-top: 0; }
+.measure { background: var(--exact-soft); padding: 1.1rem; border-radius: 10px; }
+.measure strong { font: 600 2.6rem/1 var(--font-display); color: var(--exact); }
+.measure p { font-size: .92rem; margin: .5rem 0; }
+.measure .bar { display: flex; height: 7px; overflow: hidden; border-radius: 6px; background: var(--line); margin: 1rem 0; }
+.measure .bar i { background: var(--exact); }
+.measure .bar b { background: var(--float); }
+dl { margin: 0; font-size: .9rem; }
+dl div { display: flex; justify-content: space-between; gap: .5rem; }
+dd { margin: 0; font-variant-numeric: tabular-nums; }
+details { margin: 1rem 0; border-top: 1px solid var(--line); padding-top: .6rem; }
+summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+details[open] > summary { margin-bottom: .6rem; }
+.unit { margin: .5rem 0; }
+.unit summary span, .unit li span { color: var(--muted); font-size: .86rem; padding-right: .3rem; }
+.unit ol { list-style: none; padding-left: .8rem; }
+.unitstats, .libraries, .statusline, .coverlink { font-size: .9rem; }
+.unitstats { color: var(--muted); }
+.statusline { display: flex; gap: .7rem; align-items: center; flex-wrap: wrap; color: var(--muted); }
+.tag { border-radius: 999px; padding: .1rem .6rem; font-size: .8rem; font-weight: 600; color: var(--exact); background: var(--exact-soft); }
+.tag.assisted { color: var(--float); background: var(--float-soft); }
+.tag.hand { color: var(--muted); background: var(--sunk); }
+.question, .working, .practice { overflow-wrap: anywhere; max-width: 100%; overflow-x: auto; }
+.question { font-size: 1.06rem; }
+.working { border-left: 3px solid var(--exact); padding: .1rem 0 .1rem 1rem; }
+math { font-size: 1.07em; }
+math[display="block"] { overflow-x: auto; max-width: 100%; }
+.katex { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; padding-block: .12em; }
+.lesson .runbox { margin: 1rem 0 0; }
+.output { background: var(--exact-soft); border-color: transparent; white-space: pre-wrap; overflow-wrap: anywhere; }
+.module pre { white-space: pre; position: relative; }
+.module [data-copy] { margin: .3rem 0 .5rem; }
+.practice { border-top: 1px solid var(--line); margin-top: 1.5rem; padding-top: .4rem; }
 .input-range { margin-block: 1.6rem; }
-.range-table { overflow-x: auto; max-width: 100%; }
-.range-table table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
-.range-table caption { text-align: left; font-weight: 600; padding-block: .5rem; }
-.range-table th, .range-table td { border-bottom: 1px solid #cbd1d0; text-align: left; padding: .45rem; }
 .input-range code, #range-method code { overflow-wrap: anywhere; }
-.risk { border-inline-start: 3px solid #98612c; padding-inline-start: .8rem; }
+.risk { border-inline-start: 3px solid var(--float); padding-inline-start: .8rem; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.catalog-group { margin: 2.2rem 0; }
+.catalog-group article { padding: 1.1rem; }
+.catalog-group h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
+.catalog-group p { font-size: .9rem; color: var(--muted); }
+.turn { display: flex; justify-content: space-between; margin: 1rem 0; }
+.skip, .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.skip:focus { width: auto; height: auto; clip-path: none; z-index: 3; background: var(--surface); padding: .5rem; color: var(--fg); }
+@media (max-width: 600px) {
+  .cards, .overview-grid { grid-template-columns: 1fr; }
+  .overview-grid { gap: 1rem; }
+  .controls { display: grid; grid-template-columns: 1fr 1fr; }
+  .controls select { max-width: 100%; width: 100%; grid-column: 1/-1; grid-row: 1; }
+  .controls label { position: absolute; clip-path: inset(50%); }
+  .summarylink { grid-column: 1/-1; justify-self: center; margin: 0; }
+  .keyhint { display: none; }
+  .panel { margin-top: .85rem; scroll-margin-top: 9.5rem; }
+}
+@media print {
+  aside, .controls, .keyhint, .turn, .skip, .summarylink, .runbox-bar, [data-copy] { display: none; }
+  .panel { border: 0; }
+  .panel[hidden] { display: block; }
+}
 </style></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap mast"><a class="wordmark" href="https://ratmath.com/shelf/">RatMath <span>Shelf</span></a><a href="index.html">Course guide</a></div></header>
-<main class="wrap" id="main"><div class="catalogintro"><p class="kicker">Mathematics · teaching and practice</p><h1>Course guide</h1><p class="lead">Explore 40 lectures and problem sets per course, from counting collections to undergraduate proofs. Each day pairs a worked example with a RatMath calculation or a hand solution.</p></div>
+<body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><header class="brand"><a href="../index.html"><div class="mark">RatMath <span>shelf</span></div></a><small>Course guide</small></header>
+<nav class="guide-links" aria-label="Site"><a href="index.html" class="on">All courses</a><a href="../course-test/index.html">Course Test</a><a href="../using.html">Using it all</a><a href="../index.html">The Shelf</a></nav></aside>
+<main id="main"><article class="wide"><div class="catalogintro"><p class="kicker">Mathematics · teaching and practice</p><h1>Course guide</h1><p class="lead">Explore 40 lectures and problem sets per course, from counting collections to undergraduate proofs. Each day pairs a worked example with a RatMath calculation or a hand solution.</p></div>
 <nav class="levels" aria-label="Course levels"><a href="#level-0">School: elementary and middle</a><a href="#level-1">School: high school</a><a href="#level-2">University: first two years</a><a href="#level-3">University: upper level</a><a href="#range-method">Slow inputs</a></nav>
 <section class="catalog-group" id="level-0"><h2>School: elementary and middle</h2><div class="cards"><article><h3><a href="grades-k-2.html">Grades K–2: number sense and early arithmetic</a></h3><p>Counting collections · Making tens · Joining and separating · Groups and shares · Measurement and data</p><a class="coverlink" href="grades-k-2.html#summary">90% helpful · course summary →</a></article><article><h3><a href="grades-3-5.html">Grades 3–5: multiplication, fractions and decimals</a></h3><p>Place value and operations · Fraction size · Products and quotients · Decimals and units · Shape and number patterns</p><a class="coverlink" href="grades-3-5.html#summary">97.5% helpful · course summary →</a></article><article><h3><a href="grade-6.html">Grade 6: ratios, negative numbers and expressions</a></h3><p>Ratios and rates · Fraction operations · Signed numbers and expressions · Shapes and measuring · Data and comparisons</p><a class="coverlink" href="grade-6.html#summary">95% helpful · course summary →</a></article><article><h3><a href="grade-7.html">Grade 7: proportional reasoning and rational numbers</a></h3><p>Proportional reasoning · Percent and signed numbers · Expressions and inequalities · Measurement · Probability and samples</p><a class="coverlink" href="grade-7.html#summary">95% helpful · course summary →</a></article><article><h3><a href="grade-8.html">Grade 8: linear equations, functions and the Pythagorean theorem</a></h3><p>Number systems · Linear models · Systems and data · Distance and solids · Transformations and angles</p><a class="coverlink" href="grade-8.html#summary">92.5% helpful · course summary →</a></article></div></section><section class="catalog-group" id="level-1"><h2>School: high school</h2><div class="cards"><article><h3><a href="algebra-1.html">Algebra I</a></h3><p>Equations and inequalities · Lines and systems · Powers and polynomials · Quadratic models · Functions and sequences</p><a class="coverlink" href="algebra-1.html#summary">95% helpful · course summary →</a></article><article><h3><a href="geometry.html">Geometry (high school)</a></h3><p>Coordinates and congruence · Similarity and trigonometry · Polygons and circles · Measurement and constructions · Proof and applications</p><a class="coverlink" href="geometry.html#summary">85% helpful · course summary →</a></article><article><h3><a href="algebra-2.html">Algebra II</a></h3><p>Complex numbers and polynomial structure · Rational and radical functions · Exponentials and logarithms · Systems and transformations · Sequences and the binomial theorem</p><a class="coverlink" href="algebra-2.html#summary">92.5% helpful · course summary →</a></article><article><h3><a href="precalculus.html">Precalculus and trigonometry</a></h3><p>Circular functions · Graphs and vectors · Algebraic and exponential models · Conics and parametric curves · Sequences and limits</p><a class="coverlink" href="precalculus.html#summary">90% helpful · course summary →</a></article><article><h3><a href="statistics-high-school.html">High-school statistics (AP Statistics)</a></h3><p>Data and description · Normal and linear models · Chance and random variables · Design and estimation · Tests and decisions</p><a class="coverlink" href="statistics-high-school.html#summary">82.5% helpful · course summary →</a></article></div></section><section class="catalog-group" id="level-2"><h2>University: first two years</h2><div class="cards"><article><h3><a href="calculus-1.html">Calculus I</a></h3><p>Limits and continuity · Derivative rules · Using derivatives · Approximation and accumulation · Integration and applications</p><a class="coverlink" href="calculus-1.html#summary">92.5% helpful · course summary →</a></article><article><h3><a href="calculus-2.html">Calculus II</a></h3><p>Integration techniques · Integrals and geometry · Sequences and convergence · Power series · Polar and parametric applications</p><a class="coverlink" href="calculus-2.html#summary">92.5% helpful · course summary →</a></article><article><h3><a href="calculus-3.html">Calculus III: several variables and vector calculus</a></h3><p>Spatial curves and vectors · Multivariable derivatives · Multiple integrals · Vector fields · Surfaces and flux</p><a class="coverlink" href="calculus-3.html#summary">87.5% helpful · course summary →</a></article><article><h3><a href="linear-algebra.html">Linear algebra</a></h3><p>Equations and pivots · Linear maps · Eigenstructure · Inner products · Decompositions and applications</p><a class="coverlink" href="linear-algebra.html#summary">87.5% helpful · course summary →</a></article><article><h3><a href="differential-equations.html">Ordinary differential equations</a></h3><p>First-order models · Second-order equations · Transforms and series · Systems and geometry · Numerical and boundary problems</p><a class="coverlink" href="differential-equations.html#summary">77.5% helpful · course summary →</a></article><article><h3><a href="discrete-mathematics.html">Discrete mathematics</a></h3><p>Logic and proof · Counting · Recurrences and arithmetic · Graphs and trees · Relations and representations</p><a class="coverlink" href="discrete-mathematics.html#summary">87.5% helpful · course summary →</a></article><article><h3><a href="probability.html">Probability</a></h3><p>Events and conditioning · Discrete distributions · Continuous laws · Expectation and dependence · Limits and processes</p><a class="coverlink" href="probability.html#summary">92.5% helpful · course summary →</a></article><article><h3><a href="statistics.html">Mathematical statistics</a></h3><p>Estimation · Intervals and tests · Regression and group comparisons · Ranks and exact inference · Design, power and Bayesian inference</p><a class="coverlink" href="statistics.html#summary">85% helpful · course summary →</a></article></div></section><section class="catalog-group" id="level-3"><h2>University: upper level</h2><div class="cards"><article><h3><a href="number-theory.html">Number theory</a></h3><p>Divisibility and congruence · Primes and arithmetic functions · Quadratic and multiplicative residues · Primality and representation · Diophantine methods</p><a class="coverlink" href="number-theory.html#summary">87.5% helpful · course summary →</a></article><article><h3><a href="abstract-algebra-1.html">Abstract algebra I: groups</a></h3><p>Group axioms and elements · Subgroups and actions · Normality and quotients · Finite group structure · Rings and fields</p><a class="coverlink" href="abstract-algebra-1.html#summary">87.5% helpful · course summary →</a></article><article><h3><a href="abstract-algebra-2.html">Abstract algebra II: rings, fields and Galois theory</a></h3><p>Polynomial rings · Ideals and quotients · Finite and algebraic extensions · Galois correspondence · Constructibility and applications</p><a class="coverlink" href="abstract-algebra-2.html#summary">77.5% helpful · course summary →</a></article><article><h3><a href="complex-analysis.html">Complex analysis</a></h3><p>Complex arithmetic and topology · Elementary functions · Contour integration · Series and singularities · Maps and special functions</p><a class="coverlink" href="complex-analysis.html#summary">77.5% helpful · course summary →</a></article><article><h3><a href="real-analysis.html">Real analysis</a></h3><p>Real numbers and sequences · Series and rearrangements · Continuity and derivatives · Integration · Function sequences</p><a class="coverlink" href="real-analysis.html#summary">75% helpful · course summary →</a></article><article><h3><a href="numerical-analysis.html">Numerical analysis</a></h3><p>Arithmetic and conditioning · Nonlinear equations · Approximation · Quadrature · ODEs and linear systems</p><a class="coverlink" href="numerical-analysis.html#summary">90% helpful · course summary →</a></article><article><h3><a href="graph-theory.html">Graph theory</a></h3><p>Graphs and trees · Walks and cycles · Planar and topological graphs · Coloring and extremal problems · Graph algorithms and invariants</p><a class="coverlink" href="graph-theory.html#summary">85% helpful · course summary →</a></article><article><h3><a href="combinatorics.html">Combinatorics</a></h3><p>Elementary counts · Partitions of sets and permutations · Integer partitions and series · Identities and structures · Group actions and probability</p><a class="coverlink" href="combinatorics.html#summary">90% helpful · course summary →</a></article><article><h3><a href="game-theory.html">Game theory</a></h3><p>Normal form and best response · Zero-sum play · Sequential and combinatorial games · Cooperation and collective choice · Matching and assignments</p><a class="coverlink" href="game-theory.html#summary">82.5% helpful · course summary →</a></article><article><h3><a href="college-geometry.html">College geometry</a></h3><p>Euclidean constructions · Projective and algebraic geometry · Polygons, lattices and symmetry · Curved geometries · Finite and alternative models</p><a class="coverlink" href="college-geometry.html#summary">77.5% helpful · course summary →</a></article><article><h3><a href="dynamical-systems.html">Dynamical systems and chaos</a></h3><p>Maps and stability · Families and bifurcations · Flows · Chaos and coding · Fractals and discrete dynamics</p><a class="coverlink" href="dynamical-systems.html#summary">82.5% helpful · course summary →</a></article><article><h3><a href="fourier-analysis.html">Fourier analysis and transforms</a></h3><p>Fourier series · Energy and convergence · Discrete spectra · Transforms and convolution · Eigenfunction expansions</p><a class="coverlink" href="fourier-analysis.html#summary">87.5% helpful · course summary →</a></article><article><h3><a href="logic.html">Mathematical logic</a></h3><p>Propositions and translation · Boolean normal forms · Proof systems · Quantification and models · Modal and metatheoretic reasoning</p><a class="coverlink" href="logic.html#summary">80% helpful · course summary →</a></article><article><h3><a href="theory-of-computation.html">Theory of computation</a></h3><p>Finite automata · Grammars and language families · Machines and computability · Complexity and reductions · Counting and verification</p><a class="coverlink" href="theory-of-computation.html#summary">75% helpful · course summary →</a></article><article><h3><a href="topology.html">Topology</a></h3><p>Topological and metric spaces · Continuity and compactness · Paths and homotopy · Cell complexes and surfaces · Homology</p><a class="coverlink" href="topology.html#summary">72.5% helpful · course summary →</a></article><article><h3><a href="differential-geometry.html">Differential geometry</a></h3><p>Geometry of curves · Geometry of surfaces · Curvatures · Connections and geodesics · Global geometry</p><a class="coverlink" href="differential-geometry.html#summary">77.5% helpful · course summary →</a></article><article><h3><a href="pde.html">Partial differential equations</a></h3><p>Classification and transport · Diffusion · Waves · Elliptic problems · Spectral methods</p><a class="coverlink" href="pde.html#summary">80% helpful · course summary →</a></article><article><h3><a href="financial-math.html">Financial mathematics</a></h3><p>Time value of money · Loans and investment decisions · Fixed income · Risk-neutral pricing · Planning and model risk</p><a class="coverlink" href="financial-math.html#summary">90% helpful · course summary →</a></article><article><h3><a href="optimisation.html">Optimisation</a></h3><p>Linear modeling · Discrete optimization · Smooth unconstrained optimization · Constrained optimization · Methods and sensitivity</p><a class="coverlink" href="optimisation.html#summary">80% helpful · course summary →</a></article></div></section><section id="range-method" class="catalog-group"><h2>Input ranges and slow cases</h2><p>The typical ranges on each course page are teaching estimates. Changing a matrix’s rank, a graph’s density, a pole’s location or an integer’s factors can matter more than increasing a single size parameter. Classroom-sized inputs run in well under a second.</p>
-<details open><summary>Inputs that took a second or more, or were stopped (17 families)</summary><p>Each family is one public call swept over a growing size, one run per size in a fresh process with a four-second budget and a 384 MiB memory cap. A refusal is the library declining an input it cannot handle exactly or within its guard. Times are from one machine and vary with hardware.</p><ul><li><code>symbolic.limit</code> · polynomial degree: size 128 took 1.0 s. <span class="muted">For n≥1, (x^n−1)/(x−1) tends to n at x=1.</span></li><li><code>stats.die.sumOf</code> · six-sided dice: size 100 took 2.0 s; time cutoff at size 250. <span class="muted">For a sum of n fair dice, E[X]=7n/2 and Var[X]=35n/12.</span></li><li><code>structures.symmetric.orderStatistics</code> · permuted points: library refusal at size 8 (RangeError: the group has more than 20000 elements). <span class="muted">Count every permutation by order; the histogram totals n! and contains one identity.</span></li><li><code>discrete.assignment</code> · rows and columns: time cutoff at size 32. <span class="muted">Unit diagonal and strictly larger off-diagonal costs force the unique identity assignment, cost n.</span></li><li><code>geo.countTopologies</code> · labeled points: library refusal at size 6 (GeoError: counting by preorders is limited to n ≤ 5 here (6 points have 209527 topologies)). <span class="muted">Compare the counts of labeled topologies with 1,4,29,355,6942,209527.</span></li><li><code>logic.countModels</code> · Boolean atoms: library refusal at size 24 (LogicError: a table over 24 atoms has 2^24 rows; use satisfiable() or valid() instead). <span class="muted">A disjunction of n distinct atoms is false in exactly one of its 2^n valuations.</span></li><li><code>chaos.logistic.orbit</code> · exact iterations: library refusal at size 18 (ChaosError: the exact orbit needs more than 200000 binary digits by step 16; use enclosedOrbit for long orbits). <span class="muted">At r=4 and x₀=1/3, compare with the unreduced integer recurrence p′=4p(q−p), q′=q².</span></li><li><code>chaos.cantor.stage</code> · construction depth: size 18 took 2.5 s. <span class="muted">At stage n the middle-thirds construction consists of exactly 2^n intervals.</span></li><li><code>analytic.sequence.nFor</code> · decimal tolerance exponent: library refusal at size 16 (AnalyticError: no index was found where the terms are within ε of the limit). <span class="muted">For |1/n|&lt;10^−d the first index is 10^d+1, including the strict-boundary case.</span></li><li><code>analytic.heat</code> · requested sine terms: size 16 took 1.5 s; time cutoff at size 32. <span class="muted">At x=1/2, t=1/10 a unit sine mode decays to exp(−π²/10). Test containment against the closed form to double precision. A loose tail bound at low order reduces usable precision.</span></li><li><code>analytic.fourier.exact</code> · partial-sum order: size 16 took 2.6 s; time cutoff at size 32. <span class="muted">For odd f(x)=x, every cosine coefficient vanishes, including the constant term.</span></li><li><code>finance.annuity</code> · payments: size 20,000 took 2.6 s. <span class="muted">At 5% per period a unit annuity-immediate has PV 20·(1−(20/21)^n).</span></li><li><code>finance.binomialTree</code> · time steps: library refusal at size 2,001 (FinanceError: an exact tree is limited to 2000 steps (its fractions grow with every step); use float: true for a quick preview). <span class="muted">A zero-strike European call on a non-dividend-paying stock is worth the spot. Exact factors satisfy d&lt;g&lt;u.</span></li><li><code>structures.cyclic.elementOrder</code> · group order: rss cutoff at size 10,000. <span class="muted">The element 2 of Z/n has order n/gcd(2,n).</span></li><li><code>analytic.spline</code> · equally spaced knots: size 200 took 1.6 s. <span class="muted">Natural cubic interpolation reproduces affine data at the midpoint between the first two knots.</span></li><li><code>finance.loan</code> · monthly payments: library refusal at size 1,200 (FinanceError: in period 1 the payment 0.50 does not cover the interest 0.50). <span class="muted">At 6% nominal annual interest with monthly payments, the unrounded level payment on 100 equals (1/2)·201^n/(201^n−200^n).</span></li><li><code>logic.recursive.examples.factorial.at</code> · natural-number argument: time cutoff at size 12. <span class="muted">Compare primitive-recursive factorial with the integer product 1⋯n.</span></li></ul></details>
+<details open><summary>Inputs that took a second or more, or were stopped (17 families)</summary><p>Each family is one public call swept over a growing size, one run per size in a fresh process with a four-second budget and a 384 MiB memory cap. A refusal is the library declining an input it cannot handle exactly or within its guard. Times are from one machine and vary with hardware.</p><ul><li><code>symbolic.limit</code> · polynomial degree: size 128 took 1.0 s. <span class="muted">For n≥1, (x^n−1)/(x−1) tends to n at x=1.</span></li><li><code>stats.die.sumOf</code> · six-sided dice: size 100 took 2.0 s; time cutoff at size 250. <span class="muted">For a sum of n fair dice, E[X]=7n/2 and Var[X]=35n/12.</span></li><li><code>structures.symmetric.orderStatistics</code> · permuted points: library refusal at size 8 (RangeError: the group has more than 20000 elements). <span class="muted">Count every permutation by order; the histogram totals n! and contains one identity.</span></li><li><code>discrete.assignment</code> · rows and columns: time cutoff at size 32. <span class="muted">Unit diagonal and strictly larger off-diagonal costs force the unique identity assignment, cost n.</span></li><li><code>geo.countTopologies</code> · labeled points: library refusal at size 6 (GeoError: counting by preorders is limited to n ≤ 5 here (6 points have 209527 topologies)). <span class="muted">Compare the counts of labeled topologies with 1,4,29,355,6942,209527.</span></li><li><code>logic.countModels</code> · Boolean atoms: library refusal at size 24 (LogicError: a table over 24 atoms has 2^24 rows; use satisfiable() or valid() instead). <span class="muted">A disjunction of n distinct atoms is false in exactly one of its 2^n valuations.</span></li><li><code>chaos.logistic.orbit</code> · exact iterations: library refusal at size 18 (ChaosError: the exact orbit needs more than 200000 binary digits by step 16; use enclosedOrbit for long orbits). <span class="muted">At r=4 and x₀=1/3, compare with the unreduced integer recurrence p′=4p(q−p), q′=q².</span></li><li><code>chaos.cantor.stage</code> · construction depth: size 18 took 2.5 s. <span class="muted">At stage n the middle-thirds construction consists of exactly 2^n intervals.</span></li><li><code>analytic.sequence.nFor</code> · decimal tolerance exponent: library refusal at size 16 (AnalyticError: no index was found where the terms are within ε of the limit). <span class="muted">For |1/n|&lt;10^−d the first index is 10^d+1, including the strict-boundary case.</span></li><li><code>analytic.heat</code> · requested sine terms: size 16 took 1.5 s; time cutoff at size 32. <span class="muted">At x=1/2, t=1/10 a unit sine mode decays to exp(−π²/10). Test containment against the closed form to double precision. A loose tail bound at low order reduces usable precision.</span></li><li><code>analytic.fourier.exact</code> · partial-sum order: size 16 took 2.6 s; time cutoff at size 32. <span class="muted">For odd f(x)=x, every cosine coefficient vanishes, including the constant term.</span></li><li><code>finance.annuity</code> · payments: size 20,000 took 2.6 s. <span class="muted">At 5% per period a unit annuity-immediate has PV 20·(1−(20/21)^n).</span></li><li><code>finance.binomialTree</code> · time steps: library refusal at size 2,001 (FinanceError: an exact tree is limited to 2000 steps (its fractions grow with every step); use float: true for a quick preview). <span class="muted">A zero-strike European call on a non-dividend-paying stock is worth the spot. Exact factors satisfy d&lt;g&lt;u.</span></li><li><code>structures.cyclic.elementOrder</code> · group order: memory cutoff at size 10,000. <span class="muted">The element 2 of Z/n has order n/gcd(2,n).</span></li><li><code>analytic.spline</code> · equally spaced knots: size 200 took 1.6 s. <span class="muted">Natural cubic interpolation reproduces affine data at the midpoint between the first two knots.</span></li><li><code>finance.loan</code> · monthly payments: library refusal at size 1,200 (FinanceError: in period 1 the payment 0.50 does not cover the interest 0.50). <span class="muted">At 6% nominal annual interest with monthly payments, the unrounded level payment on 100 equals (1/2)·201^n/(201^n−200^n).</span></li><li><code>logic.recursive.examples.factorial.at</code> · natural-number argument: time cutoff at size 12. <span class="muted">Compare primitive-recursive factorial with the integer product 1⋯n.</span></li></ul></details>
 <details><summary>Reproduced accuracy findings</summary><article><h3>Input contract · An integer can lose a digit before RatMath receives it</h3><p>The decimal integer 9007199254740993 supplied as a JavaScript Number has already become 9007199254740992. The Rational constructor refuses this unsafe Number. Supply a BigInt or an exact string. Converting a rounded Number back to BigInt preserves the earlier error.</p><p>Node v24.22.3 · <code>{"numberSeen":"9007199254740992","constructorResult":"Rational numerator must be a safe integer; use a string or bigint for exact values","fromString":"9007199254740993","fromBigInt":"9007199254740993"}</code></p><p>Bun 1.4.2 · <code>{"numberSeen":"9007199254740992","constructorResult":"Rational numerator must be a safe integer; use a string or bigint for exact values","fromString":"9007199254740993","fromBigInt":"9007199254740993"}</code></p></article><article><h3>Runtime limit · BigInt capacity depends on the runtime</h3><p>Bun 1.4.2 and Node both accepted 2^1048575 and 2^1048576. The latter shift failed on Bun 1.4.0. Core now declares Bun ≥1.4.2. Passing these two shifts only establishes a lower bound on capacity.</p><p>Node v24.22.3 · <code>["accepted","accepted"]</code></p><p>Bun 1.4.2 · <code>["accepted","accepted"]</code></p></article><article><h3>Fixed · The 20-atom model count passes</h3><p>The disjunction of 20 distinct atoms has 2²⁰−1 = 1048575 satisfying assignments. Both runtimes now return that count. Logic also removed the extra bit required by its earlier intermediate mask.</p><p>Node v24.22.3 · <code>"1048575"</code></p><p>Bun 1.4.2 · <code>"1048575"</code></p></article><article><h3>Fixed · Mixed-denominator mediants stay inside the interval</h3><p>Splitting [1/(−2),1/3] now gives a common endpoint 0/5. Both child intervals lie inside the parent.</p><p>Node v24.22.3 · <code>[["1/-2","0/5"],["0/5","1/3"]]</code></p><p>Bun 1.4.2 · <code>[["1/-2","0/5"],["0/5","1/3"]]</code></p></article><article><h3>Qualified · A density can carry unproven total mass</h3><p>On [0,1], (1+10⁻⁵⁰)cos(x)/sin(1) has mass 1+10⁻⁵⁰. The default result reports massProven=false and supplies its enclosure. Pass {requireExactMass:true} when a proof of unit mass is required. The strict option refuses this example.</p><p>Node v24.22.3 · <code>{"mass":"enclosure","massProven":false,"strict":"StatsError"}</code></p><p>Bun 1.4.2 · <code>{"mass":"enclosure","massProven":false,"strict":"StatsError"}</code></p></article><article><h3>Fixed · Large sample sizes preserve the exact ceiling</h3><p>At margin 10⁻⁹, σ=1 and 95% confidence, n and the ceilings of both bound endpoints now equal 3841458820694125959. The large result is a BigInt. Preserve that type during further calculations.</p><p>Node v24.22.3 · <code>["3841458820694125959","3841458820694125959","3841458820694125959"]</code></p><p>Bun 1.4.2 · <code>["3841458820694125959","3841458820694125959","3841458820694125959"]</code></p></article><article><h3>Fixed · Power at the null is handled explicitly</h3><p>For μ=μ₀, σ=1 and α=0.05, the continuous known-σ test has power 0.05 for every positive sample size. The planner returns the minimum n=1 for a target of 0.04.</p><p>Node v24.22.3 · <code>1</code></p><p>Bun 1.4.2 · <code>1</code></p></article><article><h3>Fixed · Bisection identifies the root selected by its trace</h3><p>For (x−1)(x−6)(x−9) on [0,10], the certificate now returns the root 1 inside the last displayed bracket. A sign-changing interval can still contain several roots.</p><p>Node v24.22.3 · <code>["1:1",0.9999847412109375,1.0000038146972656]</code></p><p>Bun 1.4.2 · <code>["1:1",0.9999847412109375,1.0000038146972656]</code></p></article><article><h3>Fixed · The verifier rejects a false tail index</h3><p>For aₙ=1/(1+(n−50)²) and ε=1/2, changing N to 1 now fails verification. The later term a₅₀=1 proves the modified claim false.</p><p>Node v24.22.3 · <code>false</code></p><p>Bun 1.4.2 · <code>false</code></p></article><article><h3>Fixed · The first-order checker rejects variable capture</h3><p>Equality substitution from x=a and ∀x P(a) to ∀x P(x) now produces errors. A two-element model with x assigned to a and P true only of a refutes the conclusion.</p><p>Node v24.22.3 · <code>"errors"</code></p><p>Bun 1.4.2 · <code>"errors"</code></p></article><article><h3>Fixed · A display name no longer identifies a dynamical family</h3><p>The custom identity map named “logistic” no longer receives the r=4 logistic exponent. The closed-form helper refuses the unrecognized formula. For the identity, log|f′|=0.</p><p>Node v24.22.3 · <code>{"error":"ChaosError","message":"no closed form for the invariant density of this map is known here; pass { distribution, interval } to lyapunovExponent yourself"}</code></p><p>Bun 1.4.2 · <code>{"error":"ChaosError","message":"no closed form for the invariant density of this map is known here; pass { distribution, interval } to lyapunovExponent yourself"}</code></p></article><article><h3>Fixed · Invalid boundary counts are rejected</h3><p>Euler characteristic 2 with orientability true and −2 boundary circles now raises GeoError. The boundary count must be a nonnegative integer.</p><p>Node v24.22.3 · <code>{"error":"GeoError","message":"the number of boundary circles is a whole number, 0 or more; got -2"}</code></p><p>Bun 1.4.2 · <code>{"error":"GeoError","message":"the number of boundary circles is a whole number, 0 or more; got -2"}</code></p></article><article><h3>Open · Very large clock durations can lose whole seconds</h3><p>Adding 9007199254740993 seconds to midnight returns second 27392 of the day. Exact reduction modulo 86400 gives 27393. ClockTime converts the duration to Number before wrapping. For huge durations, reduce with BigInt before constructing a classroom clock.</p><p>Node v24.22.3 · <code>[27392,27393]</code></p><p>Bun 1.4.2 · <code>[27392,27393]</code></p></article><article><h3>Open · Two distinct categorical tuples can merge</h3><p>A uniform table on the two arrays [‘a,sb’,‘c’] and [‘a’,‘b,sc’] should give each probability 1/2. The table reports one outcome with probability 1 because the composite string keys collide. Use unambiguous scalar IDs for such labels. Ordinary numeric dice faces have distinct keys.</p><p>Node v24.22.3 · <code>[1,"1","1"]</code></p><p>Bun 1.4.2 · <code>[1,"1","1"]</code></p></article></details></section><details><summary>Examples, software and verification</summary><p>The guide adapts the Shelf Course Test and adds classroom problems on reasoning, modeling and boundary cases. Related courses share selected examples. Course ratings count one focal problem per day. Each displayed calculation ran against the integrated checkout. Expected values, stored predicates or numerical tolerances check the displayed examples. A passing numerical check establishes agreement on that input. Proofs and modeling choices are explained in the worked solutions.</p>
-<p>Package versions: core 0.12.0 (commit 4e8c3f5), algebraic 0.1.0 (commit 04a0898), analytic 0.1.0 (commit 08d78e7), linalg 0.1.0 (commit 77cf842), graphics 0.1.0 (commit 17713ff), structures 0.5.0 (commit 0eabfd2), symbolic 0.2.0 (commit decb4bf), complex 0.3.0 (commit 180da31), discrete 0.3.0 (commit 94d099a), stats 0.3.0 (commit 8f9d83c), numtheory 0.3.0 (commit e340cee), logic 0.2.0 (commit 29a99e9), chaos 0.3.0 (commit a0dd13b), geo 0.4.0 (commit f147654), finance 0.2.0 (commit 4d9d4e8).</p><p><a href="https://github.com/ratmath/shelf">Shelf source</a> · <a href="https://github.com/ratmath/ratmath#workspace-setup">Set up the packages</a></p></details></main></body></html>
+<p>Package versions: core 0.12.1, algebraic 0.1.0, analytic 0.1.0, linalg 0.1.0, graphics 0.1.0, structures 0.5.0, symbolic 0.2.0, complex 0.3.0, discrete 0.3.0, stats 0.3.0, numtheory 0.3.0, logic 0.2.0, chaos 0.3.0, geo 0.4.0, finance 0.2.0.</p><p><a href="https://github.com/ratmath/shelf">Shelf source</a> · <a href="https://github.com/ratmath/ratmath#workspace-setup">Set up the packages</a></p></details><footer class="sitelinks"><a href="index.html">Course guide</a> · <a href="../index.html">The Shelf</a> · <a href="https://github.com/ratmath/shelf">GitHub</a> · <a href="https://ratmath.com/">ratmath.com</a></footer></article></main></div>
+</body></html>

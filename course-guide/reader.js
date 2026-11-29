@@ -63,7 +63,7 @@
   document.addEventListener("click", async (event) => {
     const button = event.target.closest("[data-copy]");
     if (!button) return;
-    const code = button.parentElement.nextElementSibling;
+    const code = button.nextElementSibling;
     try {
       await navigator.clipboard.writeText(code.textContent);
       button.textContent = "Copied";
