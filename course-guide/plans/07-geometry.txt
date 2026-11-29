@@ -6,7 +6,7 @@ Polygons and circles :: Relate angles, arcs, chords and tangent segments. :: 4 1
 Measurement and constructions :: Build perpendiculars, locate centres and compute areas and volumes. :: 15 18 19 05.16 05.17 04.16 f g
 Proof and applications :: Supply missing hypotheses, select congruence criteria and justify constructions. :: 20 28.01 28.02 28.09 28.10 h i j
 Congruence criteria :: Do two angles and the included side determine a triangle up to congruence? :: Yes, for a nondegenerate triangle. Place the side, draw rays making the prescribed angles and use their intersection. Reflection gives a congruent copy.
-Parallel slopes :: A line has slope −2/3. What slope does a perpendicular nonvertical line have? :: The product of the two slopes is −1, so take the negative reciprocal. :: =-1/(-2/3) :: 3/2
+Perpendicular slopes :: A line has slope −2/3. What slope does a perpendicular nonvertical line have? :: The product of the two slopes is −1, so take the negative reciprocal. :: =-1/(-2/3) :: 3/2
 Ambiguous triangles :: Can two sides and a nonincluded angle determine two different triangles? :: Yes. With A = 30°, a = 7 and b = 10, the altitude b sin A = 5 is below a, while a is below b. The opposite vertex can lie at either intersection with the ray.
 Intersecting chords :: Chord segments of lengths 3 and 8 meet segments of lengths 4 and x. Find x. :: The products of segments on each chord agree. :: =3*8/4 :: 6
 Exterior angles :: A convex polygon has five equal exterior turning angles. What is one turn? :: A complete boundary traversal turns through 360°. :: =360/5 :: 72

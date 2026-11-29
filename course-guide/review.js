@@ -168,7 +168,7 @@ export const revisions = {
     role: "Identify the group presented by each output: one free generator, two commuting free generators, or one generator with square one.",
   },
   34.19: {
-    a: "On this spherical patch the area integral is cos(1)−cos(2). The two meridians are geodesics; the two parallels contribute a total signed geodesic curvature cos(2)−cos(1). Four right-angle exterior turns sum to 2π. Their sum is 2π, as required for a disk.",
+    a: "On this spherical patch the area integral is cos(1)−cos(2). The two meridians are geodesics; the two parallels contribute a total signed geodesic curvature cos(2)−cos(1). Four right-angle exterior turns sum to 2π. The curvature and geodesic-curvature terms cancel, so the total is 2π, as required for a disk.",
     role: "Orient the boundary consistently, include the corner turns and compare both sides. The Boolean output records agreement for this patch.",
   },
   "06.02": {

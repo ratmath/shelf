@@ -1,6 +1,8 @@
 # ratmath
 
-This release exports [RatMath Core](https://ratmath.com/core/) for exact integers, fractions and rational intervals. The course guides import subject libraries such as `@ratmath/stats` directly from the linked umbrella workspace. The [Shelf catalogue](https://ratmath.com/shelf/) lists the available libraries.
+All of RatMath in one import: [RatMath Core](https://ratmath.com/core/) (exact
+integers, fractions and rational intervals) and the subject libraries of the
+[RatMath Shelf](https://ratmath.com/shelf/), each under its own name.
 
 ```sh
 npm install ratmath
@@ -145,37 +147,23 @@ arithmetic with `=` to use Core's R tag or prefix a calculation with `~ ` for
 partial assistance. `course-guide/review.js` keeps classroom variants and
 mathematical qualifications together. Regenerate the checked-in HTML after edits.
 
-The input-range section on each day includes the course’s estimated problem scale,
-a focal check, and applicable package fixtures and scaling measurements. The
-directory includes all workload results, observed wrong answers and runtime
-limits. Exact package revisions and machine details are in
-`course-guide/ranges/measurements.json`. The build uses committed measurements
-so an ordinary documentation rebuild preserves the published benchmark numbers.
-
-To recollect the evidence, run the following from this checkout. The scaling
-controller needs Linux and Node. The arithmetic oracle uses Python 3's standard
-library. Package-test observation uses the umbrella's TypeScript and Bun.
-`BUN_BIN` can name a Bun executable outside PATH.
+Each day's input-range section gives the course's typical problem scale and,
+where they apply, package-test inputs, implementation guards and open accuracy
+notes. The pages show no timings. The directory page lists only the input
+families that took a second or more or were stopped (time, memory or a library
+refusal), read from the size sweeps in `course-guide/ranges/measurements.json`.
+To refresh those sweeps and the other evidence, run from this checkout (the
+scaling controller needs Linux and Node; package-test observation uses the
+umbrella's TypeScript and Bun, and `BUN_BIN` can name a Bun outside PATH):
 
 ```sh
-node scripts/measure-course-ranges.js
-node scripts/measure-course-examples.js
-node scripts/measure-dice-storage.js
+node scripts/measure-course-ranges.js      # optionally name workloads, e.g. dice tuples
 node scripts/collect-course-range-tests.js
 node scripts/check-classroom-core.js
 node scripts/check-course-range-findings.js
 bun scripts/check-course-range-findings.js
 node scripts/build-course-guide.js
 ```
-
-The separate dice-storage comparison tests a larger 3 GiB V8 old-space budget
-with a 4 GiB process RSS guard. To export measured runs and one evidence row
-per lesson as CSV, use `node scripts/export-course-ranges.js <directory>`.
-
-You can pass workload names such as `dice tuples` to the scaling controller to
-refresh selected families against the same package revisions. All timing rows
-are single observations. The benchmark table records cutoffs and refusals as
-well as verified outputs.
 
 ### PDFs of the docs
 
