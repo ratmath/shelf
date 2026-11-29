@@ -50,6 +50,10 @@
       "types": "./complex.d.ts",
       "default": "./complex.js"
     },
+    "./complex/cayley": {
+      "types": "./complex/cayley.d.ts",
+      "default": "./complex/cayley.js"
+    },
     "./chaos": {
       "types": "./chaos.d.ts",
       "default": "./chaos.js"
@@ -98,6 +102,7 @@
     "geo.d.ts",
     "complex.js",
     "complex.d.ts",
+    "complex/",
     "chaos.js",
     "chaos.d.ts",
     "stats.js",

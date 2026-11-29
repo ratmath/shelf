@@ -55,6 +55,13 @@ test("each library is its own namespace, three ways in, never a copy", async () 
   }
 });
 
+test("ratmath/complex/cayley is @ratmath/complex/cayley", async () => {
+  const lib = await import("@ratmath/complex/cayley");
+  const sub = await import("../complex/cayley.js");
+  expect(Object.keys(lib).length).toBeGreaterThan(0);
+  for (const key of Object.keys(lib)) expect(sub[key]).toBe(lib[key]);
+});
+
 test("no library name hides a Core name", () => {
   for (const name of LIBS) expect(name in Core).toBe(false);
 });

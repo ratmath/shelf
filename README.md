@@ -29,6 +29,7 @@ different libraries. `Ratmath.shelf` lists all fourteen.
 | `import { R, Rational, core } from "ratmath"` | Just the names you use. |
 | `import Ratmath from "ratmath"` | A plain frozen object with everything. Handy in scripts and notebooks; bundlers keep all of it. |
 | `import { Matrix } from "ratmath/linalg"` | One library only: `ratmath/core`, `ratmath/linalg`, `ratmath/stats`, and so on. |
+| `import { cayleyDickson } from "ratmath/complex/cayley"` | complex's Cayley–Dickson numbers (quaternions, octonions), as `@ratmath/complex/cayley`. |
 | `<script src="https://cdn.jsdelivr.net/npm/ratmath/dist/ratmath.global.js">` | A global `Ratmath` in a page with no build step. |
 
 All of these hand out the libraries' own objects, never copies, so a

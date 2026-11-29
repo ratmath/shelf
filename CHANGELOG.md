@@ -6,7 +6,8 @@
   `.analytic`, `.chaos`, `.complex`, `.discrete`, `.finance`, `.geo`,
   `.graphics`, `.linalg`, `.logic`, `.numtheory`, `.stats`, `.structures` and
   `.symbolic`, in the default object and the browser global too, and each at
-  its own subpath (`ratmath/linalg`, ...). They are the libraries' own objects,
+  its own subpath (`ratmath/linalg`, ...), plus
+  `ratmath/complex/cayley`. They are the libraries' own objects,
   never copies, and all share one Core.
 - Core 0.12 (`^0.12.0`): `ratmath` now follows Core's minor version. Core 0.12
   returns Integers from `round`/`floor`/`ceil`/`trunc` and rounds half up by

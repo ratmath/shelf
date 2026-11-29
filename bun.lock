@@ -5,7 +5,21 @@
     "": {
       "name": "ratmath",
       "dependencies": {
-        "@ratmath/core": ">=0.12.0",
+        "@ratmath/algebraic": "^0.1.0",
+        "@ratmath/analytic": "^0.1.0",
+        "@ratmath/chaos": "^0.3.0",
+        "@ratmath/complex": "^0.3.0",
+        "@ratmath/core": "^0.12.0",
+        "@ratmath/discrete": "^0.3.0",
+        "@ratmath/finance": "^0.2.0",
+        "@ratmath/geo": "^0.4.0",
+        "@ratmath/graphics": "^0.1.0",
+        "@ratmath/linalg": "^0.1.0",
+        "@ratmath/logic": "^0.2.0",
+        "@ratmath/numtheory": "^0.3.0",
+        "@ratmath/stats": "^0.3.0",
+        "@ratmath/structures": "^0.5.0",
+        "@ratmath/symbolic": "^0.2.0",
       },
       "devDependencies": {
         "katex": "0.19.1",
@@ -19,7 +33,35 @@
 
     "@pdf-lib/upng": ["@pdf-lib/upng@1.0.1", "", { "dependencies": { "pako": "^1.0.10" } }, "sha512-dQK2FUMQtowVP00mtIksrlZhdFXQZPC+taih1q4CvPZ5vqdxR/LKBaFg0oAfzd1GlHZXXSPdQfzQnt+ViGvEIQ=="],
 
+    "@ratmath/algebraic": ["@ratmath/algebraic@0.1.0", "", { "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-T32WEEhAbnddSlv75UKeU0HWc2EgmtKphsR+8aRDhkH2t9I6l8VeW+KH5GLoeeDA0jILDJn8/WS9nrr2QjXodQ=="],
+
+    "@ratmath/analytic": ["@ratmath/analytic@0.1.0", "", { "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-1gXdyncd0LGiasakQn3Q2KYAnHj8y4+7jIOzxAgixRZKQpJZ3KMO4S7f/cDWerp60Im/9C0kAN24aaFMKGVqXg=="],
+
+    "@ratmath/chaos": ["@ratmath/chaos@0.3.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0", "@ratmath/analytic": "^0.1.0", "@ratmath/complex": "^0.3.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-cM/3iCfP3ezuk8IJETH+IgBdQFmy+BudiAV2BnAojPQik/lRsJnlR9hkgH9AN7fz+GsoFQJWJwove07VFhYpqA=="],
+
+    "@ratmath/complex": ["@ratmath/complex@0.3.0", "", { "dependencies": { "@ratmath/analytic": "^0.1.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-Tr6NR1fJB5nFY8DOrubDpVGhz7MDVYfEsEtYIlO3zvRNL/kNEnIDAoE3VyLeyMiav3vvUrxnu0uLFxCmX5QTcA=="],
+
     "@ratmath/core": ["@ratmath/core@0.12.0", "", {}, "sha512-OawO/pKtirVhq4/id9UuX+XFz98Ud2UdkJaaW8MTQSg6bHUycd4Wl59ChEDgczqVcVhxyGY/me4F1gnLpaprWw=="],
+
+    "@ratmath/discrete": ["@ratmath/discrete@0.3.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0", "@ratmath/logic": "^0.2.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-TgGKCW4XKdH6/hGCfX8dah2dJGLkPyd3jedumzZmYhJMF2aQI/n4sMEV6hV9edxFYad7hP87RtOsadiuS2YXhw=="],
+
+    "@ratmath/finance": ["@ratmath/finance@0.2.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0", "@ratmath/analytic": "^0.1.0", "@ratmath/discrete": "^0.3.0", "@ratmath/stats": "^0.3.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-/1TeJB13fOgqkpBpuZ8oHNqM8hIpLF9XNZRzGzq2dc/JGwuCzCbhxnXl1xY4El1gcsVRJUr1cpXVBJMyPDwMqQ=="],
+
+    "@ratmath/geo": ["@ratmath/geo@0.4.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0", "@ratmath/analytic": "^0.1.0", "@ratmath/graphics": "^0.1.0", "@ratmath/structures": "^0.5.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-QFFATBEJH4H8lLR5PrBQuUITIi8TfBo0IlJKa1o/kA/crLJt0aMlWqRnvxYcTatCNI/iloO3Z1PF1FcVtYq7ug=="],
+
+    "@ratmath/graphics": ["@ratmath/graphics@0.1.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0", "@ratmath/analytic": "^0.1.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-nHKuPPskj48MmhplpbhujHWabM9J1H7BOvEiGQyg//c3UfK7AyGcqWFD6MyhmxSFec1knFZAbRZPRETmQMEFEg=="],
+
+    "@ratmath/linalg": ["@ratmath/linalg@0.1.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-Mbr/QA5v6WiuYzD1nvZuL4zUDAyc2UiuO0v6cJ1aRhK2ffD8w+/uhrsz4a8BC+Rw4tjA2rzivNriEJdia8vUlQ=="],
+
+    "@ratmath/logic": ["@ratmath/logic@0.2.0", "", { "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-7aynr/CyMKXtLV8m+xQLFCsZ4LRgP8II6DLCwACaAvPE+nP6RPBVB4qCuMUlqiIsQnUM9jUxwkb/a+fjDXKAcQ=="],
+
+    "@ratmath/numtheory": ["@ratmath/numtheory@0.3.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-IPN+vOGt4XwyPPPbt9vJ4xykkQPJlZhBHWrIoTvj2vRLN+2enQko/FCw6r6oDDentp0aPKQjv+6eldgeIDuggQ=="],
+
+    "@ratmath/stats": ["@ratmath/stats@0.3.0", "", { "dependencies": { "@ratmath/analytic": "^0.1.0", "@ratmath/discrete": "^0.3.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-R4Tu8MsIJDDhy2Co/v/Q77xIT3hKGDzL3ruMfBvMDdnE515vZGUSGrcYDF91tTezvk1fEaZupB+W9Zlsf287yA=="],
+
+    "@ratmath/structures": ["@ratmath/structures@0.5.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-zY0+z2ylj3DaWlB35EZNSn7pVpKedXrmImsfyc63DQUmhtu8z1G9+9lIsRbH7HPrkx7Po2//3wn2tq4P/aq7eQ=="],
+
+    "@ratmath/symbolic": ["@ratmath/symbolic@0.2.0", "", { "dependencies": { "@ratmath/algebraic": "^0.1.0", "@ratmath/analytic": "^0.1.0", "@ratmath/structures": "^0.5.0" }, "peerDependencies": { "@ratmath/core": ">=0.12.0" } }, "sha512-T/CaaACEzZDXNz0pUr+IcpFcXth7GVZ4Hi7DABjhnGXSeYOB0r82DF8mYA58vy+R7YvRmxk60hwFreEtKaeqOQ=="],
 
     "commander": ["commander@15.1.0", "", {}, "sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ=="],
 
