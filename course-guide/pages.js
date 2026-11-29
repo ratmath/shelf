@@ -138,7 +138,7 @@ export function catalog(courses, versions) {
   return frame(
     "Course directory",
     `<div class="catalogintro"><p class="kicker">Mathematics · teaching and practice</p><h1>Course guide</h1><p class="lead">Explore 40 lectures and problem sets per course, from counting collections to undergraduate proofs. Each day pairs a worked example with a RatMath calculation or a hand solution.</p></div>
-<nav class="levels" aria-label="Course levels">${levels.map((l, i) => `<a href="#level-${i}">${esc(l)}</a>`).join("")}<a href="#range-method">Input ranges and limits</a></nav>
+<nav class="levels" aria-label="Course levels">${levels.map((l, i) => `<a href="#level-${i}">${esc(l)}</a>`).join("")}<a href="#range-method">Slow inputs</a></nav>
 ${levels.map(section).join("")}${rangeCatalog()}<details><summary>Examples, software and verification</summary><p>The guide adapts the Shelf Course Test and adds classroom problems on reasoning, modeling and boundary cases. Related courses share selected examples. Course ratings count one focal problem per day. Each displayed calculation ran against the integrated checkout. Expected values, stored predicates or numerical tolerances check the displayed examples. A passing numerical check establishes agreement on that input. Proofs and modeling choices are explained in the worked solutions.</p>
 <p>Package versions: ${Object.entries(versions)
       .map(([n, v]) => esc(n + " " + v))

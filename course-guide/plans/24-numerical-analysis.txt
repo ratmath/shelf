@@ -1,4 +1,4 @@
-Preview values are convenient for exploring an algorithm; exact references help separate discretization from roundoff. The pinned bisection routine can report another root when an initial bracket contains several. Isolate the target before trusting its error column.
+Preview values are convenient for exploring an algorithm; exact references help separate discretization from roundoff. Bisection reports a root inside its final bracket. When the initial bracket contains several roots that may not be the one intended, so isolate the target before trusting its error column.
 Expose working precision, iteration history, residual, step size and a proven bound separately. Make absolute and relative error explicit and let students compare two mesh sizes.
 Arithmetic and conditioning :: Decode binary floats, identify cancellation and distinguish residual from forward error. :: 1 2 19 14.03 11.14 a b c
 Nonlinear equations :: Select a bracket, estimate convergence order and establish a contraction. :: 3 4 5 6 11.15 23.19 d e

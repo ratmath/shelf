@@ -9,7 +9,7 @@ Terminal angles :: Find the least nonnegative angle coterminal with −510°. ::
 Arc speed :: A wheel of radius 3 m spins through 2 radians per second. What is its rim speed? :: Linear speed equals radius times angular speed in radians per second. :: =3*2 :: 6
 Vector components :: A displacement is 3 units east and 4 north. What is its length? :: The components are perpendicular. :: algebraic.sqrt(3*3+4*4).toRational() :: 5
 Vertical asymptotes :: Does every denominator zero create a vertical asymptote? :: No. The factor at x=1 in (x²−1)/(x−1) cancels. The graph approaches 2 there.
-Log scales :: On a base-ten logarithmic axis, what factor separates readings 2 and 5? :: Divide 10⁵ by 10². :: =10^(5-2) :: 1000
+Log scales :: On a base-ten logarithmic axis, two points sit at positions 2 and 5, that is at 10² and 10⁵. What factor separates the values they mark? :: Equal steps on the axis are equal factors. Divide 10⁵ by 10². :: =10^(5-2) :: 1000
 Parabola from focus :: Describe the set equidistant from (0,1) and the line y = −1. :: Equate squared distances x²+(y−1)² = (y+1)² to obtain y=x²/4.
 Tracing direction :: The curve (cos t, sin t) starts at (1,0). Which way does it travel as t increases from zero? :: The initial velocity is (0,1), so the path moves counterclockwise.
 Average rate of change :: Find the average change per unit x of x² on [2,5]. :: Use the secant slope, subtracting outputs and dividing by the input change. :: =(5^2-2^2)/(5-2) :: 7

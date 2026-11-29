@@ -107,12 +107,11 @@ export async function curriculum(root) {
         }
         if (!ex) throw Error("Missing " + key);
         if (!checked.has(key)) {
-          let module, result, exampleMs;
+          let module, result;
           if (ex.code) {
             module = exampleModule(ex.code, scope);
             const localScope = Object.fromEntries(module.names.map((n) => [n, scope[n]]));
             const run = await runCode(ex.code, localScope);
-            exampleMs = run.ms;
             module.src = printableProgram(ex.code, module.imports, run);
             result = judge(ex, run);
             if (!run.error && ex.check?.reference && !agreesAtPrecision(run.value, ex.check.reference))
@@ -126,7 +125,7 @@ export async function curriculum(root) {
               : ex.role || ex.partial || result.verdict === "partial"
                 ? "assisted"
                 : "direct";
-          checked.set(key, { ...ex, key, module, result, rating, exampleMs });
+          checked.set(key, { ...ex, key, module, result, rating });
         }
         c.days.push({ ...checked.get(key), unit, number: c.days.length + 1 });
       }
