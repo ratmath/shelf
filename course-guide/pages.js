@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { courseRanges, lessonRange, rangeCatalog } from "./ranges/presentation.js";
 import { howTo } from "./how-to.js";
 import katex from "katex";
-import { escapeHtml as esc, unescapeHtml } from "../scripts/docs-kit.js";
+import { escapeHtml as esc, unescapeHtml, runboxHtml } from "../scripts/docs-kit.js";
 
 const stylesheet = readFileSync(new URL("./guide.css", import.meta.url), "utf8");
 const navigation = readFileSync(new URL("./reader.js", import.meta.url), "utf8");
@@ -35,12 +35,31 @@ function tally(c) {
 }
 const dayLink = (d) => `<a href="#${id(d.number)}"><span>Day ${d.number}</span> ${esc(d.topic)}</a>`;
 const rating = (d) => `<span class="tag ${d.rating}">${labels[d.rating]}</span>`;
+// Shared Shelf assets: style.css for the look, ratmath.js (every library) and runbox.js for runnable code.
+// The ?v= stamp is the one docs:build wrote into site.js, so run docs:build before this build.
+const assetVersion = /ratmath\.js\?v=([0-9a-f]+)/.exec(readFileSync(new URL("../docs/assets/site.js", import.meta.url), "utf8"))?.[1];
+if (!assetVersion) throw Error("docs/assets/site.js has no ratmath.js?v= stamp; run bun run docs:build first");
+const asset = (f) => `../assets/${f}?v=${assetVersion}`;
+// Lessons run in the browser against the Shelf bundle: every library under its name, Core's names at the top, and units.
+const runner = `import { mountRunboxes } from "${asset("runbox.js")}";
+const A = await import("${asset("ratmath.js")}");
+const scope = {};
+for (const [k, v] of Object.entries(A)) if (k !== "default" && k !== "Ratmath") scope[k] = v;
+mountRunboxes(document, { scope });
+document.documentElement.dataset.runboxes = "ready";`;
 function frame(title, body, reader = false) {
   return `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)} · RatMath Course Guide</title><style>${stylesheet}</style></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap mast"><a class="wordmark" href="https://ratmath.com/shelf/">RatMath <span>Shelf</span></a><a href="index.html">Course guide</a></div></header>
-<main class="wrap" id="main">${body}</main>${reader ? "<script>" + navigation + "</script>" : ""}</body></html>\n`;
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)} · RatMath Course Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="${asset("style.css")}"><style>${stylesheet}</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="shell">
+<aside><header class="brand"><a href="../index.html"><div class="mark">RatMath <span>shelf</span></div></a><small>Course guide</small></header>
+<nav class="guide-links" aria-label="Site"><a href="index.html"${reader ? "" : ' class="on"'}>All courses</a><a href="../course-test/index.html">Course Test</a><a href="../using.html">Using it all</a><a href="../index.html">The Shelf</a></nav></aside>
+<main id="main"><article class="wide">${body}<footer class="sitelinks"><a href="index.html">Course guide</a> · <a href="../index.html">The Shelf</a> · <a href="https://github.com/ratmath/shelf">GitHub</a> · <a href="https://ratmath.com/">ratmath.com</a></footer></article></main></div>
+${reader ? "<script>" + navigation + "</script><script type=\"module\">" + runner + "</script>" : ""}</body></html>
+`;
 }
 
 function summary(c) {
@@ -84,11 +103,11 @@ function usage(d) {
   const output = esc(d.result.out);
   const result =
     output.length > 440
-      ? `<details><summary>Show full computed output</summary><pre class="output">${output}</pre></details>`
-      : `<pre class="output">${output}</pre>`;
+      ? `<details><summary>Show full checked output</summary><pre class="output" data-norun>${output}</pre></details>`
+      : `<pre class="output" data-norun>${output}</pre>`;
   return `<h3>${d.module.packages.length ? "Using RatMath" : "JavaScript demonstration"}</h3><p>${esc(note)}</p>
-<div class="codehead"><span>JavaScript module</span><button type="button" data-copy>Copy example</button></div><pre class="source"><code>${esc(d.module.src)}</code></pre>
-<p class="outlabel">Checked output</p>${result}<details class="runhelp"><summary>Run this example locally</summary><p>Use the integrated RatMath workspace with the subject packages linked. Save this example as <code>lesson.mjs</code> in its root and run <code>node lesson.mjs</code>. The guide formats library objects as mathematical values. Your console may also print their fields or JavaScript type suffixes.</p><p><a href="https://github.com/ratmath/ratmath#workspace-setup">Workspace setup instructions</a></p></details>`;
+${runboxHtml(d.code, { title: "Run it", lib: "every RatMath library" })}
+<p class="outlabel">Checked output</p>${result}<details class="module"><summary>Run it with Node</summary><p>Install the libraries with <code>npm install ratmath</code>, save this as <code>lesson.mjs</code> and run <code>node lesson.mjs</code>. Your console may print library objects with their fields rather than as mathematical values.</p><button type="button" class="ghost" data-copy>Copy</button><pre class="source" data-norun>${esc(d.module.src)}</pre></details>`;
 }
 
 function lesson(c, d) {

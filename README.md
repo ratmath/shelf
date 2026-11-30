@@ -114,10 +114,10 @@ The [November 2026 QA follow-up](course-guide/qa-core-0.12.md) gives checked rev
 Open [the course directory](docs/course-guide/index.html) and choose a course.
 Each HTML file contains its summary and all 40 lessons. Previous and Next, the
 lecture selector and the arrow keys change days. A fragment such as
-`real-analysis.html#day-28` links directly to a lesson. Each course file embeds its
-navigation, styling and typeset equations and can be shared on its own. Keep
-the course files beside the directory page to browse the full collection offline.
-Copyable examples run as ES modules in the linked umbrella workspace.
+`real-analysis.html#day-28` links directly to a lesson. The pages use the
+Shelf stylesheet and bundle in `docs/assets/`: each lesson's code sits in a
+runnable box with every library in scope, and "Run it with Node" gives the same
+example as a module that imports from `ratmath` (`npm install ratmath`).
 
 The summaries count each focal problem once. Direct and assisted problems both
 count toward the helpful percentage. The summary also shows the direct share,
@@ -125,17 +125,19 @@ the number worked by hand, and course-specific calculator suggestions. Some
 courses revisit problems from neighboring courses. These percentages describe
 the selected syllabi.
 
-From this Shelf checkout in the prepared umbrella workspace:
+From this checkout, after `bun install` (the published packages from npm):
 
 ```sh
+bun run docs:build                 # first: the pages link the bundle by its ?v= stamp
 bun run course-guide
 CHROMIUM_BIN=/usr/bin/chromium bun run course-guide:test
 ```
 
-Set `RATMATH_ROOT` to use a different prepared umbrella checkout. The updated guide was checked against umbrella revision `dbdb118` with Core 0.12.0 and Bun 1.4.2. The build checks every distinct
-executable problem before writing the pages. The browser check exercises all
-day views, local links used for navigation, phone layouts and the copyable
-programs with their actual package imports.
+Set `RATMATH_ROOT` to build against another directory whose `node_modules`
+holds the libraries (an umbrella checkout, to try unreleased changes). The
+build runs every distinct example before writing the pages. The browser check
+exercises all day views, navigation links, phone layouts, every code box
+against the browser bundle, and the Node modules with their actual imports.
 
 Edit the matching file under `course-guide/plans/` to change a syllabus.
 The first two lines discuss package usability and calculator design. The next

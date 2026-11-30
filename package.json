@@ -146,7 +146,7 @@
     "url": "https://github.com/ratmath/shelf/issues"
   },
   "dependencies": {
-    "@ratmath/core": "^0.12.0",
+    "@ratmath/core": "^0.12.1",
     "@ratmath/algebraic": "^0.1.0",
     "@ratmath/analytic": "^0.1.0",
     "@ratmath/discrete": "^0.3.0",

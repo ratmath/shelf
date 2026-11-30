@@ -6,7 +6,7 @@ import { pathToFileURL } from "node:url";
 import { chromium } from "playwright-core";
 import { show, ratmathFormat } from "../docs/assets/runbox.js";
 
-const root = resolve(process.env.RATMATH_ROOT ?? "../..");
+const root = resolve(process.env.RATMATH_ROOT ?? ".");
 const dir = resolve("docs/course-guide");
 const files = readdirSync("course-test")
   .filter((f) => /^\d+-.*\.js$/.test(f))
@@ -19,7 +19,8 @@ const browser = await chromium.launch({
 });
 const cache = new Map(),
   errors = [];
-let lessons = 0;
+let lessons = 0,
+  runs = 0;
 mkdirSync(join(root, "tmp"), { recursive: true });
 const tmp = mkdtempSync(join(root, "tmp", "course-guide-check-"));
 try {
@@ -28,6 +29,10 @@ try {
   await page.route("**/*", async (route) => {
     const url = new URL(route.request().url());
     const name = url.pathname.slice(1);
+    // Web fonts are optional styling; the check runs offline.
+    if (/^fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) return route.abort();
+    // The shared Shelf assets (style.css, ratmath.js, runbox.js) sit beside the guide.
+    if (url.origin === origin && /^assets\/[\w.-]+$/.test(name)) return route.fulfill({ path: resolve("docs", name) });
     if (url.origin !== origin || ![...files, "index.html"].includes(name)) {
       errors.push("Unexpected request " + url);
       return route.abort();
@@ -40,6 +45,31 @@ try {
     assert(catalog.includes('href="' + file + '"'));
     await page.goto(origin + "/" + file);
     assert.equal(await page.locator(".panel:visible").getAttribute("id"), "summary");
+    // Every lesson's code box runs in the browser against the Shelf bundle and shows the checked output.
+    await page.waitForFunction(() => document.documentElement.dataset.runboxes === "ready", null, { timeout: 60000 });
+    const boxErrors = await page.evaluate(async () => {
+      const bad = [];
+      const norm = (t) => t.replace(/\s+/g, " ").trim();
+      for (const day of document.querySelectorAll(".lesson")) {
+        const box = day.querySelector(".runbox");
+        if (!box) continue;
+        await box.runCode(box.querySelector("textarea").value);
+        const out = box.querySelector(".runbox-out");
+        const err = out.querySelector(".rb-error");
+        if (err) {
+          bad.push(day.id + " " + err.textContent);
+          continue;
+        }
+        const value = out.querySelector(".rb-value");
+        if (value) value.querySelector(".rb-type")?.remove();
+        const shown = value ? value.textContent : [...out.querySelectorAll(".rb-print")].map((p) => p.textContent).join("\n");
+        const checked = day.querySelector(".output").textContent;
+        if (norm(shown) !== norm(checked)) bad.push(day.id + " shows " + shown.slice(0, 120) + " instead of " + checked.slice(0, 120));
+      }
+      return bad;
+    });
+    for (const b of boxErrors) errors.push(file + "#" + b);
+    runs += await page.locator(".lesson .runbox").count();
     const examples = await page.locator(".lesson").evaluateAll((days) =>
       days.map((d) => ({
         id: d.id,
@@ -101,6 +131,7 @@ try {
   assert.equal(await page.locator(".panel:visible").getAttribute("id"), "day-02");
   assert(await page.evaluate(() => document.activeElement === document.querySelector("#day-02 h2")));
   await page.context().grantPermissions(["clipboard-read", "clipboard-write"], { origin });
+  await page.locator("#day-02 details.module summary").click();
   await page.locator("#day-02 [data-copy]").click();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await page.locator("#day-02 .source").textContent());
   await page.setViewportSize({ width: 375, height: 760 });
@@ -128,5 +159,5 @@ try {
 }
 assert.deepEqual(errors, []);
 console.log(
-  `${files.length} courses, ${lessons} keyboard-accessible lessons and ${cache.size} distinct copyable modules verified.`,
+  `${files.length} courses, ${lessons} keyboard-accessible lessons, ${runs} code boxes run in the browser and ${cache.size} distinct Node modules verified.`,
 );
